@@ -14,6 +14,10 @@ The graph describes the workload's data requirements. The simulator determines
 how its modeled architecture executes those transfers. Whether the resulting
 metrics include computation time depends on the simulator's compute model.
 
+For the design decision and alternatives considered, see
+[why we chose Clang for analysis](docs/WHY_CLANG.md) and
+[Rodinia background and all 23 benchmarks](docs/RODINIA_BENCHMARKS.md).
+
 ## Explaining a generated graph
 
 The [CUDA graph walkthrough](docs/cuda-graph-walkthrough/README.md) is a 14-part

@@ -1,5 +1,8 @@
 # Rodinia source-analysis experiments
 
+For suite background and a brief description of every application we use, see
+[Rodinia background and the 23 benchmarks](../../docs/RODINIA_BENCHMARKS.md).
+
 The original fifteen analysis cases are listed below; the additional configured DWT2D case is described in [expansion status](REMAINING_EIGHT.md).
 
 ## Shared-memory limitation across supported cases
