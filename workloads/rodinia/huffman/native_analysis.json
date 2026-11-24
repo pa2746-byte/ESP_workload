@@ -1,0 +1,26 @@
+{
+  "case": "huffman",
+  "arguments": [
+    "../../data/huffman/uniform.in"
+  ],
+  "translation_units": [
+    "main_test_cu.cu",
+    "cpuencode.cpp",
+    "stats_logger.cpp"
+  ],
+  "shared_memory": "checked_blocks",
+  "source_fixes": "workloads/rodinia/huffman/native_source_fixes.json",
+  "input_fixtures": [
+    {
+      "kind": "byte_pattern",
+      "path": "data/huffman/uniform.in",
+      "pattern_hex": "00ff",
+      "repeats": 1024
+    }
+  ],
+  "require_stdout": [
+    "PASS! vectors are matching!"
+  ],
+  "timeout_seconds": 300,
+  "serial_stream_projection": true
+}

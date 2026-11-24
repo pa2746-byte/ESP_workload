@@ -1,4 +1,4 @@
-"""Contracts for the three explicitly scoped native source scenarios."""
+"""Contracts for the explicitly scoped native source scenarios."""
 import hashlib
 import json
 from pathlib import Path
@@ -9,7 +9,7 @@ ROOT=Path(__file__).resolve().parents[1]
 
 class NativeRodiniaArtifacts(unittest.TestCase):
     def test_complete_artifacts_provenance_scope_and_dependency_integrity(self):
-        cases={'myocyte':(39,312),'streamcluster':(128,1495),'mummergpu':(2,85)}
+        cases={'myocyte':(39,312),'streamcluster':(128,1495),'mummergpu':(2,85),'heartwall':(1,26),'huffman':(44,193),'hybridsort':(28,152),'leukocyte':(2,20)}
         for case,(count,nodes) in cases.items():
             with self.subTest(case=case):
                 directory=ROOT/f'results/rodinia_{case}_native'
@@ -34,8 +34,9 @@ class NativeRodiniaArtifacts(unittest.TestCase):
                 self.assertEqual(metadata['source_events_sha256'],hashlib.sha256((directory/'source_execution_events.jsonl').read_bytes()).hexdigest())
                 scenario=json.loads((ROOT/f'workloads/rodinia/captured_scenarios/{case}.json').read_text())
                 corrections={f['path']:f for f in metadata['source_corrections']}
+                fixtures={f['path']:f['sha256'] for f in metadata.get('input_fixtures',[])}
                 for name,digest in metadata['source_and_input_sha256'].items():
-                    self.assertEqual(digest,corrections[name]['after_sha256'] if name in corrections else scenario['source_and_input_sha256'][name])
+                    self.assertEqual(digest,corrections[name]['after_sha256'] if name in corrections else fixtures[name] if name in fixtures else scenario['source_and_input_sha256'][name])
                 if case=='myocyte':
                     self.assertTrue(corrections)
                     self.assertTrue(metadata['application_arguments_match_capture'])
@@ -47,9 +48,17 @@ class NativeRodiniaArtifacts(unittest.TestCase):
                 elif case=='streamcluster':
                     self.assertTrue(metadata['source_matches_capture'])
                     self.assertFalse(metadata['application_arguments_match_capture'])
-                else:
+                elif case=='mummergpu':
                     self.assertEqual(config['compile_defines']['TREETEX'],0)
                     self.assertEqual([l['kernel'] for l in metadata['launches']],['mummergpuKernel','printKernel'])
+
+                manifest=json.loads((directory/'graphs/render_manifest.json').read_text())
+                self.assertEqual(manifest['source_sha256'],hashlib.sha256((directory/'source_simulator.json').read_bytes()).hexdigest())
+                self.assertEqual(manifest['nodes'],nodes)
+                self.assertEqual(manifest['edges'],len(graph['edges']))
+                for marker in config.get('require_stdout',[]):
+                    self.assertIn(marker,(directory/'stdout.log').read_text())
+                self.assertNotRegex((directory/'stderr.log').read_text(),r'AddressSanitizer|UndefinedBehaviorSanitizer|runtime error:|SOURCE_ANALYSIS:')
 
 
 if __name__=='__main__':unittest.main()

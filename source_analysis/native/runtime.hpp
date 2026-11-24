@@ -26,6 +26,7 @@ struct Allocation {
 };
 inline std::map<int,Allocation> allocations;
 inline int next_id=0;
+inline std::map<uintptr_t,int> allocation_addresses;
 inline thread_local int lane=0;
 inline thread_local bool kernel_active=false;
 inline thread_local uintptr_t stack_top=0;
@@ -55,7 +56,14 @@ template<class Map> inline Allocation* locate(Map& storage,const void* address,s
     if(end&&size)fail("Access exceeds device/shared allocation");
     return end;
 }
-inline Allocation* find(const void* address,size_t size,bool endpoint=false){return locate(allocations,address,size,endpoint);}
+inline Allocation* find(const void* address,size_t size,bool endpoint=false){
+    auto p=(uintptr_t)address;auto it=allocation_addresses.upper_bound(p);
+    if(it==allocation_addresses.begin())return nullptr;
+    --it;auto& a=allocations.at(it->second);auto offset=p-it->first;
+    if(offset<a.size){if(size>a.size-offset)fail("Access exceeds device/shared allocation");return &a;}
+    if(endpoint&&offset==a.size){if(size)fail("Access exceeds device/shared allocation");return &a;}
+    return nullptr;
+}
 inline Allocation* find_shared(const void* address,size_t size,bool endpoint=false){return locate(shared_allocations,address,size,endpoint);}
 
 inline int register_allocation(void* pointer,size_t size,bool owned){
@@ -63,6 +71,7 @@ inline int register_allocation(void* pointer,size_t size,bool owned){
     int id=next_id++;
     Allocation a{id,(unsigned char*)pointer,size,owned,std::vector<unsigned char>(size,0)};
     allocations.emplace(id,std::move(a));
+    allocation_addresses.emplace((uintptr_t)pointer,id);
     log()<<"{\"event\":\"allocate\",\"buffer\":"<<id<<",\"size\":"<<size<<"}\n";
     return id;
 }
@@ -137,9 +146,9 @@ template<class T> T* esp_source_argument(T* pointer){
 template<class T> T& esp_source_access(T& value,int mode){esp_source::touch((const void*)&value,sizeof(T),mode);return value;}
 template<class T,class I> T& esp_source_index(T* pointer,I index){
     // ASan/UBSan independently check native heap/stack bounds as well.
-    T* target=pointer+index;esp_source::check_pointer(target,sizeof(T));return *target;
+    T* target=pointer+index;esp_source::check_pointer((const void*)target,sizeof(T));return *target;
 }
-template<class T> T* esp_source_pointer(T* pointer){esp_source::check_pointer(pointer,sizeof(T));return pointer;}
+template<class T> T* esp_source_pointer(T* pointer){esp_source::check_pointer((const void*)pointer,sizeof(T));return pointer;}
 inline void esp_source_shared(void* pointer,size_t size,const char*){
     using namespace esp_source;
     std::lock_guard<std::recursive_mutex> guard(memory_mutex);
@@ -214,7 +223,7 @@ template<class T> inline int cudaMalloc(T** pointer,size_t size){
 inline int cudaFree(void* pointer){
     if(!pointer)return 0;auto a=esp_source::find(pointer,0);
     if(!a||pointer!=a->data||!a->owned)esp_source::fail("Invalid device free");
-    int id=a->id;std::free(a->data);esp_source::allocations.erase(id);
+    int id=a->id;esp_source::allocation_addresses.erase((uintptr_t)a->data);std::free(a->data);esp_source::allocations.erase(id);
     esp_source::log()<<"{\"event\":\"free\",\"buffer\":"<<id<<"}\n";return 0;
 }
 inline int cudaMemcpy(void* dst,const void* src,size_t size,cudaMemcpyKind kind){esp_source::copy(dst,src,size,kind);return 0;}
@@ -295,13 +304,15 @@ template<class T,int D,cudaTextureReadMode R> inline T tex1Dfetch(texture<T,D,R>
     auto bound=esp_source::find(tex.esp_data,0);if(!bound||!bound->writes.empty())esp_source::fail("Kernel mixes texture reads with writes to the same storage");bound->texture_active=true;
     auto pointer=tex.esp_data+index;esp_source::check_pointer(pointer,sizeof(T));esp_source::touch(pointer,sizeof(T),1);return *pointer;
 }
+#ifndef HELPER_TIMER_H
 struct StopWatchInterface;
 inline void sdkCreateTimer(StopWatchInterface** timer){*timer=nullptr;}
 inline void sdkStartTimer(StopWatchInterface**){}
 inline void sdkStopTimer(StopWatchInterface**){}
 inline float sdkGetAverageTimerValue(StopWatchInterface**){return 0;}
 inline float sdkGetTimerValue(StopWatchInterface**){return 0;}
-inline void sdkResetTimer(StopWatchInterface**){}
+inline bool sdkResetTimer(StopWatchInterface**){return true;}
+#endif
 inline void getLastCudaError(const char*){}
 inline float4 make_float4(float a,float b,float c,float d){return {a,b,c,d};}
 
@@ -314,3 +325,5 @@ template<class T,int D,cudaTextureReadMode R> inline int cudaBindTexture(size_t*
 
 inline unsigned max(int a,unsigned b){return a>b?(unsigned)a:b;}
 inline unsigned max(unsigned a,int b){return a>(unsigned)b?a:(unsigned)b;}
+
+inline int checkCudaErrors(int result){if(result)esp_source::fail("CUDA compatibility call failed");return result;}

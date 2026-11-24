@@ -1,0 +1,19 @@
+{
+  "logs/heartwall_build.command.json": [
+    "/usr/local/cuda-11.8/bin/nvcc",
+    "-ccbin",
+    "g++-11",
+    "-O3",
+    "-lineinfo",
+    "-std=c++14",
+    "-arch=sm_75",
+    "-include",
+    "/content/rodinia_remaining/20261123T005703612561Z/staged/compat.h",
+    "-IAVI",
+    "main.cu",
+    "AVI/avilib.o",
+    "AVI/avimod.o",
+    "-o",
+    "/content/rodinia_remaining/20261123T005703612561Z/staged/cuda/heartwall/capture_app"
+  ]
+}

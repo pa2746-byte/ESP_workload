@@ -210,7 +210,7 @@ def instrument(unit, build, include_dirs=(), defines=None, clang='clang++', sour
     generated=re.sub(r'__attribute__\s*\(\(\s*(?:global|device|host|constant)\s*\)\)', '', generated)
     generated=re.sub(r'__attribute__\s*\(\(\s*shared\s*\)\)', 'static', generated)
     generated=generated.replace('extern const uint3 threadIdx, blockIdx, blockDim, gridDim;',
-                                'extern thread_local uint3 threadIdx, blockIdx, blockDim, gridDim;')
+                                'extern inline thread_local uint3 threadIdx, blockIdx, blockDim, gridDim;')
     if not host:
         for operation,comparison in [('min','<'),('max','>')]:
             definitions=''.join(f'inline {typ} {operation}({typ} a,{typ} b){{return a{comparison}b?a:b;}}' for typ in ('int','unsigned int','float','double'))
@@ -218,7 +218,7 @@ def instrument(unit, build, include_dirs=(), defines=None, clang='clang++', sour
     generated=generated.replace('struct texture { int filterMode; bool normalized; cudaChannelFormatDesc channelDesc; int addressMode[3]; }',
         'struct texture { int filterMode; bool normalized; cudaChannelFormatDesc channelDesc; const T* esp_data=nullptr; size_t esp_count=0; int addressMode[3]={0,0,0}; }')
     destination=build/(unit.name+'.native.cpp')
-    destination.write_text(PREFIX+generated+'\n#undef int2\n#undef catch\n#undef min\n#undef max\n#include "'+str(ROOT/'source_analysis/native/runtime.hpp')+'"\n')
+    destination.write_text('extern \"C\" double atan(double) noexcept;\nextern \"C\" double fabs(double) noexcept;\n'+PREFIX+generated+'\n#undef int2\n#undef catch\n#undef min\n#undef max\n#include "'+str(ROOT/'source_analysis/native/runtime.hpp')+'"\n')
     return destination,dict(source_sha256=hashlib.sha256(unit.read_bytes()).hexdigest(),
                             expanded_sha256=hashlib.sha256(source).hexdigest(),device_functions=selected)
 
@@ -283,6 +283,7 @@ def analyze_native_case(staged,config,build,out,clang='clang++'):
     """Copy and verify one scenario, compile its original drivers, then analyze."""
     import shutil
     staged,build,out=Path(staged).resolve(),Path(build).resolve(),Path(out).resolve()
+    backend_hashes={name:hashlib.sha256((ROOT/name).read_bytes()).hexdigest() for name in ('cuda_native_source_model.py','source_region_graph.py','source_analysis/native/runtime.hpp','source_analysis/native/parse_compat.hpp','source_analysis/native/block_executor.hpp','native_input_fixtures.py')}
     case=config['case'];record=ROOT/'workloads/rodinia/captured_scenarios'/f'{case}.json'
     scenario=json.loads(record.read_text());workspace=build/'source_workspace'
     if workspace.exists():raise UnsupportedSource('Native source analysis requires a fresh build directory')
@@ -348,7 +349,7 @@ def analyze_native_case(staged,config,build,out,clang='clang++'):
         checked_run([clang,*c_flags,'-c',str(path),'-o',str(object_file)])
         generated.append(str(object_file));units[name]=dict(source_sha256=hashlib.sha256(path.read_bytes()).hexdigest(),language='C',device_functions=[])
     executable=build/'source_application'
-    flags=['-std=c++17','-O0','-ffp-contract=off','-fsanitize=address,undefined','-fno-omit-frame-pointer']
+    flags=['-std=c++17','-O1','-ffp-contract=off','-fsanitize=address,undefined','-fno-omit-frame-pointer']
     compilation=checked_run([clang,*flags,*generated,'-o',str(executable)])
     out.mkdir(parents=True,exist_ok=True)
     (out/'build.log').write_text(compilation.stderr)
@@ -363,6 +364,8 @@ def analyze_native_case(staged,config,build,out,clang='clang++'):
     if execution.returncode:raise UnsupportedSource('Complete native source application failed:\n'+execution.stderr[-12000:])
     for required in config.get('require_stdout',[]):
         if required not in execution.stdout:raise UnsupportedSource('Application validation marker missing: '+required)
+    if any(hashlib.sha256((ROOT/name).read_bytes()).hexdigest()!=digest for name,digest in backend_hashes.items()):
+        raise UnsupportedSource('Native backend changed during analysis; rerun with stable sources')
     records=[json.loads(line) for line in events.read_text().splitlines()]
     graph,nodes,launches,live=graph_from_source_events(records)
     hashes={relative:hashlib.sha256((workspace/relative).read_bytes()).hexdigest() for relative in evidence}
@@ -371,7 +374,7 @@ def analyze_native_case(staged,config,build,out,clang='clang++'):
                   capture_provenance=dict(case=case,capture=scenario['capture'],archive_sha256=scenario['archive_sha256'],original_arguments=scenario['arguments']),
                   host_environment=dict(system=platform.system(),machine=platform.machine(),release=platform.release()),volume_unit='bytes',configuration=config,nodes=nodes,launches=launches,
                   source_and_input_sha256=hashes,source_corrections=corrections,input_fixtures=fixtures,source_units=units,
-                  backend_sha256={name:hashlib.sha256((ROOT/name).read_bytes()).hexdigest() for name in ('cuda_native_source_model.py','source_region_graph.py','source_analysis/native/runtime.hpp','source_analysis/native/parse_compat.hpp','source_analysis/native/block_executor.hpp','native_input_fixtures.py')},
+                  backend_sha256=backend_hashes,
                   compiler=checked_run([clang,'--version']).stdout.splitlines()[0],compile_flags=flags,
                   allocations_live_at_process_exit=live,gpu_measurements_attached=False,
                   operation_order_representation='Immediate predecessor in serial default-stream source execution',

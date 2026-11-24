@@ -1,0 +1,387 @@
+workload,launch_id,kernel,metric,unit,value
+dwt2d,0,"void c_CopySrcToComponents<int>(T1 *, T1 *, T1 *, unsigned char *, int)",sm__cycles_active.avg,cycle,571.75
+dwt2d,0,"void c_CopySrcToComponents<int>(T1 *, T1 *, T1 *, unsigned char *, int)",sm__cycles_elapsed.avg,cycle,3225.6
+dwt2d,1,"void dwt_cuda::fdwt53Kernel<64, 8>(const int *, int *, int, int, int)",sm__cycles_active.avg,cycle,483.38
+dwt2d,1,"void dwt_cuda::fdwt53Kernel<64, 8>(const int *, int *, int, int, int)",sm__cycles_elapsed.avg,cycle,4206.2
+dwt2d,2,"void dwt_cuda::fdwt53Kernel<64, 8>(const int *, int *, int, int, int)",sm__cycles_active.avg,cycle,396.27
+dwt2d,2,"void dwt_cuda::fdwt53Kernel<64, 8>(const int *, int *, int, int, int)",sm__cycles_elapsed.avg,cycle,3802.2
+dwt2d,3,"void dwt_cuda::fdwt53Kernel<64, 8>(const int *, int *, int, int, int)",sm__cycles_active.avg,cycle,396.3
+dwt2d,3,"void dwt_cuda::fdwt53Kernel<64, 8>(const int *, int *, int, int, int)",sm__cycles_elapsed.avg,cycle,3775.6
+heartwall,0,kernel(),sm__cycles_active.avg,cycle,9225.62
+heartwall,0,kernel(),sm__cycles_elapsed.avg,cycle,12623.4
+heartwall,1,kernel(),sm__cycles_active.avg,cycle,6062110.38
+heartwall,1,kernel(),sm__cycles_elapsed.avg,cycle,8234176.6
+leukocyte,0,"GICOV_kernel(int, float *)",sm__cycles_active.avg,cycle,1735819.45
+leukocyte,0,"GICOV_kernel(int, float *)",sm__cycles_elapsed.avg,cycle,1931524.0
+leukocyte,1,"dilate_kernel(int, int, int, int, float *)",sm__cycles_active.avg,cycle,461222.45
+leukocyte,1,"dilate_kernel(int, int, int, int, float *)",sm__cycles_elapsed.avg,cycle,467884.2
+leukocyte,2,"IMGVF_kernel(float **, float **, int *, int *, float, float, float, int, float)",sm__cycles_active.avg,cycle,10755660.1
+leukocyte,2,"IMGVF_kernel(float **, float **, int *, int *, float, float, float, int, float)",sm__cycles_elapsed.avg,cycle,16442351.8
+leukocyte,3,"IMGVF_kernel(float **, float **, int *, int *, float, float, float, int, float)",sm__cycles_active.avg,cycle,10950339.9
+leukocyte,3,"IMGVF_kernel(float **, float **, int *, int *, float, float, float, int, float)",sm__cycles_elapsed.avg,cycle,16645040.8
+myocyte,0,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3970.2
+myocyte,0,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,110504.8
+myocyte,1,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3897.05
+myocyte,1,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,108967.2
+myocyte,2,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3898.88
+myocyte,2,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,109244.4
+myocyte,3,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3953.3
+myocyte,3,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,111659.8
+myocyte,4,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3899.88
+myocyte,4,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,109190.6
+myocyte,5,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,4287.32
+myocyte,5,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,124656.8
+myocyte,6,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,4227.68
+myocyte,6,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,122284.8
+myocyte,7,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,4291.5
+myocyte,7,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,124869.4
+myocyte,8,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,4300.43
+myocyte,8,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,125178.8
+myocyte,9,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,4223.18
+myocyte,9,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,122108.4
+myocyte,10,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,4304.75
+myocyte,10,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,125336.6
+myocyte,11,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3910.0
+myocyte,11,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,109602.0
+myocyte,12,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,4253.82
+myocyte,12,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,123341.0
+myocyte,13,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3905.9
+myocyte,13,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,109439.0
+myocyte,14,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3899.95
+myocyte,14,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,109180.6
+myocyte,15,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3890.1
+myocyte,15,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,108787.0
+myocyte,16,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3899.7
+myocyte,16,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,109184.6
+myocyte,17,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3890.12
+myocyte,17,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,108802.6
+myocyte,18,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3899.82
+myocyte,18,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,109215.6
+myocyte,19,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3953.32
+myocyte,19,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,111343.6
+myocyte,20,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3963.57
+myocyte,20,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,111758.4
+myocyte,21,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3999.12
+myocyte,21,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,113125.2
+myocyte,22,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3967.18
+myocyte,22,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,111818.0
+myocyte,23,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,4007.68
+myocyte,23,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,113503.2
+myocyte,24,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3972.3
+myocyte,24,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,112075.2
+myocyte,25,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,4007.97
+myocyte,25,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,113542.0
+myocyte,26,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3914.93
+myocyte,26,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,109783.0
+myocyte,27,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3890.28
+myocyte,27,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,108789.2
+myocyte,28,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3899.82
+myocyte,28,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,109171.0
+myocyte,29,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3890.6
+myocyte,29,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,108839.4
+myocyte,30,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3899.82
+myocyte,30,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,109215.6
+myocyte,31,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3890.4
+myocyte,31,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,108878.0
+myocyte,32,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3900.18
+myocyte,32,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,109201.6
+myocyte,33,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3890.47
+myocyte,33,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,108818.6
+myocyte,34,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3900.15
+myocyte,34,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,109196.4
+myocyte,35,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3890.15
+myocyte,35,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,108844.0
+myocyte,36,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3899.25
+myocyte,36,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,109209.4
+myocyte,37,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3905.93
+myocyte,37,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,109433.0
+myocyte,38,"kernel(int, float *, float *, float *, float *)",sm__cycles_active.avg,cycle,3899.9
+myocyte,38,"kernel(int, float *, float *, float *, float *)",sm__cycles_elapsed.avg,cycle,109211.8
+streamcluster,0,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,79.35
+streamcluster,0,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,4812.4
+streamcluster,1,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,65.55
+streamcluster,1,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,4091.2
+streamcluster,2,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.08
+streamcluster,2,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3814.6
+streamcluster,3,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.02
+streamcluster,3,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3819.0
+streamcluster,4,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.35
+streamcluster,4,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3827.0
+streamcluster,5,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.23
+streamcluster,5,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3826.0
+streamcluster,6,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.17
+streamcluster,6,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3830.2
+streamcluster,7,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.23
+streamcluster,7,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3826.6
+streamcluster,8,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.42
+streamcluster,8,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3843.6
+streamcluster,9,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.17
+streamcluster,9,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3830.2
+streamcluster,10,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.17
+streamcluster,10,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3837.2
+streamcluster,11,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.27
+streamcluster,11,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3834.8
+streamcluster,12,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.38
+streamcluster,12,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3839.6
+streamcluster,13,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,58.98
+streamcluster,13,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3827.8
+streamcluster,14,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.35
+streamcluster,14,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3840.6
+streamcluster,15,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.3
+streamcluster,15,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3838.2
+streamcluster,16,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.35
+streamcluster,16,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3835.6
+streamcluster,17,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.1
+streamcluster,17,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3829.6
+streamcluster,18,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.33
+streamcluster,18,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3841.8
+streamcluster,19,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.25
+streamcluster,19,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3838.2
+streamcluster,20,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.45
+streamcluster,20,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3846.8
+streamcluster,21,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.12
+streamcluster,21,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3833.6
+streamcluster,22,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.23
+streamcluster,22,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3836.2
+streamcluster,23,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.38
+streamcluster,23,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3842.0
+streamcluster,24,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.3
+streamcluster,24,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3839.0
+streamcluster,25,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.12
+streamcluster,25,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3831.2
+streamcluster,26,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.35
+streamcluster,26,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3840.0
+streamcluster,27,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.23
+streamcluster,27,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3836.0
+streamcluster,28,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.23
+streamcluster,28,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3835.6
+streamcluster,29,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,58.92
+streamcluster,29,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3832.6
+streamcluster,30,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.2
+streamcluster,30,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3840.4
+streamcluster,31,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.1
+streamcluster,31,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3837.8
+streamcluster,32,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.35
+streamcluster,32,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3841.0
+streamcluster,33,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.1
+streamcluster,33,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3834.0
+streamcluster,34,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.08
+streamcluster,34,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3832.4
+streamcluster,35,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.08
+streamcluster,35,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3828.4
+streamcluster,36,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.17
+streamcluster,36,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3837.0
+streamcluster,37,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.02
+streamcluster,37,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3831.2
+streamcluster,38,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.15
+streamcluster,38,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3840.2
+streamcluster,39,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.02
+streamcluster,39,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3836.4
+streamcluster,40,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.17
+streamcluster,40,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3847.0
+streamcluster,41,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.2
+streamcluster,41,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3840.4
+streamcluster,42,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.17
+streamcluster,42,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3840.4
+streamcluster,43,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,58.98
+streamcluster,43,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3833.6
+streamcluster,44,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.2
+streamcluster,44,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3844.4
+streamcluster,45,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.1
+streamcluster,45,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3837.2
+streamcluster,46,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.12
+streamcluster,46,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3837.2
+streamcluster,47,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,58.98
+streamcluster,47,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3837.8
+streamcluster,48,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.0
+streamcluster,48,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3832.4
+streamcluster,49,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,58.95
+streamcluster,49,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3833.4
+streamcluster,50,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.08
+streamcluster,50,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3832.6
+streamcluster,51,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.08
+streamcluster,51,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3834.0
+streamcluster,52,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.35
+streamcluster,52,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3843.6
+streamcluster,53,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.02
+streamcluster,53,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3830.2
+streamcluster,54,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.08
+streamcluster,54,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3841.6
+streamcluster,55,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.08
+streamcluster,55,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3838.6
+streamcluster,56,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.1
+streamcluster,56,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3840.0
+streamcluster,57,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.2
+streamcluster,57,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3839.6
+streamcluster,58,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.05
+streamcluster,58,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3835.0
+streamcluster,59,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.08
+streamcluster,59,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3838.6
+streamcluster,60,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.08
+streamcluster,60,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3838.4
+streamcluster,61,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.08
+streamcluster,61,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3837.0
+streamcluster,62,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.12
+streamcluster,62,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3839.2
+streamcluster,63,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.12
+streamcluster,63,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3837.2
+streamcluster,64,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.25
+streamcluster,64,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3839.2
+streamcluster,65,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.05
+streamcluster,65,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3835.6
+streamcluster,66,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.27
+streamcluster,66,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3839.2
+streamcluster,67,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,58.95
+streamcluster,67,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3834.4
+streamcluster,68,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.25
+streamcluster,68,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3837.8
+streamcluster,69,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,58.92
+streamcluster,69,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3834.6
+streamcluster,70,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.25
+streamcluster,70,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3841.4
+streamcluster,71,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.05
+streamcluster,71,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3834.2
+streamcluster,72,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.25
+streamcluster,72,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3841.6
+streamcluster,73,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.25
+streamcluster,73,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3836.0
+streamcluster,74,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.12
+streamcluster,74,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3842.4
+streamcluster,75,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,58.98
+streamcluster,75,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3831.0
+streamcluster,76,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.3
+streamcluster,76,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3843.4
+streamcluster,77,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,58.92
+streamcluster,77,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3838.2
+streamcluster,78,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.27
+streamcluster,78,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3838.0
+streamcluster,79,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.0
+streamcluster,79,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3830.4
+streamcluster,80,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.15
+streamcluster,80,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3841.0
+streamcluster,81,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.25
+streamcluster,81,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3839.8
+streamcluster,82,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.2
+streamcluster,82,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3845.8
+streamcluster,83,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.02
+streamcluster,83,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3837.4
+streamcluster,84,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.12
+streamcluster,84,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3837.8
+streamcluster,85,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.17
+streamcluster,85,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3836.2
+streamcluster,86,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.12
+streamcluster,86,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3840.6
+streamcluster,87,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.05
+streamcluster,87,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3837.2
+streamcluster,88,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.2
+streamcluster,88,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3838.2
+streamcluster,89,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.08
+streamcluster,89,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3835.4
+streamcluster,90,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.15
+streamcluster,90,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3832.6
+streamcluster,91,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.15
+streamcluster,91,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3840.8
+streamcluster,92,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.12
+streamcluster,92,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3835.6
+streamcluster,93,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.2
+streamcluster,93,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3838.6
+streamcluster,94,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.1
+streamcluster,94,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3839.4
+streamcluster,95,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.02
+streamcluster,95,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3838.6
+streamcluster,96,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.2
+streamcluster,96,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3844.8
+streamcluster,97,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,58.95
+streamcluster,97,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3833.0
+streamcluster,98,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.08
+streamcluster,98,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3838.6
+streamcluster,99,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.08
+streamcluster,99,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3836.4
+streamcluster,100,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.27
+streamcluster,100,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3840.6
+streamcluster,101,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.02
+streamcluster,101,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3833.6
+streamcluster,102,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.17
+streamcluster,102,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3842.6
+streamcluster,103,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,58.95
+streamcluster,103,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3833.4
+streamcluster,104,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.15
+streamcluster,104,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3845.8
+streamcluster,105,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.05
+streamcluster,105,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3834.0
+streamcluster,106,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.2
+streamcluster,106,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3841.4
+streamcluster,107,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.12
+streamcluster,107,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3844.8
+streamcluster,108,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.33
+streamcluster,108,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3842.0
+streamcluster,109,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,58.92
+streamcluster,109,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3838.2
+streamcluster,110,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.12
+streamcluster,110,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3842.2
+streamcluster,111,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,58.98
+streamcluster,111,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3838.8
+streamcluster,112,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.12
+streamcluster,112,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3843.8
+streamcluster,113,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.08
+streamcluster,113,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3832.6
+streamcluster,114,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.02
+streamcluster,114,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3835.8
+streamcluster,115,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.25
+streamcluster,115,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3860.8
+streamcluster,116,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.4
+streamcluster,116,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3868.8
+streamcluster,117,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.52
+streamcluster,117,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3871.8
+streamcluster,118,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.17
+streamcluster,118,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3850.8
+streamcluster,119,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.0
+streamcluster,119,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3857.6
+streamcluster,120,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.3
+streamcluster,120,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3852.4
+streamcluster,121,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.1
+streamcluster,121,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3861.0
+streamcluster,122,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.02
+streamcluster,122,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3842.2
+streamcluster,123,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.4
+streamcluster,123,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3866.0
+streamcluster,124,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.17
+streamcluster,124,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3846.2
+streamcluster,125,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.15
+streamcluster,125,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3865.6
+streamcluster,126,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.08
+streamcluster,126,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3839.6
+streamcluster,127,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.25
+streamcluster,127,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3865.8
+streamcluster,128,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.23
+streamcluster,128,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3854.0
+streamcluster,129,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.12
+streamcluster,129,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3857.2
+streamcluster,130,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,58.88
+streamcluster,130,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3832.6
+streamcluster,131,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.17
+streamcluster,131,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3865.8
+streamcluster,132,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.25
+streamcluster,132,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3851.2
+streamcluster,133,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.3
+streamcluster,133,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3858.2
+streamcluster,134,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.1
+streamcluster,134,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3846.2
+streamcluster,135,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.3
+streamcluster,135,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3868.8
+streamcluster,136,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.33
+streamcluster,136,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3852.0
+streamcluster,137,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.2
+streamcluster,137,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3870.4
+streamcluster,138,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.12
+streamcluster,138,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3848.2
+streamcluster,139,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.23
+streamcluster,139,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3868.6
+streamcluster,140,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.3
+streamcluster,140,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3850.2
+streamcluster,141,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.15
+streamcluster,141,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3856.2
+streamcluster,142,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.05
+streamcluster,142,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3842.6
+streamcluster,143,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_active.avg,cycle,59.23
+streamcluster,143,"kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",sm__cycles_elapsed.avg,cycle,3867.8

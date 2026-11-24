@@ -1,0 +1,23 @@
+{
+  "logs/dwt2d_build.command.json": [
+    "/usr/local/cuda-11.8/bin/nvcc",
+    "-ccbin",
+    "g++-11",
+    "-O3",
+    "-lineinfo",
+    "-std=c++14",
+    "-arch=sm_75",
+    "-include",
+    "/content/rodinia_remaining/20261123T005703612561Z/staged/compat.h",
+    "main.cu",
+    "dwt.cu",
+    "components.cu",
+    "dwt_cuda/fdwt53.cu",
+    "dwt_cuda/fdwt97.cu",
+    "dwt_cuda/common.cu",
+    "dwt_cuda/rdwt97.cu",
+    "dwt_cuda/rdwt53.cu",
+    "-o",
+    "/content/rodinia_remaining/20261123T005703612561Z/staged/cuda/dwt2d/capture_app"
+  ]
+}

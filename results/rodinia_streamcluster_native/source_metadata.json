@@ -208832,12 +208832,12 @@
   "source_units": {
     "streamcluster_cuda_cpu.cpp": {
       "source_sha256": "3e8a435af2552220fe143e2d8ad9c7efdad2c1a3927e08c3e79253e198631030",
-      "expanded_sha256": "30a6708835091a50baf627dd51909bdd65113b75d3f1172d414c9efcf448b602",
+      "expanded_sha256": "fdbf56feb45e0dd191272c9c6bb1c70407ea0ea729fe95dd27e634816db95744",
       "device_functions": []
     },
     "streamcluster_cuda.cu": {
       "source_sha256": "eaed3abd70ad5908b7c5ab5d381904e6f1096defa1170030b44d9c4abbfd00e1",
-      "expanded_sha256": "8d70e73a4153ce9304f73bcee0f181a2f130a5d7e1922ee360d5c559faeb0909",
+      "expanded_sha256": "bd350b545caddc1d98de44a07cb446b97555aa31805684ddf6fb617bbd643f6f",
       "device_functions": [
         "d_dist",
         "kernel_compute_cost"
@@ -208845,17 +208845,17 @@
     }
   },
   "backend_sha256": {
-    "cuda_native_source_model.py": "709ee50264b7d80c9c9ef5a73a6ec3f86fbedc5a5238092fdd1c584dfd7e7ddc",
+    "cuda_native_source_model.py": "fcbc5369f2a65d51ff981955459dbb35df467c243b980c17a85ba82844f47f05",
     "source_region_graph.py": "e934d23a3c95118eeb6c1b252f1ec6d3dd9677c35d46ea48634c73ed71b4d12f",
-    "source_analysis/native/runtime.hpp": "27235661e2f6a5b480854ca981a021fdac82e8fd31615261c55fcce7b2d67b12",
-    "source_analysis/native/parse_compat.hpp": "cf85e7dff55169f9ad5a6479a85f53ab42439fb8eeac12c77172e3c150195c96",
+    "source_analysis/native/runtime.hpp": "480bfba5cc902535bdfc59795e1fa946d2f6ac4b8c60fd41d7a3aa1ba54a45cb",
+    "source_analysis/native/parse_compat.hpp": "7d31e6163ae12dbbbfdf7045eedffbee4e70ad1587dba760bff5d99c887d3aeb",
     "source_analysis/native/block_executor.hpp": "948da564d0156ed54a81742f8eeff36b9a3e9af847e41bc1d29aa6e87a8d6f43",
     "native_input_fixtures.py": "d403ed6ac8ebe6fd9535cd79203920f4cd18fd240fefac3db37fe257132baeeb"
   },
   "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
   "compile_flags": [
     "-std=c++17",
-    "-O0",
+    "-O1",
     "-ffp-contract=off",
     "-fsanitize=address,undefined",
     "-fno-omit-frame-pointer"

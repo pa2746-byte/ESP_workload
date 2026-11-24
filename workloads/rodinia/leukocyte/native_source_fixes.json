@@ -1,0 +1,18 @@
+[
+  {
+    "path": "cuda/leukocyte/CUDA/find_ellipse_kernel.cu",
+    "before_sha256": "28e5f20a2b8482276c471a822f2ded14dc6ec53f1c995e7df400b30b2a683be5",
+    "after_sha256": "ce3e241820e38573119baf6591086d82d8c4c6fdeef75ba19bcdda8b4f4a3ce4",
+    "old": "int num_blocks = (int) (((float) num_threads / (float) threads_per_block) + 0.5);",
+    "new": "int num_blocks = (num_threads + threads_per_block - 1) / threads_per_block;",
+    "reason": "Round the dilation launch up to cover the complete output."
+  },
+  {
+    "path": "cuda/leukocyte/CUDA/find_ellipse_kernel.cu",
+    "before_sha256": "ce3e241820e38573119baf6591086d82d8c4c6fdeef75ba19bcdda8b4f4a3ce4",
+    "after_sha256": "b451c1c426bb134a8376dd056675e77edb8582001e4630a756607c8dd4f7c1c1",
+    "old": "int thread_id = (blockIdx.x * blockDim.x) + threadIdx.x;",
+    "new": "int thread_id = (blockIdx.x * blockDim.x) + threadIdx.x;\n    if(thread_id >= img_m * img_n) return;",
+    "reason": "Reject padding threads before computing a dilation output address."
+  }
+]

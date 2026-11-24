@@ -1,0 +1,10 @@
+{
+  "case": "heartwall",
+  "layout_engine": "dot",
+  "source_file": "source_simulator.json",
+  "source_sha256": "bc6a1510222cb796f3687e1d188b739f5b0fe5d839ac128ccabd02bb29b384d5",
+  "nodes": 26,
+  "edges": 63,
+  "gpu_measurements_attached": false,
+  "note": "All nodes and dependencies are retained. SVG supports zoom; PNG is an overview. Colors: orange writes, purple reads, blue uploads, green downloads."
+}

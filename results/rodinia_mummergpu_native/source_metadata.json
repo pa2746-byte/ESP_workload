@@ -2028,12 +2028,12 @@
   "source_units": {
     "src/mummergpu_main.cpp": {
       "source_sha256": "1b1a78ccaf131230a520fdd9b168fac62eeb010f4546597438081807d1458e30",
-      "expanded_sha256": "1536ccc9efebd61079d0f94cc4e031830136782d729b00b2bd670b42fc64cb4e",
+      "expanded_sha256": "b5596c32906c1d54c43731026fee4df71887042d3972e80b42068b3673b8f09c",
       "device_functions": []
     },
     "src/mummergpu.cu": {
       "source_sha256": "14c60d51d4dd802b5798f5274d8f54cbd69ae57144bb10eeda4eed0042332693",
-      "expanded_sha256": "30883da021ae5d9a1d180830e6dbf22148a8973feee4ac745aacb500cc8ee0c1",
+      "expanded_sha256": "647c49a450089bc317558bbf832361855d77f8312506af9e9f4c069bb895b0bc",
       "device_functions": [
         "addr2id",
         "id2addr",
@@ -2050,32 +2050,32 @@
     },
     "src/suffix-tree.cpp": {
       "source_sha256": "2cd7925ab03b2157a5136ad26b8bd1889c81a23d4307391bd3ed9bdf800ef7ba",
-      "expanded_sha256": "408ebd266e506c3bf7a526b7e3f6b8e1cc20ba5a095d6ba508390fdc6ea9d014",
+      "expanded_sha256": "01a81ef7ddfca76ed56f87badbfee75217cd7371b1bf6065676b95f43e998a57",
       "device_functions": []
     },
     "src/PoolMalloc.cpp": {
       "source_sha256": "680a87cc4684acc82a0bfe48af2b9a7bf26b39f9037565e29c577b0efeaaa5dc",
-      "expanded_sha256": "52dc1495e75aae4da35537208f5ad0f02d5be37d72872cd013f5978120ce4aaa",
+      "expanded_sha256": "527fb2aa96d8159748fd244b0affe252cb2fa89b018df401dca1216cf13d1e9c",
       "device_functions": []
     },
     "src/mummergpu_gold.cpp": {
       "source_sha256": "b2e08a410aee034f05c54fe84fa5f99ca106fd28aedd37a675de0b1921ae520f",
-      "expanded_sha256": "a89383204c2545fc0e54999cf84aa6feaf7bde0c0bbc093d3699ca5643dab495",
+      "expanded_sha256": "2c01aad16c7ecdddb694c87e4d52a62ff52629950b1fb52e595c6c7c514ef31b",
       "device_functions": []
     }
   },
   "backend_sha256": {
-    "cuda_native_source_model.py": "709ee50264b7d80c9c9ef5a73a6ec3f86fbedc5a5238092fdd1c584dfd7e7ddc",
+    "cuda_native_source_model.py": "fcbc5369f2a65d51ff981955459dbb35df467c243b980c17a85ba82844f47f05",
     "source_region_graph.py": "e934d23a3c95118eeb6c1b252f1ec6d3dd9677c35d46ea48634c73ed71b4d12f",
-    "source_analysis/native/runtime.hpp": "27235661e2f6a5b480854ca981a021fdac82e8fd31615261c55fcce7b2d67b12",
-    "source_analysis/native/parse_compat.hpp": "cf85e7dff55169f9ad5a6479a85f53ab42439fb8eeac12c77172e3c150195c96",
+    "source_analysis/native/runtime.hpp": "480bfba5cc902535bdfc59795e1fa946d2f6ac4b8c60fd41d7a3aa1ba54a45cb",
+    "source_analysis/native/parse_compat.hpp": "7d31e6163ae12dbbbfdf7045eedffbee4e70ad1587dba760bff5d99c887d3aeb",
     "source_analysis/native/block_executor.hpp": "948da564d0156ed54a81742f8eeff36b9a3e9af847e41bc1d29aa6e87a8d6f43",
     "native_input_fixtures.py": "d403ed6ac8ebe6fd9535cd79203920f4cd18fd240fefac3db37fe257132baeeb"
   },
   "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
   "compile_flags": [
     "-std=c++17",
-    "-O0",
+    "-O1",
     "-ffp-contract=off",
     "-fsanitize=address,undefined",
     "-fno-omit-frame-pointer"

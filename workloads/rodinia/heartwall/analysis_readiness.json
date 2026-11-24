@@ -1,5 +1,12 @@
 {
   "entry": "main.cu",
   "parse": "passed",
-  "graph_support": "pending"
+  "graph_support": "pending",
+  "native_source_scenario": {
+    "status": "complete",
+    "configuration": "workloads/rodinia/heartwall/native_analysis.json",
+    "results": "results/rodinia_heartwall_native",
+    "experimental": true,
+    "scope": "One-frame initialization; tracking not validated"
+  }
 }

@@ -1,6 +1,12 @@
 {
   "entry": "main.cu",
-  "parse": "failed",
-  "diagnostic": "Clang could not parse source:\n/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/hybridsort/main.cu:221:3: error: use of undeclared identifier 'checkCudaErrors'\n  221 |                 checkCudaErrors(        cudaMemcpy((void *) resultList, \n      |                 ^\n1 error generated when compiling for host.\n",
-  "graph_support": "pending"
+  "parse": "passed",
+  "graph_support": "pending",
+  "native_source_scenario": {
+    "status": "complete",
+    "configuration": "workloads/rodinia/hybridsort/native_analysis.json",
+    "results": "results/rodinia_hybridsort_native",
+    "experimental": true,
+    "scope": "Two floats; VERIFY enabled; reduced workgroups"
+  }
 }

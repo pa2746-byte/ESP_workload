@@ -1,0 +1,66 @@
+{
+  "case": "leukocyte",
+  "arguments": [
+    "../../data/leukocyte/small.avi",
+    "0"
+  ],
+  "translation_units": [
+    "CUDA/find_ellipse_kernel.cu",
+    "CUDA/track_ellipse_kernel.cu"
+  ],
+  "host_c_translation_units": [
+    "CUDA/detect_main.c",
+    "CUDA/avilib.c",
+    "CUDA/find_ellipse.c",
+    "CUDA/track_ellipse.c",
+    "CUDA/misc_math.c",
+    "meschach_lib/copy.c",
+    "meschach_lib/err.c",
+    "meschach_lib/matrixio.c",
+    "meschach_lib/memory.c",
+    "meschach_lib/vecop.c",
+    "meschach_lib/matop.c",
+    "meschach_lib/pxop.c",
+    "meschach_lib/submat.c",
+    "meschach_lib/init.c",
+    "meschach_lib/otherio.c",
+    "meschach_lib/machine.c",
+    "meschach_lib/matlab.c",
+    "meschach_lib/ivecop.c",
+    "meschach_lib/version.c",
+    "meschach_lib/meminfo.c",
+    "meschach_lib/memstat.c",
+    "meschach_lib/lufactor.c",
+    "meschach_lib/solve.c",
+    "meschach_lib/norm.c",
+    "meschach_lib/qrfactor.c",
+    "meschach_lib/hsehldr.c",
+    "meschach_lib/givens.c",
+    "meschach_lib/bdfactor.c",
+    "meschach_lib/iter0.c",
+    "meschach_lib/sparse.c",
+    "meschach_lib/sprow.c",
+    "meschach_lib/zmemory.c",
+    "meschach_lib/zmachine.c"
+  ],
+  "include_directories": [
+    "CUDA",
+    "meschach_lib"
+  ],
+  "shared_memory": "reject_accesses",
+  "timeout_seconds": 240,
+  "input_fixtures": [
+    {
+      "kind": "avi_first_frames",
+      "source": "data/leukocyte/testfile.avi",
+      "path": "data/leukocyte/small.avi",
+      "frames": 1,
+      "width": 48
+    }
+  ],
+  "source_fixes": "workloads/rodinia/leukocyte/native_source_fixes.json",
+  "require_stdout": [
+    "Cells detected:",
+    "Total application run time:"
+  ]
+}

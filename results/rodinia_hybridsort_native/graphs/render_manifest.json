@@ -1,0 +1,10 @@
+{
+  "case": "hybridsort",
+  "layout_engine": "dot",
+  "source_file": "source_simulator.json",
+  "source_sha256": "db06880fd6285e354a76a4b24cd8daafa53a2eb1e7400dc72c1ff0944962cbe2",
+  "nodes": 152,
+  "edges": 378,
+  "gpu_measurements_attached": false,
+  "note": "All nodes and dependencies are retained. SVG supports zoom; PNG is an overview. Colors: orange writes, purple reads, blue uploads, green downloads."
+}

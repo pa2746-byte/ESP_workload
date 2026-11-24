@@ -1,6 +1,6 @@
 # Eight additional Rodinia applications
 
-The source packages originate at revision `9c10d3ea16ddba2ba057cc3951a9efc4c2cc18a4`; each directory retains its provenance. **Four of these eight now have complete bounded source scenarios: DWT2D in the Python AST evaluator, plus Myocyte, Streamcluster and MUMmerGPU in an experimental Clang-instrumented CPU source backend.** The three native scenarios use corrections or smaller/build-specific configurations and do not establish equivalence to the old GPU captures. Heartwall, Huffman, Hybrid Sort and Leukocyte remain pending. Parsing readiness is not graph support. See [native source scope and reproduction](NATIVE_SOURCE_ANALYSIS.md).
+The source packages originate at revision `9c10d3ea16ddba2ba057cc3951a9efc4c2cc18a4`; each directory retains its provenance. **All eight now have complete bounded source scenarios: DWT2D in the Python AST evaluator, plus Myocyte, Streamcluster, MUMmerGPU, Heartwall, Huffman, Hybrid Sort and Leukocyte in an experimental Clang-instrumented CPU source backend.** The native scenarios use corrections or smaller/build-specific configurations and do not establish equivalence to the old GPU captures. Leukocyte is detection-only (zero subsequent tracking frames, zero cells in the crop); Heartwall is initialization-only. Multi-frame tracking remains unvalidated. Parsing readiness is not graph support. See [native source scope and reproduction](NATIVE_SOURCE_ANALYSIS.md).
 
 ## Completed DWT2D source evaluation
 

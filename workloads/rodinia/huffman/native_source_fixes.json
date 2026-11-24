@@ -1,0 +1,50 @@
+[
+  {
+    "path": "cuda/huffman/main_test_cu.cu",
+    "before_sha256": "276346d73ae202defb5714505b36e13846045a081b9f559fb2a43dc586cf4a51",
+    "after_sha256": "ee022680d25bd38178ebe070d1ac230f922c02909a1af5e5bef2bcdd807b74bc",
+    "old": "pack2<<< num_scan_elements/16, 16>>>",
+    "new": "pack2<<< (num_scan_elements+15)/16, 16>>>",
+    "reason": "Bound the final packing launch for small inputs and avoid a shift by the source-type width when the destination bit offset is zero."
+  },
+  {
+    "path": "cuda/huffman/main_test_cu.cu",
+    "before_sha256": "ee022680d25bd38178ebe070d1ac230f922c02909a1af5e5bef2bcdd807b74bc",
+    "after_sha256": "c620ce44c86487e7ff5f504b75186273c70075e5ec138eaf2e48f9fc18123dc9",
+    "old": "num_elements/num_scan_elements);",
+    "new": "num_elements/num_scan_elements, num_scan_elements);",
+    "reason": "Bound the final packing launch for small inputs and avoid a shift by the source-type width when the destination bit offset is zero."
+  },
+  {
+    "path": "cuda/huffman/pack_kernels.cu",
+    "before_sha256": "68ab5d7e95981911672299280d3daa44942cb16fa541ab19bb29f6f5a2069b90",
+    "after_sha256": "d07d8ce733af4ecb969c5ccdd4fb17cb6a6f7d1ba0f5c6c56f8192e38abcff03",
+    "old": "unsigned int original_num_block_elements)",
+    "new": "unsigned int original_num_block_elements, unsigned int num_blocks)",
+    "reason": "Bound the final packing launch for small inputs and avoid a shift by the source-type width when the destination bit offset is zero."
+  },
+  {
+    "path": "cuda/huffman/pack_kernels.cu",
+    "before_sha256": "d07d8ce733af4ecb969c5ccdd4fb17cb6a6f7d1ba0f5c6c56f8192e38abcff03",
+    "after_sha256": "ddeb5b0c9984d64f480640810e24c0aba64b97d06bf27c7e03782211f8f086a5",
+    "old": "unsigned int tid = blockDim.x*blockIdx.x + threadIdx.x;",
+    "new": "unsigned int tid = blockDim.x*blockIdx.x + threadIdx.x;\n    if(tid >= num_blocks) return;",
+    "reason": "Bound the final packing launch for small inputs and avoid a shift by the source-type width when the destination bit offset is zero."
+  },
+  {
+    "path": "cuda/huffman/pack_kernels.cu",
+    "before_sha256": "ddeb5b0c9984d64f480640810e24c0aba64b97d06bf27c7e03782211f8f086a5",
+    "after_sha256": "1a2be99a178aabf0c1c8d131154db1087d989e884bb7889dd2a9069506922fe5",
+    "old": "tmp = dw << 32-bit;",
+    "new": "tmp = bit ? (dw << (32-bit)) : 0u;",
+    "reason": "Bound the final packing launch for small inputs and avoid a shift by the source-type width when the destination bit offset is zero."
+  },
+  {
+    "path": "cuda/huffman/pack_kernels.cu",
+    "before_sha256": "1a2be99a178aabf0c1c8d131154db1087d989e884bb7889dd2a9069506922fe5",
+    "after_sha256": "6b6321be5e6b5b36ae77702788f18df9c3928a86cb5b75945e727fd796610bf8",
+    "old": "dw << 32-bit)",
+    "new": "(bit ? (dw << (32-bit)) : 0u))",
+    "reason": "Bound the final packing launch for small inputs and avoid a shift by the source-type width when the destination bit offset is zero."
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "logs/mummergpu_build.command.json": [
+    "/usr/local/cuda-11.8/bin/nvcc",
+    "-ccbin",
+    "g++-11",
+    "-O3",
+    "-lineinfo",
+    "-std=c++14",
+    "-arch=sm_75",
+    "-include",
+    "/content/rodinia_remaining/20261123T020343856158Z/staged/compat.h",
+    "src/mummergpu.cu",
+    "src/mummergpu_gold.cpp",
+    "src/suffix-tree.cpp",
+    "src/PoolMalloc.cpp",
+    "src/mummergpu_main.cpp",
+    "-Isrc",
+    "-DUNIX",
+    "-Xcompiler",
+    "-fopenmp",
+    "-lcuda",
+    "-lGL",
+    "-lGLU",
+    "-o",
+    "/content/rodinia_remaining/20261123T020343856158Z/staged/cuda/mummergpu/capture_app"
+  ]
+}

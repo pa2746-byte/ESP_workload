@@ -19,7 +19,7 @@ int cudaDeviceReset();
 __device__ double atan(double);
 struct StopWatchInterface;
 float sdkGetTimerValue(StopWatchInterface**);
-void sdkResetTimer(StopWatchInterface**);
+bool sdkResetTimer(StopWatchInterface**);
 __host__ __device__ float4 make_float4(float,float,float,float);
 
 enum cudaTextureAddressMode {cudaAddressModeWrap,cudaAddressModeClamp,cudaAddressModeBorder};

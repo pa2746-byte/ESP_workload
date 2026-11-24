@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render the four bounded source DAGs; SVG retains every node for zooming."""
+"""Render the bounded source DAGs; SVG retains every node for zooming."""
 import hashlib
 import json
 from pathlib import Path
@@ -22,10 +22,15 @@ CASES = {
     'myocyte': ('rodinia_myocyte_native', 'source_simulator.json'),
     'streamcluster': ('rodinia_streamcluster_native', 'source_simulator.json'),
     'mummergpu': ('rodinia_mummergpu_native', 'source_simulator.json'),
+    **{case: (f'rodinia_{case}_native', 'source_simulator.json') for case in ('heartwall','huffman','hybridsort','leukocyte')},
 }
 
 def render(case, directory, filename):
     source = ROOT / 'results' / directory / filename
+    if directory.endswith('_native'):
+        status=json.loads((source.parent/'status.json').read_text())
+        if status.get('status')!='complete':
+            raise RuntimeError(f'{case}: refusing to render an incomplete native dataset')
     data = json.loads(source.read_text())
     nodes, edges = data['nodes'], data.get('edges', data.get('links', []))
     out = source.parent / 'graphs'

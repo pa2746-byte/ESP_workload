@@ -1,12 +1,12 @@
 PARSEC Benchmark Suite
-time = 3.175724s
+time = 1.914998s
 time pgain = 0.000000s
 time pgain_dist = 0.000000s
 time pgain_init = 0.000000s
 time pselect = 0.000006s
-time pspeedy = 0.000029s
-time pshuffle = 0.000010s
-time localSearch = 3.173900s
+time pspeedy = 0.000008s
+time pshuffle = 0.000006s
+time localSearch = 1.913177s
 
 
 ====CUDA Timing info (pgain)====

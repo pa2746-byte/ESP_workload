@@ -14,7 +14,7 @@ class NativeSourceModelTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root=Path(directory);source=root/'main.cu';source.write_text(program)
             transformed,_=instrument(source,root/'build',shared_memory=shared_memory)
-            checked_run(['clang++','-std=c++17','-O0','-ffp-contract=off','-fsanitize=address,undefined',str(transformed),'-o',str(root/'run')])
+            checked_run(['clang++','-std=c++17','-O1','-ffp-contract=off','-fsanitize=address,undefined',str(transformed),'-o',str(root/'run')])
             event_file=root/'events.jsonl'
             result=subprocess.run([str(root/'run')],capture_output=True,text=True,
                 env={**os.environ,'ESP_SOURCE_EVENTS':str(event_file),'ASAN_OPTIONS':'detect_leaks=0:detect_stack_use_after_return=0','UBSAN_OPTIONS':'halt_on_error=1','ESP_SOURCE_SHARED':shared_memory})
@@ -84,6 +84,23 @@ class NativeSourceModelTests(unittest.TestCase):
                 result,_=self.execute('__global__ void work(int *a){'+body+'} int main(){int *a;int host[4];cudaMalloc(&a,16);'+initialize+override+'work<<<1,4>>>(a);return 0;}')
                 self.assertNotEqual(result.returncode,0)
                 self.assertRegex(result.stderr,error)
+
+    def test_math_and_thread_indices_link_across_cuda_translation_units(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory)
+            programs={
+                'first.cu': '__global__ void first(double *a){a[threadIdx.x]=fabs(atan(-1.0));} void run_first(double *a){first<<<1,1>>>(a);}',
+                'second.cu': '__global__ void second(double *a){a[threadIdx.x]+=1;} void run_second(double *a){second<<<1,1>>>(a);}',
+                'main.cpp': 'void run_first(double*);void run_second(double*);int main(){double *a,h;cudaMalloc(&a,8);run_first(a);run_second(a);cudaMemcpy(&h,a,8,cudaMemcpyDeviceToHost);cudaFree(a);return h>1.78&&h<1.79?0:1;}',
+            }
+            generated=[]
+            for name,program in programs.items():
+                source=root/name;source.write_text(program)
+                transformed,_=instrument(source,root/'build')
+                generated.append(str(transformed))
+            checked_run(['clang++','-std=c++17','-fsanitize=address,undefined',*generated,'-o',str(root/'run')])
+            result=subprocess.run([str(root/'run')],capture_output=True,text=True,env={**os.environ,'ESP_SOURCE_EVENTS':str(root/'events.jsonl'),'ASAN_OPTIONS':'detect_leaks=0'})
+            self.assertEqual(result.returncode,0,result.stderr)
 
     def test_interval_graph_handles_large_regions_and_partial_hazards(self):
         size=1<<30

@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "workload": "dwt2d",
+  "attachment_kind": "archived_gpu_reference_evidence",
+  "measured_on_gpu": true,
+  "matched_to_source_scenario": false,
+  "source_graph_enriched": false,
+  "source_launch_mappings": [],
+  "mismatch_reasons": [
+    "The source graph includes corrections absent from this GPU capture.",
+    "CPU/GPU ABI, numerical behavior and per-launch footprint equivalence have not been established."
+  ],
+  "provenance": {
+    "capture": "20261123T005703612561Z",
+    "archive_name": "20261123T005703612561Z.zip",
+    "source_metadata_file": "main_metadata.json",
+    "source_graph_file": "main_simulator.json",
+    "archive_sha256": "2bb699eb0abe5db7c0f5cb1192dfb021d1bf5ab11c496793078511ccd2b515e6",
+    "sqlite_sha256": "c59b55fe12be1e7506a23a4c043a8dedad7e90ea56f2623ba233e84fed89a7d7",
+    "original_cycles_csv_sha256": "3074da41f33916cde12edae8a07449e5da318d5bc2d7a36bece10f7c053d0246",
+    "capture_status_sha256": "b0620cbbfbccf34a68185058156f1b70e363defd63bdc927750c42857a8cc709",
+    "source_metadata_sha256": "ab6afa40e617202095093a6642bbd2e05805e3c092303b76a675d18227dca14c",
+    "source_graph_sha256": "64124f04888e63d2be107614be96073a538cc8b0895ee2b178eb3916f8c286ce"
+  },
+  "captured_arguments": [
+    "-d",
+    "64x64",
+    "-c",
+    "3",
+    "-l",
+    "1",
+    "-5",
+    "input.rgb"
+  ],
+  "source_arguments": [
+    "-d",
+    "64x64",
+    "-c",
+    "3",
+    "-l",
+    "1",
+    "-5",
+    "input.rgb"
+  ],
+  "captured_kernel_count": 4,
+  "source_kernel_count": 4,
+  "nsight_systems": {
+    "kernel_launches": [
+      {
+        "capture_trace_index": 0,
+        "kernel": "void c_CopySrcToComponents<int>(T1 *, T1 *, T1 *, unsigned char *, int)",
+        "start_ns": 635616007,
+        "end_ns": 635620423,
+        "duration_ns": 4416,
+        "grid": [
+          16,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 147
+      },
+      {
+        "capture_trace_index": 1,
+        "kernel": "void dwt_cuda::fdwt53Kernel<(int)64, (int)8>(const int *, int *, int, int, int)",
+        "start_ns": 635836166,
+        "end_ns": 635842054,
+        "duration_ns": 5888,
+        "grid": [
+          1,
+          8,
+          1
+        ],
+        "block": [
+          64,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 155
+      },
+      {
+        "capture_trace_index": 2,
+        "kernel": "void dwt_cuda::fdwt53Kernel<(int)64, (int)8>(const int *, int *, int, int, int)",
+        "start_ns": 635857350,
+        "end_ns": 635863109,
+        "duration_ns": 5759,
+        "grid": [
+          1,
+          8,
+          1
+        ],
+        "block": [
+          64,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 158
+      },
+      {
+        "capture_trace_index": 3,
+        "kernel": "void dwt_cuda::fdwt53Kernel<(int)64, (int)8>(const int *, int *, int, int, int)",
+        "start_ns": 635870565,
+        "end_ns": 635876357,
+        "duration_ns": 5792,
+        "grid": [
+          1,
+          8,
+          1
+        ],
+        "block": [
+          64,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 161
+      }
+    ],
+    "copies": [
+      {
+        "start": 635468552,
+        "end": 635471144,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 145,
+        "globalPid": 281629327097856,
+        "bytes": 12288,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 1,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 2592,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 635659591,
+        "end": 635663367,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 153,
+        "globalPid": 281629327097856,
+        "bytes": 16384,
+        "copyKind": 8,
+        "deprecatedSrcId": null,
+        "srcKind": 2,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 3776,
+        "direction": "Device-to-Device"
+      },
+      {
+        "start": 635849158,
+        "end": 635852966,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 156,
+        "globalPid": 281629327097856,
+        "bytes": 16384,
+        "copyKind": 8,
+        "deprecatedSrcId": null,
+        "srcKind": 2,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 3808,
+        "direction": "Device-to-Device"
+      },
+      {
+        "start": 635864549,
+        "end": 635868261,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 159,
+        "globalPid": 281629327097856,
+        "bytes": 16384,
+        "copyKind": 8,
+        "deprecatedSrcId": null,
+        "srcKind": 2,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 3712,
+        "direction": "Device-to-Device"
+      }
+    ]
+  },
+  "nsight_compute": {
+    "metrics": [
+      {
+        "capture_launch_id": 0,
+        "kernel": "void c_CopySrcToComponents<int>(T1 *, T1 *, T1 *, unsigned char *, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 571.75
+      },
+      {
+        "capture_launch_id": 0,
+        "kernel": "void c_CopySrcToComponents<int>(T1 *, T1 *, T1 *, unsigned char *, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 3225.6
+      },
+      {
+        "capture_launch_id": 1,
+        "kernel": "void dwt_cuda::fdwt53Kernel<64, 8>(const int *, int *, int, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 483.38
+      },
+      {
+        "capture_launch_id": 1,
+        "kernel": "void dwt_cuda::fdwt53Kernel<64, 8>(const int *, int *, int, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4206.2
+      },
+      {
+        "capture_launch_id": 2,
+        "kernel": "void dwt_cuda::fdwt53Kernel<64, 8>(const int *, int *, int, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 396.27
+      },
+      {
+        "capture_launch_id": 2,
+        "kernel": "void dwt_cuda::fdwt53Kernel<64, 8>(const int *, int *, int, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 3802.2
+      },
+      {
+        "capture_launch_id": 3,
+        "kernel": "void dwt_cuda::fdwt53Kernel<64, 8>(const int *, int *, int, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 396.3
+      },
+      {
+        "capture_launch_id": 3,
+        "kernel": "void dwt_cuda::fdwt53Kernel<64, 8>(const int *, int *, int, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 3775.6
+      }
+    ],
+    "collection": "Separate profiled execution; kernel replay; per-kernel SM averages"
+  },
+  "scope": [
+    "Measurements describe the archived captured scenario, not the current bounded source graph.",
+    "Systems timestamps and Compute cycles come from separate runs; their launch IDs are not cross-run identities.",
+    "Cycles are hardware-measured SM averages, not whole-application cycles. No time-to-cycle conversion.",
+    "No timings/cycles are assigned to logical transfer nodes; source graph structure is unchanged."
+  ]
+}

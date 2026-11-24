@@ -25,8 +25,8 @@ JSONs despite different CUDA scheduling constraints.
 
 ## Current status
 
-Source-derived graph generation now covers **twenty workload examples**: four
-original CUDA samples, the additional stream fork-join sample, and fifteen Rodinia analysis cases. The working branch is
+Source-derived graph generation now covers **twenty-eight configured workload examples**: four
+original CUDA samples, the additional stream fork-join sample, and twenty-three Rodinia analysis cases. Eight of the Rodinia scenarios use the bounded configurations described below. The working branch is
 `pa2746-byte-sampleworkloads`. See the [earlier five-application expansion](workloads/rodinia/EXPANSION.md) and the
 [new five-application batch](#source-based-expansion-five-additional-applications) below for configured flows, validation, and graphs.
 
@@ -66,11 +66,52 @@ Independent source-to-graph tests cover the configured inputs, byte regions,
 and dependency policy; see [validation details](workloads/rodinia/VALIDATION.md).
 The original four samples have remote CUDA/Nsight evidence. Nearest Neighbor
 and HotSpot3D also have a [captured GPU comparison](results/rodinia_trace_comparison/README.md).
-The other Rodinia cases, including all five new additions, have not been
-run on a GPU here. None has been validated in the simulator. Host numerical
+GPU capture evidence is also available for the five-application batch and the
+eight additional applications below. Existing captures do not automatically match
+smaller or corrected source scenarios. None has been validated in the simulator. Host numerical
 work and device parameters have the documented abstraction/configuration limits.
 Clang itself was not modified; our Python analyzers that consume its AST were
 extended. Unsupported cases still require additional analysis work.
+
+### Eight additional Rodinia scenarios and GPU measurements
+
+All eight additional applications have complete **bounded source graph datasets**,
+with rendered PNG/SVG graphs:
+
+- **[DWT2D](results/rodinia_dwt2d/README.md):** 64×64 RGB, one-level forward 5/3; 4 launches, 22 transfer nodes, 23 edges. Uses the AST evaluator and corrected filename allocations.
+- **[Myocyte](results/rodinia_myocyte_native/README.md):** corrected communication writes, arguments `1 1 0`; 39 launches, 312 nodes, 883 edges.
+- **[Streamcluster](results/rodinia_streamcluster_native/README.md):** smaller 32-point scenario; 128 launches, 1,495 nodes, 4,256 edges.
+- **[MUMmerGPU](results/rodinia_mummergpu_native/README.md):** tiny inputs, corrected pointer-storage build; 2 launches, 85 nodes, 55 edges.
+- **[Heartwall](results/rodinia_heartwall_native/README.md):** one-frame initialization only; 1 launch, 26 nodes, 63 edges. Tracking is unvalidated.
+- **[Huffman](results/rodinia_huffman_native/README.md):** corrected packing, 2 KB low-entropy input, checked shared blocks and serial stream projection; 44 launches, 193 nodes, 406 edges. Reference-vector comparison passed.
+- **[Hybrid Sort](results/rodinia_hybridsort_native/README.md):** two floats and reduced workgroups, four benchmark iterations; 28 launches, 152 nodes, 378 edges. Sorting comparison passed.
+- **[Leukocyte](results/rodinia_leukocyte_native/README.md):** first-frame detection on a width-48 crop, zero subsequent tracking frames; 2 launches, 20 nodes, 25 edges. This crop detects zero cells; positive-cell behavior and tracking are unvalidated.
+
+The seven native scenarios execute original complete application drivers and
+instrumented kernels on the CPU under an experimental Clang source backend,
+with ASan/UBSan and recorded source/input/backend hashes. This does not establish
+arbitrary-input support, CUDA numerical/ABI/FMA equivalence, general shared-memory
+correctness, or concurrent-stream correctness.
+
+**All eight result directories contain `gpu_measurements.json` and `gpu_capture/`**
+with existing hardware-measured SM cycles, kernel/copy durations and archived
+provenance. These are **reference measurements of the captured scenarios**, not
+matched timing enrichment of the current smaller/corrected source graphs.
+Differences are listed in each sidecar; no measurements are assigned to logical
+transfer nodes. Systems timestamps and Compute cycles come from separate runs.
+Cycles are per-kernel SM averages, not whole-application cycles, and are never
+inferred from elapsed time. Matching reruns are required before source-graph enrichment.
+
+See [scenario scope and reproduction](workloads/rodinia/NATIVE_SOURCE_ANALYSIS.md)
+and [the eight-application overview](workloads/rodinia/REMAINING_EIGHT.md).
+Regenerate reference attachments from the archived ZIPs with:
+
+```sh
+python3 tools/attach_native_gpu_evidence.py --archives /path/to/capture-zips
+```
+
+The attachment and artifact tests verify archive/evidence hashes, exact cycle
+values, duration arithmetic, graph integrity and explicit mismatch gates.
 
 ### Analyzer update: Backpropagation, SRAD and CFD
 
@@ -727,11 +768,9 @@ execution or resulting performance metrics have been validated.
 
 GPU execution and profiling are optional validation tracks, not prerequisites
 for source graph generation. When useful, a GPU run can check numerical results
-and Nsight Systems can check observed transfers and scheduling. Internal GPU
-profiling remains deferred: local hardware-profiling drafts are not part of the
-published workflow, and no remote hardware-counter collection has been performed
-with them. Physical DRAM counters would be separate measurements, not replacements
-for logical buffer volumes.
+and Nsight Systems can check observed transfers and scheduling. Archived Nsight Compute captures provide measured per-kernel SM cycles as
+documented above. Physical DRAM counters would be separate measurements, not
+replacements for logical buffer volumes.
 
 ## Existing tools
 
@@ -765,5 +804,6 @@ loops and integer `switch` statements, opaque host numerical arrays, and
 structurally checked scalar device helpers. LU's host input summary checks
 its size argument before allocating the modeled input buffer. These extensions
 preserve unknown values; they do not infer runtime-dependent addresses or
-simulate kernel arithmetic. There are still three pending additions in the
-[five-application expansion](workloads/rodinia/EXPANSION.md).
+simulate kernel arithmetic. The subsequent additions are documented in the
+[five-application expansion](workloads/rodinia/EXPANSION.md) and the current-status
+sections above.
