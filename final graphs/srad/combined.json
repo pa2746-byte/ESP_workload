@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "workload": "srad",
+  "analyzer_graph": "graph.json",
+  "analyzer_metadata": "metadata.json",
+  "gpu_measurements": "gpu_measurements.json",
+  "relationship": "Launch-checked evidence sidecar; graph nodes and edges unchanged."
+}

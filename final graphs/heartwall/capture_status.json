@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "built": true,
+  "plain_run_passed": true,
+  "trace_collected": true,
+  "cycles_measured": true,
+  "matched_to_source_scenario": false,
+  "numerical_equivalence_established": false,
+  "source_graph_enriched": false,
+  "arguments": [
+    "../../data/heartwall/one_frame.avi",
+    "1"
+  ],
+  "expected_kernel_count": 1,
+  "plain_returncode": 0,
+  "required_stdout_passed": true,
+  "nsys_returncode": 0,
+  "observed_kernel_count": 1,
+  "kernel_count_matches": true,
+  "launch_names_and_geometry_match": true,
+  "cuda_runtime_error_count": 0,
+  "ncu_returncode": 0,
+  "cycle_launch_count": 1,
+  "cycle_count_matches_systems": true,
+  "cycle_count_matches_analyzer": true,
+  "scenario_notes": [
+    "Bounded scenario; numerical correctness and full analyzer/GPU equivalence require separate review.",
+    "Initialization/detection only; tracking not covered. Leukocyte zero-frame tracking diagnostics may print nan/inf."
+  ],
+  "elapsed_wall_seconds": 9.3
+}

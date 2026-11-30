@@ -1,0 +1,10 @@
+{
+  "case": "particlefilter",
+  "layout_engine": "dot",
+  "source_file": "graph.json",
+  "source_sha256": "cac1bfb24416c2b6518fb881af218aed102d11c0c5f01079251d48c2f5c18030",
+  "nodes": 14,
+  "edges": 17,
+  "gpu_measurements_attached": false,
+  "note": "All nodes and dependencies are retained. SVG supports zoom; PNG is an overview. Colors: orange writes, purple reads, blue uploads, green downloads."
+}

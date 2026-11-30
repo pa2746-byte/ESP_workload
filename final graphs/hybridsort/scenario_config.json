@@ -1,0 +1,32 @@
+{
+  "case": "hybridsort",
+  "arguments": [
+    "tiny.txt"
+  ],
+  "translation_units": [
+    "main.cu",
+    "bucketsort.cu",
+    "mergesort.cu"
+  ],
+  "shared_memory": "checked_blocks",
+  "compile_defines": {
+    "__CUDACC__": 1,
+    "VERIFY": 1,
+    "HISTO_WG_SIZE_0": 1,
+    "BUCKET_WG_SIZE_0": 32,
+    "BUCKET_WG_SIZE_1": 1,
+    "MERGE_WG_SIZE_0": 1,
+    "MERGE_WG_SIZE_1": 1
+  },
+  "input_fixtures": [
+    {
+      "kind": "literal",
+      "path": "cuda/hybridsort/tiny.txt",
+      "text": "0.25\n0.75\n"
+    }
+  ],
+  "require_stdout": [
+    "PASSED."
+  ],
+  "timeout_seconds": 240
+}

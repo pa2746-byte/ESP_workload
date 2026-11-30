@@ -1,0 +1,417 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "id": 0,
+      "vol": 80,
+      "src_comp": "cpu",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 1,
+      "vol": 80,
+      "src_comp": "cpu",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 2,
+      "vol": 124,
+      "src_comp": "cpu",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 3,
+      "vol": 124,
+      "src_comp": "cpu",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 4,
+      "vol": 520,
+      "src_comp": "cpu",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 5,
+      "vol": 8160,
+      "src_comp": "cpu",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 6,
+      "vol": 1952256,
+      "src_comp": "cpu",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 7,
+      "vol": 16,
+      "src_comp": "cpu",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 8,
+      "vol": 312132,
+      "src_comp": "mem",
+      "dest_comp": "acc"
+    },
+    {
+      "id": 9,
+      "vol": 80,
+      "src_comp": "mem",
+      "dest_comp": "acc"
+    },
+    {
+      "id": 10,
+      "vol": 80,
+      "src_comp": "mem",
+      "dest_comp": "acc"
+    },
+    {
+      "id": 11,
+      "vol": 124,
+      "src_comp": "mem",
+      "dest_comp": "acc"
+    },
+    {
+      "id": 12,
+      "vol": 124,
+      "src_comp": "mem",
+      "dest_comp": "acc"
+    },
+    {
+      "id": 13,
+      "vol": 16,
+      "src_comp": "mem",
+      "dest_comp": "acc"
+    },
+    {
+      "id": 14,
+      "vol": 2448,
+      "src_comp": "mem",
+      "dest_comp": "acc"
+    },
+    {
+      "id": 15,
+      "vol": 12,
+      "src_comp": "mem",
+      "dest_comp": "acc"
+    },
+    {
+      "id": 16,
+      "vol": 80,
+      "src_comp": "acc",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 17,
+      "vol": 80,
+      "src_comp": "acc",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 18,
+      "vol": 124,
+      "src_comp": "acc",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 19,
+      "vol": 124,
+      "src_comp": "acc",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 20,
+      "vol": 208080,
+      "src_comp": "acc",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 21,
+      "vol": 322524,
+      "src_comp": "acc",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 22,
+      "vol": 80,
+      "src_comp": "mem",
+      "dest_comp": "cpu"
+    },
+    {
+      "id": 23,
+      "vol": 80,
+      "src_comp": "mem",
+      "dest_comp": "cpu"
+    },
+    {
+      "id": 24,
+      "vol": 124,
+      "src_comp": "mem",
+      "dest_comp": "cpu"
+    },
+    {
+      "id": 25,
+      "vol": 124,
+      "src_comp": "mem",
+      "dest_comp": "cpu"
+    }
+  ],
+  "edges": [
+    {
+      "source": 0,
+      "target": 9
+    },
+    {
+      "source": 1,
+      "target": 10
+    },
+    {
+      "source": 2,
+      "target": 11
+    },
+    {
+      "source": 3,
+      "target": 12
+    },
+    {
+      "source": 4,
+      "target": 13
+    },
+    {
+      "source": 5,
+      "target": 14
+    },
+    {
+      "source": 6,
+      "target": 8
+    },
+    {
+      "source": 7,
+      "target": 15
+    },
+    {
+      "source": 8,
+      "target": 16
+    },
+    {
+      "source": 8,
+      "target": 17
+    },
+    {
+      "source": 8,
+      "target": 18
+    },
+    {
+      "source": 8,
+      "target": 19
+    },
+    {
+      "source": 8,
+      "target": 20
+    },
+    {
+      "source": 8,
+      "target": 21
+    },
+    {
+      "source": 9,
+      "target": 16
+    },
+    {
+      "source": 9,
+      "target": 17
+    },
+    {
+      "source": 9,
+      "target": 18
+    },
+    {
+      "source": 9,
+      "target": 19
+    },
+    {
+      "source": 9,
+      "target": 20
+    },
+    {
+      "source": 9,
+      "target": 21
+    },
+    {
+      "source": 10,
+      "target": 16
+    },
+    {
+      "source": 10,
+      "target": 17
+    },
+    {
+      "source": 10,
+      "target": 18
+    },
+    {
+      "source": 10,
+      "target": 19
+    },
+    {
+      "source": 10,
+      "target": 20
+    },
+    {
+      "source": 10,
+      "target": 21
+    },
+    {
+      "source": 11,
+      "target": 16
+    },
+    {
+      "source": 11,
+      "target": 17
+    },
+    {
+      "source": 11,
+      "target": 18
+    },
+    {
+      "source": 11,
+      "target": 19
+    },
+    {
+      "source": 11,
+      "target": 20
+    },
+    {
+      "source": 11,
+      "target": 21
+    },
+    {
+      "source": 12,
+      "target": 16
+    },
+    {
+      "source": 12,
+      "target": 17
+    },
+    {
+      "source": 12,
+      "target": 18
+    },
+    {
+      "source": 12,
+      "target": 19
+    },
+    {
+      "source": 12,
+      "target": 20
+    },
+    {
+      "source": 12,
+      "target": 21
+    },
+    {
+      "source": 13,
+      "target": 16
+    },
+    {
+      "source": 13,
+      "target": 17
+    },
+    {
+      "source": 13,
+      "target": 18
+    },
+    {
+      "source": 13,
+      "target": 19
+    },
+    {
+      "source": 13,
+      "target": 20
+    },
+    {
+      "source": 13,
+      "target": 21
+    },
+    {
+      "source": 14,
+      "target": 16
+    },
+    {
+      "source": 14,
+      "target": 17
+    },
+    {
+      "source": 14,
+      "target": 18
+    },
+    {
+      "source": 14,
+      "target": 19
+    },
+    {
+      "source": 14,
+      "target": 20
+    },
+    {
+      "source": 14,
+      "target": 21
+    },
+    {
+      "source": 15,
+      "target": 16
+    },
+    {
+      "source": 15,
+      "target": 17
+    },
+    {
+      "source": 15,
+      "target": 18
+    },
+    {
+      "source": 15,
+      "target": 19
+    },
+    {
+      "source": 15,
+      "target": 20
+    },
+    {
+      "source": 15,
+      "target": 21
+    },
+    {
+      "source": 16,
+      "target": 22
+    },
+    {
+      "source": 17,
+      "target": 23
+    },
+    {
+      "source": 18,
+      "target": 24
+    },
+    {
+      "source": 19,
+      "target": 25
+    },
+    {
+      "source": 22,
+      "target": 23
+    },
+    {
+      "source": 23,
+      "target": 24
+    },
+    {
+      "source": 24,
+      "target": 25
+    }
+  ]
+}

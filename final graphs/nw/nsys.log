@@ -1,0 +1,19 @@
+WG size of kernel = 16 
+Start Needleman-Wunsch
+Processing top-left matrix
+Processing bottom-right matrix
+Generating '/tmp/nsys-report-0bb9.qdstrm'
+
+[1/1] [0%                          ] nw.nsys-rep
+[1/1] [0%                          ] nw.nsys-rep
+[1/1] [=====31%                    ] nw.nsys-rep
+[1/1] [==============62%           ] nw.nsys-rep
+[1/1] [==============64%           ] nw.nsys-rep
+[1/1] [===============65%          ] nw.nsys-rep
+[1/1] [====================83%     ] nw.nsys-rep
+[1/1] [====================84%     ] nw.nsys-rep
+[1/1] [========================100%] nw.nsys-rep
+[1/1] [========================100%] nw.nsys-rep
+Generated:
+    /content/rodinia_all23/20261130T205921037099Z/results/nw.nsys-rep
+

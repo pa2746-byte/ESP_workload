@@ -1,0 +1,33 @@
+{
+  "status": "complete",
+  "built": true,
+  "plain_run_passed": true,
+  "trace_collected": true,
+  "cycles_measured": true,
+  "matched_to_source_scenario": false,
+  "numerical_equivalence_established": false,
+  "source_graph_enriched": false,
+  "arguments": [
+    "2",
+    "0.5",
+    "4",
+    "4"
+  ],
+  "expected_kernel_count": 10,
+  "plain_returncode": 0,
+  "required_stdout_passed": true,
+  "nsys_returncode": 0,
+  "observed_kernel_count": 10,
+  "kernel_count_matches": true,
+  "launch_names_and_geometry_match": true,
+  "cuda_runtime_error_count": 0,
+  "ncu_returncode": 0,
+  "cycle_launch_count": 10,
+  "cycle_count_matches_systems": true,
+  "cycle_count_matches_analyzer": true,
+  "scenario_notes": [
+    "Bounded scenario; numerical correctness and full analyzer/GPU equivalence require separate review.",
+    "Synthetic numerical input or original generator; shape/operation comparison only, not identity with opaque analyzer host data."
+  ],
+  "elapsed_wall_seconds": 7.87
+}

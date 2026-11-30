@@ -1,0 +1,9 @@
+WG size of kernel = 16 X 16
+pyramidHeight: 2
+gridSize: [16, 16]
+border:[2, 2]
+blockGrid:[2, 2]
+targetBlock:[12, 12]
+Start computing the transient temperature
+Ending simulation
+

@@ -251,7 +251,7 @@ inline int cudaGetDevice(int* id){*id=0;return 0;}
 inline int cudaSetDevice(int id){if(id)esp_source::fail("Unconfigured source device");return 0;}
 inline int cudaGetDeviceProperties(cudaDeviceProp* p,int id){
     if(id)esp_source::fail("Unconfigured source device");std::memset(p,0,sizeof(*p));
-    p->major=7;p->minor=5;p->multiProcessorCount=1;p->warpSize=32;p->deviceOverlap=std::getenv("ESP_SOURCE_SERIAL_STREAMS")&&std::string(std::getenv("ESP_SOURCE_SERIAL_STREAMS"))=="1";p->maxThreadsPerBlock=1024;p->maxThreadsDim[0]=1024;p->maxThreadsDim[1]=1024;p->maxThreadsDim[2]=64;
+    p->major=7;p->minor=5;p->multiProcessorCount=std::getenv("ESP_SOURCE_SM_COUNT")?std::atoi(std::getenv("ESP_SOURCE_SM_COUNT")):1;if(p->multiProcessorCount<1||p->multiProcessorCount>1024)esp_source::fail("Invalid configured SM count");p->warpSize=32;p->deviceOverlap=std::getenv("ESP_SOURCE_SERIAL_STREAMS")&&std::string(std::getenv("ESP_SOURCE_SERIAL_STREAMS"))=="1";p->maxThreadsPerBlock=1024;p->maxThreadsDim[0]=1024;p->maxThreadsDim[1]=1024;p->maxThreadsDim[2]=64;
     p->maxGridSize[0]=2147483647;p->maxGridSize[1]=65535;p->maxGridSize[2]=65535;p->totalGlobalMem=1ull<<30;p->sharedMemPerBlock=49152;
     std::strcpy(p->name,"Configured CPU source execution");return 0;
 }

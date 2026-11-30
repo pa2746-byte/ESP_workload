@@ -1,0 +1,37 @@
+Using device 0: Tesla T4
+Source file:		input.rgb
+ Dimensions:		64x64
+ Components count:	3
+ Bit depth:		8
+ DWT levels:		1
+ Forward transform:	1
+ 9/7 transform:		0
+Loading ipnput: ../../data/dwt2d/input.rgb
+precteno 12288, inputsize 12288
+
+*** 1 stages of 2D forward DWT:
+
+ sliding steps = 1 , gx = 1 , gy = 8 
+fdwt53Kernel in launchFDWT53Kernel has finished
+*** 1 stages of 2D forward DWT:
+
+ sliding steps = 1 , gx = 1 , gy = 8 
+fdwt53Kernel in launchFDWT53Kernel has finished
+*** 1 stages of 2D forward DWT:
+
+ sliding steps = 1 , gx = 1 , gy = 8 
+fdwt53Kernel in launchFDWT53Kernel has finishedGenerating '/tmp/nsys-report-8bfa.qdstrm'
+
+[1/1] [0%                          ] dwt2d.nsys-rep
+[1/1] [0%                          ] dwt2d.nsys-rep
+[1/1] [7%                          ] dwt2d.nsys-rep
+[1/1] [=====29%                    ] dwt2d.nsys-rep
+[1/1] [===========51%              ] dwt2d.nsys-rep
+[1/1] [===========52%              ] dwt2d.nsys-rep
+[1/1] [====================83%     ] dwt2d.nsys-rep
+[1/1] [====================84%     ] dwt2d.nsys-rep
+[1/1] [========================100%] dwt2d.nsys-rep
+[1/1] [========================100%] dwt2d.nsys-rep
+Generated:
+    /content/rodinia_all23/20261130T205921037099Z/results/dwt2d.nsys-rep
+

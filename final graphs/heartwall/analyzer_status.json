@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "backend": "native_source_execution",
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "/Users/priyalagarwal/Desktop/ESP_workload/tools/analyze_native_source.py",
+    "--config",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/heartwall/native_analysis.json",
+    "--staged-dir",
+    "/private/tmp/esp-final-rodinia-source",
+    "--out-dir",
+    "/Users/priyalagarwal/Desktop/ESP_workload/final run/heartwall"
+  ],
+  "configuration_sha256": "3aed7a2bc12d7ba8e574d50e955e9969c52f5dbdf83cf3743168ae5bcc138bb4",
+  "started_utc": "2026-11-24T23:36:30.319063+00:00",
+  "returncode": 0,
+  "launches": 1,
+  "nodes": 26,
+  "edges": 63,
+  "graph_file": "source_simulator.json",
+  "metadata_file": "source_metadata.json",
+  "graph_sha256": "bc6a1510222cb796f3687e1d188b739f5b0fe5d839ac128ccabd02bb29b384d5",
+  "metadata_sha256": "0b8e244c38c3881ebf18df5c33652c055b0d4cd0a399d6a12fe6300c2b26e4d0",
+  "render_status": "complete",
+  "finished_utc": "2026-11-24T23:36:47.532721+00:00"
+}

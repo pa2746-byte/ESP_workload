@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "backend": "configured_ast",
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "/Users/priyalagarwal/Desktop/ESP_workload/export_workload_transfers.py",
+    "--source",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/pathfinder/pathfinder.cu",
+    "--analysis-config",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/pathfinder/analysis.json",
+    "--out-dir",
+    "/Users/priyalagarwal/Desktop/ESP_workload/final run/pathfinder"
+  ],
+  "configuration_sha256": "9be817c0be831cc073ecea2ec5bcfa8f7bce16d3350cf87a6bf166919b6adddf",
+  "started_utc": "2026-11-24T23:50:31.325257+00:00",
+  "returncode": 0,
+  "launches": 2,
+  "nodes": 9,
+  "edges": 11,
+  "graph_file": "pathfinder_simulator.json",
+  "metadata_file": "pathfinder_metadata.json",
+  "graph_sha256": "30007a1b6f5351b4a5405dcf7e2bc8c07a648f62a49da8973b4b4dcece2f65cb",
+  "metadata_sha256": "5db42fcbaf526fe805b61f11c50ece54c536b520615e93a28204fb1bf8c1f1e9",
+  "render_status": "complete",
+  "finished_utc": "2026-11-24T23:50:32.568672+00:00"
+}

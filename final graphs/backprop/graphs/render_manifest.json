@@ -1,0 +1,10 @@
+{
+  "case": "backprop",
+  "layout_engine": "dot",
+  "source_file": "graph.json",
+  "source_sha256": "25951f5c391bffbbe2322dad7d65dac22ef5c0ac8b346c4c59e00ece9ad9bcca",
+  "nodes": 18,
+  "edges": 28,
+  "gpu_measurements_attached": false,
+  "note": "All nodes and dependencies are retained. SVG supports zoom; PNG is an overview. Colors: orange writes, purple reads, blue uploads, green downloads."
+}

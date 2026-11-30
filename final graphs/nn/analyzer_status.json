@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "backend": "configured_ast",
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "/Users/priyalagarwal/Desktop/ESP_workload/export_workload_transfers.py",
+    "--source",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/nn/nn_cuda.cu",
+    "--analysis-config",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/nn/analysis.json",
+    "--out-dir",
+    "/Users/priyalagarwal/Desktop/ESP_workload/final run/nn"
+  ],
+  "configuration_sha256": "61d0723be9c192c64ff10d43585974e7bd535d73b066b5464ef0ce05528e78e7",
+  "started_utc": "2026-11-24T23:50:26.978777+00:00",
+  "returncode": 0,
+  "launches": 1,
+  "nodes": 4,
+  "edges": 3,
+  "graph_file": "nn_cuda_simulator.json",
+  "metadata_file": "nn_cuda_metadata.json",
+  "graph_sha256": "6861024c8d9abb66fa65116ef120dc0c59c717279ff6cf2b80fe7aeb784439db",
+  "metadata_sha256": "56230b2c553e258bc67f6304c70ade386e4afe79577e7f6c07b8201c6b977adc",
+  "render_status": "complete",
+  "finished_utc": "2026-11-24T23:50:34.321830+00:00"
+}

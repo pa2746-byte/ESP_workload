@@ -1,0 +1,19 @@
+Time: 0.000 (s)
+Accuracy: 2.250289e-06
+Generating '/tmp/nsys-report-5975.qdstrm'
+
+[1/1] [0%                          ] hotspot3d.nsys-rep
+[1/1] [0%                          ] hotspot3d.nsys-rep
+[1/1] [8%                          ] hotspot3d.nsys-rep
+[1/1] [=17%                        ] hotspot3d.nsys-rep
+[1/1] [=16%                        ] hotspot3d.nsys-rep
+[1/1] [=======36%                  ] hotspot3d.nsys-rep
+[1/1] [=============59%            ] hotspot3d.nsys-rep
+[1/1] [===================82%      ] hotspot3d.nsys-rep
+[1/1] [====================83%     ] hotspot3d.nsys-rep
+[1/1] [====================84%     ] hotspot3d.nsys-rep
+[1/1] [========================100%] hotspot3d.nsys-rep
+[1/1] [========================100%] hotspot3d.nsys-rep
+Generated:
+    /content/rodinia_all23/20261130T205921037099Z/results/hotspot3d.nsys-rep
+

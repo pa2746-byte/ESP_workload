@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "workload": "nw",
+  "archive_sha256": "f2868bb138a397b92ff1e5f20e7ad3ac05cc2f15f20eac8c530dbb869f3a2f6c",
+  "archive_name": "20261130T205921037099Z.zip",
+  "analyzer_graph_sha256": "f67598b15d9c7e881d276c992e6ba1d4666eb65654f43ba65c96d67aff190bf3",
+  "analyzer_metadata_sha256": "2f23390cd4d6c91ca8836f7ea96a988f3c883b92df5890e802b2d0d5beacb8ff",
+  "capture_manifest_sha256": "77515fe9f22eba771f4427db293d83e545b1879eb59962b6917d8ce9042b3af5",
+  "launch_checks_passed": true,
+  "cuda_runtime_error_count": 0,
+  "systems_observations": [
+    {
+      "sequence_index": 0,
+      "kernel": "needle_cuda_shared_1(int *, int *, int, int, int, int)",
+      "duration_ns": 8992,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        16,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 1,
+      "kernel": "needle_cuda_shared_1(int *, int *, int, int, int, int)",
+      "duration_ns": 8832,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        16,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 2,
+      "kernel": "needle_cuda_shared_2(int *, int *, int, int, int, int)",
+      "duration_ns": 8448,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        16,
+        1,
+        1
+      ]
+    }
+  ],
+  "compute_observations": [
+    {
+      "sequence_index": 0,
+      "profiler_launch_id": "0",
+      "kernel": "needle_cuda_shared_1(int *, int *, int, int, int, int)",
+      "metrics": {
+        "sm__cycles_active.avg": 160.57,
+        "sm__cycles_elapsed.avg": 8099.4
+      }
+    },
+    {
+      "sequence_index": 1,
+      "profiler_launch_id": "1",
+      "kernel": "needle_cuda_shared_1(int *, int *, int, int, int, int)",
+      "metrics": {
+        "sm__cycles_active.avg": 298.95,
+        "sm__cycles_elapsed.avg": 7574.0
+      }
+    },
+    {
+      "sequence_index": 2,
+      "profiler_launch_id": "2",
+      "kernel": "needle_cuda_shared_2(int *, int *, int, int, int, int)",
+      "metrics": {
+        "sm__cycles_active.avg": 145.7,
+        "sm__cycles_elapsed.avg": 7341.8
+      }
+    }
+  ],
+  "compute_launch_sequence_names_match": true,
+  "profiler_runs_are_separate": true,
+  "physical_copy_events_file": "trace_comparison.json",
+  "full_source_scenario_equivalence_established": false,
+  "copy_footprints_verified": false,
+  "dependency_edges_verified": false,
+  "per_transfer_node_timing_assigned": false,
+  "scope": "Per-kernel observations associated by checked sequence and names. Not timings of logical transfer nodes, full numerical validation, or simulator performance."
+}

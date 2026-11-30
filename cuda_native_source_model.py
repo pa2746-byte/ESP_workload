@@ -354,7 +354,11 @@ def analyze_native_case(staged,config,build,out,clang='clang++'):
     out.mkdir(parents=True,exist_ok=True)
     (out/'build.log').write_text(compilation.stderr)
     events=build/'source_events.jsonl'
+    sm_count=config.get('device_multiprocessor_count',1)
+    if type(sm_count) is not int or not 1 <= sm_count <= 1024:
+        raise UnsupportedSource('device_multiprocessor_count must be an integer in 1..1024')
     env={**os.environ,'ESP_SOURCE_EVENTS':str(events),
+         'ESP_SOURCE_SM_COUNT':str(sm_count),
          'ASAN_OPTIONS':'detect_leaks=0:detect_stack_use_after_return=0',
          'UBSAN_OPTIONS':'halt_on_error=1:print_stacktrace=1',
          'ESP_SOURCE_SHARED':config.get('shared_memory','reject'),

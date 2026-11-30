@@ -1,0 +1,10 @@
+{
+  "case": "heartwall",
+  "arguments": ["../../data/heartwall/one_frame.avi", "1"],
+  "translation_units": ["main.cu"],
+  "host_c_translation_units": ["AVI/avilib.c", "AVI/avimod.c"],
+  "include_directories": ["AVI"],
+  "shared_memory": "reject_accesses",
+  "input_fixtures": [{"kind":"avi_first_frames","path":"data/heartwall/one_frame.avi","source":"data/heartwall/test.avi","avi_library":"cuda/heartwall/AVI/avilib.c","frames":1}],
+  "timeout_seconds": 180
+}

@@ -1,0 +1,24 @@
+WG size of kernel 1 = 512, WG size of kernel 2= 4 X 4
+Total Device found: 1
+Device Name 		 - Tesla T4 
+**************************************
+Total Global Memory			 - 15270592 KB
+Shared memory available per block 	 - 48 KB
+Number of registers per thread block 	 - 65536
+Warp size in threads 			 - 32
+Memory Pitch 				 - 2147483647 bytes
+Maximum threads per block 		 - 1024
+Maximum Thread Dimension (block) 	 - 1024 1024 64
+Maximum Thread Dimension (grid) 	 - 2147483647 65535 65535
+Total constant memory 			 - 65536 bytes
+CUDA ver 				 - 7.5
+Clock rate 				 - 1590000 KHz
+Texture Alignment 			 - 512 bytes
+Device Overlap 				 - Allowed
+Number of Multi processors 		 - 40
+
+Create matrix internally in parse, size = 3 
+
+Time total (including memory transfers)	1.348305 sec
+Time for CUDA kernels:	1.113165 sec
+

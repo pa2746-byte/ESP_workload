@@ -1,0 +1,30 @@
+CUDA initialized.
+CUDA! Starting VLC Tests!
+Parameters: num_elements: 512, num_blocks: 2, num_block_threads: 256
+----------------------------
+Time to generate:  0.4 ms
+
+../../data/huffman/uniform.in, 2048 bytes, entropy 1.000000
+
+CPU Encoding time (CPU): 0.034000 (ms)
+CPU Encoded to 256 [B]
+GPU Encoding time (SM64HUFF): 0.013763 (ms)
+Num_blocks to be passed to scan is 2.
+Comparing vectors: 
+PASS! vectors are matching!
+Generating '/tmp/nsys-report-3376.qdstrm'
+
+[1/1] [0%                          ] huffman.nsys-rep
+[1/1] [0%                          ] huffman.nsys-rep
+[1/1] [===========51%              ] huffman.nsys-rep
+[1/1] [============54%             ] huffman.nsys-rep
+[1/1] [=============58%            ] huffman.nsys-rep
+[1/1] [================68%         ] huffman.nsys-rep
+[1/1] [===================79%      ] huffman.nsys-rep
+[1/1] [===================80%      ] huffman.nsys-rep
+[1/1] [===================81%      ] huffman.nsys-rep
+[1/1] [========================100%] huffman.nsys-rep
+[1/1] [========================100%] huffman.nsys-rep
+Generated:
+    /content/rodinia_all23/20261130T205921037099Z/results/huffman.nsys-rep
+

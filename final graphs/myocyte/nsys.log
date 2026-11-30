@@ -1,0 +1,23 @@
+Time spent in different stages of the application:
+0.000000000000 s, 0.000000000000 % : SETUP VARIABLES
+0.499285012484 s, 98.565010070801 % : ALLOCATE CPU MEMORY AND GPU MEMORY
+0.000083999999 s, 0.016582634300 % : READ DATA FROM FILES
+0.007184000220 s, 1.418210148811 % : RUN COMPUTATION
+0.000001000000 s, 0.000197412330 % : FREE MEMORY
+Total time:
+0.506554007530 s
+Generating '/tmp/nsys-report-79ce.qdstrm'
+
+[1/1] [0%                          ] myocyte.nsys-rep
+[1/1] [0%                          ] myocyte.nsys-rep
+[1/1] [6%                          ] myocyte.nsys-rep
+[1/1] [12%                         ] myocyte.nsys-rep
+[1/1] [==19%                       ] myocyte.nsys-rep
+[1/1] [==20%                       ] myocyte.nsys-rep
+[1/1] [==================77%       ] myocyte.nsys-rep
+[1/1] [==================78%       ] myocyte.nsys-rep
+[1/1] [========================100%] myocyte.nsys-rep
+[1/1] [========================100%] myocyte.nsys-rep
+Generated:
+    /content/rodinia_all23/20261130T205921037099Z/results/myocyte.nsys-rep
+

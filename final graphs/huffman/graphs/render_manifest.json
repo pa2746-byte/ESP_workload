@@ -1,0 +1,10 @@
+{
+  "case": "huffman",
+  "layout_engine": "dot",
+  "source_file": "graph.json",
+  "source_sha256": "340f539a044c8236faf1370bc04813fbf68359fc134bde766572241a6cb2aafe",
+  "nodes": 193,
+  "edges": 406,
+  "gpu_measurements_attached": false,
+  "note": "All nodes and dependencies are retained. SVG supports zoom; PNG is an overview. Colors: orange writes, purple reads, blue uploads, green downloads."
+}

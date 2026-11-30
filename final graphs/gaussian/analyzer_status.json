@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "backend": "configured_ast",
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "/Users/priyalagarwal/Desktop/ESP_workload/export_workload_transfers.py",
+    "--source",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/gaussian/gaussian.cu",
+    "--analysis-config",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/gaussian/analysis.json",
+    "--out-dir",
+    "/Users/priyalagarwal/Desktop/ESP_workload/final run/gaussian"
+  ],
+  "configuration_sha256": "9930d8ce50f3e4df09c3637e4efeedccb4c4359072ac24b87ec94bc713e3489e",
+  "started_utc": "2026-11-24T23:36:29.033884+00:00",
+  "returncode": 0,
+  "launches": 4,
+  "nodes": 20,
+  "edges": 39,
+  "graph_file": "gaussian_simulator.json",
+  "metadata_file": "gaussian_metadata.json",
+  "graph_sha256": "5f3c27ba8445a0bacf48277ffc662d1660f25aaade751be77abb03771dbe6760",
+  "metadata_sha256": "e7400b8001b9e8a8e5b5f084570449f47f980eaecb7d43ada1adf9de7a38d079",
+  "render_status": "complete",
+  "finished_utc": "2026-11-24T23:36:30.316468+00:00"
+}

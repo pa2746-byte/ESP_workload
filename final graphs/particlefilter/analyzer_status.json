@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "backend": "configured_ast",
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "/Users/priyalagarwal/Desktop/ESP_workload/export_workload_transfers.py",
+    "--source",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/particlefilter/ex_particle_CUDA_naive_seq.cu",
+    "--analysis-config",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/particlefilter/analysis.json",
+    "--out-dir",
+    "/Users/priyalagarwal/Desktop/ESP_workload/final run/particlefilter"
+  ],
+  "configuration_sha256": "7325198b78ceb949ce94e8891578815915a712efa9d2083a0806e6cf18fd765e",
+  "started_utc": "2026-11-24T23:50:29.231644+00:00",
+  "returncode": 0,
+  "launches": 1,
+  "nodes": 14,
+  "edges": 17,
+  "graph_file": "ex_particle_CUDA_naive_seq_simulator.json",
+  "metadata_file": "ex_particle_CUDA_naive_seq_metadata.json",
+  "graph_sha256": "cac1bfb24416c2b6518fb881af218aed102d11c0c5f01079251d48c2f5c18030",
+  "metadata_sha256": "522f3263fd93a919bd71d263fbacc8696e1c9c5a6a4abf5776b2eeb058a855db",
+  "render_status": "complete",
+  "finished_utc": "2026-11-24T23:50:31.323597+00:00"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "backend": "native_source_execution",
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "/Users/priyalagarwal/Desktop/ESP_workload/tools/analyze_native_source.py",
+    "--config",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/mummergpu/native_analysis.json",
+    "--staged-dir",
+    "/private/tmp/esp-final-rodinia-source",
+    "--out-dir",
+    "/Users/priyalagarwal/Desktop/ESP_workload/final run/mummergpu"
+  ],
+  "configuration_sha256": "225b108cb817abae9b0ce1538a9e2638bcfbc556c034a4d1e5a05c17fc752f77",
+  "started_utc": "2026-11-24T23:49:33.475508+00:00",
+  "returncode": 0,
+  "launches": 2,
+  "nodes": 85,
+  "edges": 55,
+  "graph_file": "source_simulator.json",
+  "metadata_file": "source_metadata.json",
+  "graph_sha256": "3fce4d90cdb31232a106e457a20d0efd9f642b60a3e07d34c7dd4b72e3d02d6b",
+  "metadata_sha256": "ec0b677a27c6e22acdd78f386d0dd7f5002a8513503fa07ddb1545ff92f176fd",
+  "render_status": "complete",
+  "finished_utc": "2026-11-24T23:50:26.977861+00:00"
+}

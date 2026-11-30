@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "workload": "lavamd",
+  "archive_sha256": "f2868bb138a397b92ff1e5f20e7ad3ac05cc2f15f20eac8c530dbb869f3a2f6c",
+  "archive_name": "20261130T205921037099Z.zip",
+  "analyzer_graph_sha256": "5b05a87a337a0e9ad059796772ee58121945395c46635637d95afd55019c8453",
+  "analyzer_metadata_sha256": "578da47c46c9a00912716ceea84c78f5c2c67f03d32a2092c655c245774ffd26",
+  "capture_manifest_sha256": "77515fe9f22eba771f4427db293d83e545b1879eb59962b6917d8ce9042b3af5",
+  "launch_checks_passed": true,
+  "cuda_runtime_error_count": 0,
+  "systems_observations": [
+    {
+      "sequence_index": 0,
+      "kernel": "_Z15kernel_gpu_cuda7par_str7dim_strP7box_strP11FOUR_VECTORPdS4_",
+      "duration_ns": 213882,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        128,
+        1,
+        1
+      ]
+    }
+  ],
+  "compute_observations": [
+    {
+      "sequence_index": 0,
+      "profiler_launch_id": "0",
+      "kernel": "kernel_gpu_cuda(par_str, dim_str, box_str *, FOUR_VECTOR *, double *, FOUR_VECTOR *)",
+      "metrics": {
+        "sm__cycles_active.avg": 6182.68,
+        "sm__cycles_elapsed.avg": 248970.6
+      }
+    }
+  ],
+  "compute_launch_sequence_names_match": true,
+  "profiler_runs_are_separate": true,
+  "physical_copy_events_file": "trace_comparison.json",
+  "full_source_scenario_equivalence_established": false,
+  "copy_footprints_verified": false,
+  "dependency_edges_verified": false,
+  "per_transfer_node_timing_assigned": false,
+  "scope": "Per-kernel observations associated by checked sequence and names. Not timings of logical transfer nodes, full numerical validation, or simulator performance."
+}

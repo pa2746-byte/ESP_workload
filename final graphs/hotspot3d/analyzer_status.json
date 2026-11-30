@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "backend": "configured_ast",
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "/Users/priyalagarwal/Desktop/ESP_workload/export_workload_transfers.py",
+    "--source",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/hotspot3d/3D.cu",
+    "--analysis-config",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/hotspot3d/analysis.json",
+    "--out-dir",
+    "/Users/priyalagarwal/Desktop/ESP_workload/final run/hotspot3d"
+  ],
+  "configuration_sha256": "5c59f93c130924760405c17e888aa39cb6882ef872b21375c17ea303196d358f",
+  "started_utc": "2026-11-24T23:36:50.422833+00:00",
+  "returncode": 0,
+  "launches": 2,
+  "nodes": 9,
+  "edges": 11,
+  "graph_file": "3D_simulator.json",
+  "metadata_file": "3D_metadata.json",
+  "graph_sha256": "bc202e3ea7a8659c441ec5fa5865aaa9557a40ee2bda7d4c4cf0bede8c519aab",
+  "metadata_sha256": "b75fe26f5ec0d934dff666b1295708d9b4af7509db9db1a4ca6bc81d0c0f6693",
+  "render_status": "complete",
+  "finished_utc": "2026-11-24T23:37:02.167176+00:00"
+}

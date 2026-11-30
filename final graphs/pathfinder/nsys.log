@@ -1,0 +1,23 @@
+pyramidHeight: 2
+gridSize: [16]
+border:[2]
+blockSize: 256
+blockGrid:[1]
+targetBlock:[252]
+Generating '/tmp/nsys-report-0cdb.qdstrm'
+
+[1/1] [0%                          ] pathfinder.nsys-rep
+[1/1] [0%                          ] pathfinder.nsys-rep
+[1/1] [14%                         ] pathfinder.nsys-rep
+[1/1] [====28%                     ] pathfinder.nsys-rep
+[1/1] [=========44%                ] pathfinder.nsys-rep
+[1/1] [=============60%            ] pathfinder.nsys-rep
+[1/1] [==============62%           ] pathfinder.nsys-rep
+[1/1] [==============64%           ] pathfinder.nsys-rep
+[1/1] [====================83%     ] pathfinder.nsys-rep
+[1/1] [====================84%     ] pathfinder.nsys-rep
+[1/1] [========================100%] pathfinder.nsys-rep
+[1/1] [========================100%] pathfinder.nsys-rep
+Generated:
+    /content/rodinia_all23/20261130T205921037099Z/results/pathfinder.nsys-rep
+

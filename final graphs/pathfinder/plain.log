@@ -1,0 +1,7 @@
+pyramidHeight: 2
+gridSize: [16]
+border:[2]
+blockSize: 256
+blockGrid:[1]
+targetBlock:[252]
+

@@ -1,0 +1,25 @@
+WG size of kernel = 16 X 16
+pyramidHeight: 2
+gridSize: [16, 16]
+border:[2, 2]
+blockGrid:[2, 2]
+targetBlock:[12, 12]
+Start computing the transient temperature
+Ending simulation
+Generating '/tmp/nsys-report-60c6.qdstrm'
+
+[1/1] [0%                          ] hotspot2d.nsys-rep
+[1/1] [0%                          ] hotspot2d.nsys-rep
+[1/1] [==18%                       ] hotspot2d.nsys-rep
+[1/1] [=====29%                    ] hotspot2d.nsys-rep
+[1/1] [========40%                 ] hotspot2d.nsys-rep
+[1/1] [==============61%           ] hotspot2d.nsys-rep
+[1/1] [===================81%      ] hotspot2d.nsys-rep
+[1/1] [===================82%      ] hotspot2d.nsys-rep
+[1/1] [====================83%     ] hotspot2d.nsys-rep
+[1/1] [====================84%     ] hotspot2d.nsys-rep
+[1/1] [========================100%] hotspot2d.nsys-rep
+[1/1] [========================100%] hotspot2d.nsys-rep
+Generated:
+    /content/rodinia_all23/20261130T205921037099Z/results/hotspot2d.nsys-rep
+

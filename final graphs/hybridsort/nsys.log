@@ -1,0 +1,20 @@
+Sorting list of 2 floats
+Sorting on GPU...done.
+Sorting on CPU...done.
+Checking result...PASSED.
+GPU iterations: 4
+Generating '/tmp/nsys-report-1b10.qdstrm'
+
+[1/1] [0%                          ] hybridsort.nsys-rep
+[1/1] [0%                          ] hybridsort.nsys-rep
+[1/1] [9%                          ] hybridsort.nsys-rep
+[1/1] [=17%                        ] hybridsort.nsys-rep
+[1/1] [====26%                     ] hybridsort.nsys-rep
+[1/1] [====27%                     ] hybridsort.nsys-rep
+[1/1] [===================82%      ] hybridsort.nsys-rep
+[1/1] [====================83%     ] hybridsort.nsys-rep
+[1/1] [========================100%] hybridsort.nsys-rep
+[1/1] [========================100%] hybridsort.nsys-rep
+Generated:
+    /content/rodinia_all23/20261130T205921037099Z/results/hybridsort.nsys-rep
+

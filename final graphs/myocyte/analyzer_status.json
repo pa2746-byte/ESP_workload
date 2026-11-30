@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "backend": "native_source_execution",
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "/Users/priyalagarwal/Desktop/ESP_workload/tools/analyze_native_source.py",
+    "--config",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/myocyte/native_analysis.json",
+    "--staged-dir",
+    "/private/tmp/esp-final-rodinia-source",
+    "--out-dir",
+    "/Users/priyalagarwal/Desktop/ESP_workload/final run/myocyte"
+  ],
+  "configuration_sha256": "c1f049ee4ff1325f18a8f07d20b339953492646d31a715815a774aef12d8e604",
+  "started_utc": "2026-11-24T23:50:15.628181+00:00",
+  "returncode": 0,
+  "launches": 39,
+  "nodes": 312,
+  "edges": 883,
+  "graph_file": "source_simulator.json",
+  "metadata_file": "source_metadata.json",
+  "graph_sha256": "ab12d9e2fe82947a7e6b063eb7374d232f1e9a1b596ac57198d2153e90e3e731",
+  "metadata_sha256": "85459afe978f05f7d4a7d7bb25708a5ac732c33e09e75267be0b78979605e80b",
+  "render_status": "complete",
+  "finished_utc": "2026-11-24T23:50:27.098824+00:00"
+}

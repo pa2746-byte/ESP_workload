@@ -1,0 +1,32 @@
+Time spent in different stages of the application:
+ 0.000002000000 s,  0.000377564371 % : SETUP VARIABLES
+ 0.000004000000 s,  0.000755128742 % : READ COMMAND LINE PARAMETERS
+ 0.057819999754 s, 10.915386199951 % : READ IMAGE FROM FILE
+ 0.000001000000 s,  0.000188782185 % : RESIZE IMAGE
+ 0.471055001020 s, 88.926788330078 % : GPU DRIVER INIT, CPU/GPU SETUP, MEMORY ALLOCATION
+ 0.000006000000 s,  0.001132693025 % : COPY DATA TO CPU->GPU
+ 0.000180999996 s,  0.034169577062 % : EXTRACT IMAGE
+ 0.000199999995 s,  0.037756435573 % : COMPUTE
+ 0.000013000000 s,  0.002454168396 % : COMPRESS IMAGE
+ 0.000013000000 s,  0.002454168396 % : COPY DATA TO GPU->CPU
+ 0.000146999999 s,  0.027750981972 % : SAVE IMAGE INTO FILE
+ 0.000269000011 s,  0.050782404840 % : FREE MEMORY
+Total time:
+0.529711008072 s
+Generating '/tmp/nsys-report-0fae.qdstrm'
+
+[1/1] [0%                          ] srad.nsys-rep
+[1/1] [0%                          ] srad.nsys-rep
+[1/1] [6%                          ] srad.nsys-rep
+[1/1] [12%                         ] srad.nsys-rep
+[1/1] [=====29%                    ] srad.nsys-rep
+[1/1] [=========46%                ] srad.nsys-rep
+[1/1] [==========48%               ] srad.nsys-rep
+[1/1] [===========50%              ] srad.nsys-rep
+[1/1] [====================83%     ] srad.nsys-rep
+[1/1] [====================84%     ] srad.nsys-rep
+[1/1] [========================100%] srad.nsys-rep
+[1/1] [========================100%] srad.nsys-rep
+Generated:
+    /content/rodinia_all23/20261130T205921037099Z/results/srad.nsys-rep
+

@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "backend": "configured_ast",
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "/Users/priyalagarwal/Desktop/ESP_workload/export_workload_transfers.py",
+    "--source",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/backprop/backprop_cuda.cu",
+    "--analysis-config",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/backprop/analysis.json",
+    "--out-dir",
+    "/Users/priyalagarwal/Desktop/ESP_workload/final run/backprop"
+  ],
+  "configuration_sha256": "28d358d62eb49d4d1ae46a0ca426cd27a4fc6f83be6be602088f985f3c215a98",
+  "started_utc": "2026-11-24T23:36:17.791783+00:00",
+  "returncode": 0,
+  "launches": 2,
+  "nodes": 18,
+  "edges": 28,
+  "graph_file": "backprop_cuda_simulator.json",
+  "metadata_file": "backprop_cuda_metadata.json",
+  "graph_sha256": "25951f5c391bffbbe2322dad7d65dac22ef5c0ac8b346c4c59e00ece9ad9bcca",
+  "metadata_sha256": "a84b2ea96e4a9df10dc6119c121b62c15335b9abfbfe631a6f84797c4ccec2ed",
+  "render_status": "complete",
+  "finished_utc": "2026-11-24T23:36:19.893787+00:00"
+}

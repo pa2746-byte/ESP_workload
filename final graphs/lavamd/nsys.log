@@ -1,0 +1,27 @@
+thread block size of kernel = 128 
+Configuration used: boxes1d = 1
+Time spent in different stages of GPU_CUDA KERNEL:
+ 0.470647007227 s, 99.859962463379 % : GPU: SET DEVICE / DRIVER INIT
+ 0.000146999999 s,  0.031189862639 % : GPU MEM: ALO
+ 0.000051999999 s,  0.011033147573 % : GPU MEM: COPY IN
+ 0.000330000010 s,  0.070018053055 % : GPU: KERNEL
+ 0.000023000001 s,  0.004880046472 % : GPU MEM: COPY OUT
+ 0.000108000000 s,  0.022915000096 % : GPU MEM: FRE
+Total time:
+0.471307009459 s
+Generating '/tmp/nsys-report-90f5.qdstrm'
+
+[1/1] [0%                          ] lavamd.nsys-rep
+[1/1] [0%                          ] lavamd.nsys-rep
+[1/1] [==21%                       ] lavamd.nsys-rep
+[1/1] [==========49%               ] lavamd.nsys-rep
+[1/1] [==================78%       ] lavamd.nsys-rep
+[1/1] [===================80%      ] lavamd.nsys-rep
+[1/1] [===================82%      ] lavamd.nsys-rep
+[1/1] [====================83%     ] lavamd.nsys-rep
+[1/1] [====================84%     ] lavamd.nsys-rep
+[1/1] [========================100%] lavamd.nsys-rep
+[1/1] [========================100%] lavamd.nsys-rep
+Generated:
+    /content/rodinia_all23/20261130T205921037099Z/results/lavamd.nsys-rep
+

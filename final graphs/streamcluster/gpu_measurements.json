@@ -1,0 +1,3095 @@
+{
+  "schema_version": 1,
+  "workload": "streamcluster",
+  "archive_sha256": "f2868bb138a397b92ff1e5f20e7ad3ac05cc2f15f20eac8c530dbb869f3a2f6c",
+  "archive_name": "20261130T205921037099Z.zip",
+  "analyzer_graph_sha256": "209599b77384ac56a709ba64f14b71fc0bb4fa56b0543f0c6357e6dd6f4b6693",
+  "analyzer_metadata_sha256": "879e3105c486e2307fe87c4a943e36edf0abd7a50e5b162083d2c914c79eef84",
+  "capture_manifest_sha256": "77515fe9f22eba771f4427db293d83e545b1879eb59962b6917d8ce9042b3af5",
+  "launch_checks_passed": true,
+  "cuda_runtime_error_count": 0,
+  "systems_observations": [
+    {
+      "sequence_index": 0,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 5343,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 1,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4832,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 2,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 3,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 4,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4480,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 5,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4639,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 6,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 7,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 8,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4512,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 9,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4704,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 10,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4704,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 11,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4703,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 12,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4448,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 13,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4704,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 14,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4639,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 15,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 16,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 17,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4512,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 18,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4704,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 19,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4704,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 20,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4640,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 21,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4512,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 22,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4640,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 23,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4639,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 24,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4640,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 25,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4512,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 26,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4640,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 27,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 28,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4671,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 29,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4480,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 30,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4640,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 31,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 32,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4640,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 33,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 34,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 35,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4480,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 36,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 37,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 38,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 39,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4512,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 40,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4640,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 41,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4704,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 42,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 43,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4480,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 44,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4640,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 45,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 46,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4640,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 47,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4448,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 48,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 49,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 50,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4448,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 51,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4640,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 52,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4800,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 53,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 54,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4480,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 55,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 5024,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 56,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 57,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4960,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 58,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4512,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 59,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 60,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 61,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4640,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 62,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4480,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 63,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 64,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 65,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4671,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 66,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4447,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 67,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4703,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 68,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4640,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 69,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 70,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4480,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 71,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 72,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4671,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 73,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4639,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 74,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4480,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 75,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 76,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 77,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 78,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4448,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 79,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4704,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 80,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4639,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 81,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 82,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 83,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4512,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 84,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4704,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 85,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 86,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 87,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4896,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 88,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4704,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 89,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4736,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 90,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4704,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 91,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 92,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 93,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4703,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 94,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 95,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 96,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4704,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 97,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 98,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4640,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 99,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4671,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 100,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 101,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 102,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 103,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4704,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 104,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4640,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 105,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 106,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4640,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 107,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 108,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 109,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4704,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 110,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4704,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 111,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4704,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 112,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4640,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 113,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 114,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 115,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4640,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 116,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 117,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 118,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 119,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4671,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 120,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4640,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 121,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4704,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 122,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 123,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4640,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 124,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 125,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4704,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 126,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 5056,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 127,
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "duration_ns": 4672,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    }
+  ],
+  "compute_observations": [
+    {
+      "sequence_index": 0,
+      "profiler_launch_id": "0",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 76.72,
+        "sm__cycles_elapsed.avg": 4683.8
+      }
+    },
+    {
+      "sequence_index": 1,
+      "profiler_launch_id": "1",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 59.6,
+        "sm__cycles_elapsed.avg": 3820.4
+      }
+    },
+    {
+      "sequence_index": 2,
+      "profiler_launch_id": "2",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.23,
+        "sm__cycles_elapsed.avg": 3771.4
+      }
+    },
+    {
+      "sequence_index": 3,
+      "profiler_launch_id": "3",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.12,
+        "sm__cycles_elapsed.avg": 3766.2
+      }
+    },
+    {
+      "sequence_index": 4,
+      "profiler_launch_id": "4",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 53.42,
+        "sm__cycles_elapsed.avg": 3582.6
+      }
+    },
+    {
+      "sequence_index": 5,
+      "profiler_launch_id": "5",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.02,
+        "sm__cycles_elapsed.avg": 3767.6
+      }
+    },
+    {
+      "sequence_index": 6,
+      "profiler_launch_id": "6",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.08,
+        "sm__cycles_elapsed.avg": 3757.0
+      }
+    },
+    {
+      "sequence_index": 7,
+      "profiler_launch_id": "7",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.95,
+        "sm__cycles_elapsed.avg": 3763.6
+      }
+    },
+    {
+      "sequence_index": 8,
+      "profiler_launch_id": "8",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 53.3,
+        "sm__cycles_elapsed.avg": 3583.2
+      }
+    },
+    {
+      "sequence_index": 9,
+      "profiler_launch_id": "9",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.9,
+        "sm__cycles_elapsed.avg": 3763.0
+      }
+    },
+    {
+      "sequence_index": 10,
+      "profiler_launch_id": "10",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.08,
+        "sm__cycles_elapsed.avg": 3776.0
+      }
+    },
+    {
+      "sequence_index": 11,
+      "profiler_launch_id": "11",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.92,
+        "sm__cycles_elapsed.avg": 3767.0
+      }
+    },
+    {
+      "sequence_index": 12,
+      "profiler_launch_id": "12",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 53.3,
+        "sm__cycles_elapsed.avg": 3583.6
+      }
+    },
+    {
+      "sequence_index": 13,
+      "profiler_launch_id": "13",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.8,
+        "sm__cycles_elapsed.avg": 3763.4
+      }
+    },
+    {
+      "sequence_index": 14,
+      "profiler_launch_id": "14",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.0,
+        "sm__cycles_elapsed.avg": 3772.6
+      }
+    },
+    {
+      "sequence_index": 15,
+      "profiler_launch_id": "15",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.92,
+        "sm__cycles_elapsed.avg": 3765.6
+      }
+    },
+    {
+      "sequence_index": 16,
+      "profiler_launch_id": "16",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.02,
+        "sm__cycles_elapsed.avg": 3770.6
+      }
+    },
+    {
+      "sequence_index": 17,
+      "profiler_launch_id": "17",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 53.17,
+        "sm__cycles_elapsed.avg": 3577.4
+      }
+    },
+    {
+      "sequence_index": 18,
+      "profiler_launch_id": "18",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.95,
+        "sm__cycles_elapsed.avg": 3768.8
+      }
+    },
+    {
+      "sequence_index": 19,
+      "profiler_launch_id": "19",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.92,
+        "sm__cycles_elapsed.avg": 3768.8
+      }
+    },
+    {
+      "sequence_index": 20,
+      "profiler_launch_id": "20",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.02,
+        "sm__cycles_elapsed.avg": 3769.2
+      }
+    },
+    {
+      "sequence_index": 21,
+      "profiler_launch_id": "21",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 53.2,
+        "sm__cycles_elapsed.avg": 3580.0
+      }
+    },
+    {
+      "sequence_index": 22,
+      "profiler_launch_id": "22",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.0,
+        "sm__cycles_elapsed.avg": 3770.0
+      }
+    },
+    {
+      "sequence_index": 23,
+      "profiler_launch_id": "23",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.92,
+        "sm__cycles_elapsed.avg": 3769.6
+      }
+    },
+    {
+      "sequence_index": 24,
+      "profiler_launch_id": "24",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.02,
+        "sm__cycles_elapsed.avg": 3772.8
+      }
+    },
+    {
+      "sequence_index": 25,
+      "profiler_launch_id": "25",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 53.17,
+        "sm__cycles_elapsed.avg": 3576.8
+      }
+    },
+    {
+      "sequence_index": 26,
+      "profiler_launch_id": "26",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.98,
+        "sm__cycles_elapsed.avg": 3770.4
+      }
+    },
+    {
+      "sequence_index": 27,
+      "profiler_launch_id": "27",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.92,
+        "sm__cycles_elapsed.avg": 3767.2
+      }
+    },
+    {
+      "sequence_index": 28,
+      "profiler_launch_id": "28",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.1,
+        "sm__cycles_elapsed.avg": 3773.2
+      }
+    },
+    {
+      "sequence_index": 29,
+      "profiler_launch_id": "29",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 53.17,
+        "sm__cycles_elapsed.avg": 3574.6
+      }
+    },
+    {
+      "sequence_index": 30,
+      "profiler_launch_id": "30",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.98,
+        "sm__cycles_elapsed.avg": 3772.2
+      }
+    },
+    {
+      "sequence_index": 31,
+      "profiler_launch_id": "31",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.92,
+        "sm__cycles_elapsed.avg": 3764.0
+      }
+    },
+    {
+      "sequence_index": 32,
+      "profiler_launch_id": "32",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.95,
+        "sm__cycles_elapsed.avg": 3768.6
+      }
+    },
+    {
+      "sequence_index": 33,
+      "profiler_launch_id": "33",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.98,
+        "sm__cycles_elapsed.avg": 3767.2
+      }
+    },
+    {
+      "sequence_index": 34,
+      "profiler_launch_id": "34",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.05,
+        "sm__cycles_elapsed.avg": 3771.8
+      }
+    },
+    {
+      "sequence_index": 35,
+      "profiler_launch_id": "35",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 53.17,
+        "sm__cycles_elapsed.avg": 3575.4
+      }
+    },
+    {
+      "sequence_index": 36,
+      "profiler_launch_id": "36",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.92,
+        "sm__cycles_elapsed.avg": 3767.4
+      }
+    },
+    {
+      "sequence_index": 37,
+      "profiler_launch_id": "37",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.92,
+        "sm__cycles_elapsed.avg": 3766.0
+      }
+    },
+    {
+      "sequence_index": 38,
+      "profiler_launch_id": "38",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.17,
+        "sm__cycles_elapsed.avg": 3778.8
+      }
+    },
+    {
+      "sequence_index": 39,
+      "profiler_launch_id": "39",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 53.25,
+        "sm__cycles_elapsed.avg": 3582.0
+      }
+    },
+    {
+      "sequence_index": 40,
+      "profiler_launch_id": "40",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.92,
+        "sm__cycles_elapsed.avg": 3767.2
+      }
+    },
+    {
+      "sequence_index": 41,
+      "profiler_launch_id": "41",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.98,
+        "sm__cycles_elapsed.avg": 3770.0
+      }
+    },
+    {
+      "sequence_index": 42,
+      "profiler_launch_id": "42",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.1,
+        "sm__cycles_elapsed.avg": 3774.4
+      }
+    },
+    {
+      "sequence_index": 43,
+      "profiler_launch_id": "43",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 53.17,
+        "sm__cycles_elapsed.avg": 3580.4
+      }
+    },
+    {
+      "sequence_index": 44,
+      "profiler_launch_id": "44",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.95,
+        "sm__cycles_elapsed.avg": 3768.2
+      }
+    },
+    {
+      "sequence_index": 45,
+      "profiler_launch_id": "45",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.98,
+        "sm__cycles_elapsed.avg": 3768.8
+      }
+    },
+    {
+      "sequence_index": 46,
+      "profiler_launch_id": "46",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.1,
+        "sm__cycles_elapsed.avg": 3772.0
+      }
+    },
+    {
+      "sequence_index": 47,
+      "profiler_launch_id": "47",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 53.23,
+        "sm__cycles_elapsed.avg": 3578.2
+      }
+    },
+    {
+      "sequence_index": 48,
+      "profiler_launch_id": "48",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.12,
+        "sm__cycles_elapsed.avg": 3776.0
+      }
+    },
+    {
+      "sequence_index": 49,
+      "profiler_launch_id": "49",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.83,
+        "sm__cycles_elapsed.avg": 3761.4
+      }
+    },
+    {
+      "sequence_index": 50,
+      "profiler_launch_id": "50",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 53.27,
+        "sm__cycles_elapsed.avg": 3582.0
+      }
+    },
+    {
+      "sequence_index": 51,
+      "profiler_launch_id": "51",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.92,
+        "sm__cycles_elapsed.avg": 3769.0
+      }
+    },
+    {
+      "sequence_index": 52,
+      "profiler_launch_id": "52",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.08,
+        "sm__cycles_elapsed.avg": 3771.4
+      }
+    },
+    {
+      "sequence_index": 53,
+      "profiler_launch_id": "53",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.8,
+        "sm__cycles_elapsed.avg": 3763.0
+      }
+    },
+    {
+      "sequence_index": 54,
+      "profiler_launch_id": "54",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 53.27,
+        "sm__cycles_elapsed.avg": 3582.6
+      }
+    },
+    {
+      "sequence_index": 55,
+      "profiler_launch_id": "55",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.98,
+        "sm__cycles_elapsed.avg": 3766.8
+      }
+    },
+    {
+      "sequence_index": 56,
+      "profiler_launch_id": "56",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.1,
+        "sm__cycles_elapsed.avg": 3773.8
+      }
+    },
+    {
+      "sequence_index": 57,
+      "profiler_launch_id": "57",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.88,
+        "sm__cycles_elapsed.avg": 3764.0
+      }
+    },
+    {
+      "sequence_index": 58,
+      "profiler_launch_id": "58",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 53.3,
+        "sm__cycles_elapsed.avg": 3581.6
+      }
+    },
+    {
+      "sequence_index": 59,
+      "profiler_launch_id": "59",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.95,
+        "sm__cycles_elapsed.avg": 3766.8
+      }
+    },
+    {
+      "sequence_index": 60,
+      "profiler_launch_id": "60",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.1,
+        "sm__cycles_elapsed.avg": 3768.6
+      }
+    },
+    {
+      "sequence_index": 61,
+      "profiler_launch_id": "61",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.85,
+        "sm__cycles_elapsed.avg": 3764.8
+      }
+    },
+    {
+      "sequence_index": 62,
+      "profiler_launch_id": "62",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 53.33,
+        "sm__cycles_elapsed.avg": 3584.2
+      }
+    },
+    {
+      "sequence_index": 63,
+      "profiler_launch_id": "63",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.95,
+        "sm__cycles_elapsed.avg": 3769.2
+      }
+    },
+    {
+      "sequence_index": 64,
+      "profiler_launch_id": "64",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.02,
+        "sm__cycles_elapsed.avg": 3773.6
+      }
+    },
+    {
+      "sequence_index": 65,
+      "profiler_launch_id": "65",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.85,
+        "sm__cycles_elapsed.avg": 3763.2
+      }
+    },
+    {
+      "sequence_index": 66,
+      "profiler_launch_id": "66",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 53.35,
+        "sm__cycles_elapsed.avg": 3585.8
+      }
+    },
+    {
+      "sequence_index": 67,
+      "profiler_launch_id": "67",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.92,
+        "sm__cycles_elapsed.avg": 3765.6
+      }
+    },
+    {
+      "sequence_index": 68,
+      "profiler_launch_id": "68",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.08,
+        "sm__cycles_elapsed.avg": 3775.8
+      }
+    },
+    {
+      "sequence_index": 69,
+      "profiler_launch_id": "69",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.85,
+        "sm__cycles_elapsed.avg": 3765.2
+      }
+    },
+    {
+      "sequence_index": 70,
+      "profiler_launch_id": "70",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 53.25,
+        "sm__cycles_elapsed.avg": 3578.8
+      }
+    },
+    {
+      "sequence_index": 71,
+      "profiler_launch_id": "71",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.0,
+        "sm__cycles_elapsed.avg": 3765.4
+      }
+    },
+    {
+      "sequence_index": 72,
+      "profiler_launch_id": "72",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.1,
+        "sm__cycles_elapsed.avg": 3772.8
+      }
+    },
+    {
+      "sequence_index": 73,
+      "profiler_launch_id": "73",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.88,
+        "sm__cycles_elapsed.avg": 3769.4
+      }
+    },
+    {
+      "sequence_index": 74,
+      "profiler_launch_id": "74",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 53.27,
+        "sm__cycles_elapsed.avg": 3579.2
+      }
+    },
+    {
+      "sequence_index": 75,
+      "profiler_launch_id": "75",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.98,
+        "sm__cycles_elapsed.avg": 3770.2
+      }
+    },
+    {
+      "sequence_index": 76,
+      "profiler_launch_id": "76",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.08,
+        "sm__cycles_elapsed.avg": 3773.0
+      }
+    },
+    {
+      "sequence_index": 77,
+      "profiler_launch_id": "77",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.8,
+        "sm__cycles_elapsed.avg": 3763.6
+      }
+    },
+    {
+      "sequence_index": 78,
+      "profiler_launch_id": "78",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 53.33,
+        "sm__cycles_elapsed.avg": 3581.6
+      }
+    },
+    {
+      "sequence_index": 79,
+      "profiler_launch_id": "79",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.0,
+        "sm__cycles_elapsed.avg": 3765.6
+      }
+    },
+    {
+      "sequence_index": 80,
+      "profiler_launch_id": "80",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.98,
+        "sm__cycles_elapsed.avg": 3771.0
+      }
+    },
+    {
+      "sequence_index": 81,
+      "profiler_launch_id": "81",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 57.95,
+        "sm__cycles_elapsed.avg": 3765.8
+      }
+    },
+    {
+      "sequence_index": 82,
+      "profiler_launch_id": "82",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.1,
+        "sm__cycles_elapsed.avg": 3773.0
+      }
+    },
+    {
+      "sequence_index": 83,
+      "profiler_launch_id": "83",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 53.17,
+        "sm__cycles_elapsed.avg": 3577.8
+      }
+    },
+    {
+      "sequence_index": 84,
+      "profiler_launch_id": "84",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.15,
+        "sm__cycles_elapsed.avg": 3791.0
+      }
+    },
+    {
+      "sequence_index": 85,
+      "profiler_launch_id": "85",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.12,
+        "sm__cycles_elapsed.avg": 3773.8
+      }
+    },
+    {
+      "sequence_index": 86,
+      "profiler_launch_id": "86",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.23,
+        "sm__cycles_elapsed.avg": 3794.8
+      }
+    },
+    {
+      "sequence_index": 87,
+      "profiler_launch_id": "87",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.12,
+        "sm__cycles_elapsed.avg": 3772.4
+      }
+    },
+    {
+      "sequence_index": 88,
+      "profiler_launch_id": "88",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.1,
+        "sm__cycles_elapsed.avg": 3790.8
+      }
+    },
+    {
+      "sequence_index": 89,
+      "profiler_launch_id": "89",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.15,
+        "sm__cycles_elapsed.avg": 3776.6
+      }
+    },
+    {
+      "sequence_index": 90,
+      "profiler_launch_id": "90",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.27,
+        "sm__cycles_elapsed.avg": 3794.6
+      }
+    },
+    {
+      "sequence_index": 91,
+      "profiler_launch_id": "91",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.05,
+        "sm__cycles_elapsed.avg": 3770.4
+      }
+    },
+    {
+      "sequence_index": 92,
+      "profiler_launch_id": "92",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.1,
+        "sm__cycles_elapsed.avg": 3787.4
+      }
+    },
+    {
+      "sequence_index": 93,
+      "profiler_launch_id": "93",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.1,
+        "sm__cycles_elapsed.avg": 3777.6
+      }
+    },
+    {
+      "sequence_index": 94,
+      "profiler_launch_id": "94",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.25,
+        "sm__cycles_elapsed.avg": 3796.8
+      }
+    },
+    {
+      "sequence_index": 95,
+      "profiler_launch_id": "95",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.1,
+        "sm__cycles_elapsed.avg": 3772.8
+      }
+    },
+    {
+      "sequence_index": 96,
+      "profiler_launch_id": "96",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.12,
+        "sm__cycles_elapsed.avg": 3789.0
+      }
+    },
+    {
+      "sequence_index": 97,
+      "profiler_launch_id": "97",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.12,
+        "sm__cycles_elapsed.avg": 3771.8
+      }
+    },
+    {
+      "sequence_index": 98,
+      "profiler_launch_id": "98",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.25,
+        "sm__cycles_elapsed.avg": 3798.6
+      }
+    },
+    {
+      "sequence_index": 99,
+      "profiler_launch_id": "99",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.08,
+        "sm__cycles_elapsed.avg": 3769.2
+      }
+    },
+    {
+      "sequence_index": 100,
+      "profiler_launch_id": "100",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.33,
+        "sm__cycles_elapsed.avg": 3804.6
+      }
+    },
+    {
+      "sequence_index": 101,
+      "profiler_launch_id": "101",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.33,
+        "sm__cycles_elapsed.avg": 3786.2
+      }
+    },
+    {
+      "sequence_index": 102,
+      "profiler_launch_id": "102",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.38,
+        "sm__cycles_elapsed.avg": 3809.2
+      }
+    },
+    {
+      "sequence_index": 103,
+      "profiler_launch_id": "103",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.4,
+        "sm__cycles_elapsed.avg": 3787.0
+      }
+    },
+    {
+      "sequence_index": 104,
+      "profiler_launch_id": "104",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.33,
+        "sm__cycles_elapsed.avg": 3801.6
+      }
+    },
+    {
+      "sequence_index": 105,
+      "profiler_launch_id": "105",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.35,
+        "sm__cycles_elapsed.avg": 3787.2
+      }
+    },
+    {
+      "sequence_index": 106,
+      "profiler_launch_id": "106",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.42,
+        "sm__cycles_elapsed.avg": 3806.0
+      }
+    },
+    {
+      "sequence_index": 107,
+      "profiler_launch_id": "107",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.1,
+        "sm__cycles_elapsed.avg": 3768.8
+      }
+    },
+    {
+      "sequence_index": 108,
+      "profiler_launch_id": "108",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.2,
+        "sm__cycles_elapsed.avg": 3799.2
+      }
+    },
+    {
+      "sequence_index": 109,
+      "profiler_launch_id": "109",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.3,
+        "sm__cycles_elapsed.avg": 3790.4
+      }
+    },
+    {
+      "sequence_index": 110,
+      "profiler_launch_id": "110",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.4,
+        "sm__cycles_elapsed.avg": 3807.6
+      }
+    },
+    {
+      "sequence_index": 111,
+      "profiler_launch_id": "111",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.25,
+        "sm__cycles_elapsed.avg": 3787.6
+      }
+    },
+    {
+      "sequence_index": 112,
+      "profiler_launch_id": "112",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.5,
+        "sm__cycles_elapsed.avg": 3793.6
+      }
+    },
+    {
+      "sequence_index": 113,
+      "profiler_launch_id": "113",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.33,
+        "sm__cycles_elapsed.avg": 3807.6
+      }
+    },
+    {
+      "sequence_index": 114,
+      "profiler_launch_id": "114",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.42,
+        "sm__cycles_elapsed.avg": 3790.6
+      }
+    },
+    {
+      "sequence_index": 115,
+      "profiler_launch_id": "115",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.27,
+        "sm__cycles_elapsed.avg": 3797.2
+      }
+    },
+    {
+      "sequence_index": 116,
+      "profiler_launch_id": "116",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.38,
+        "sm__cycles_elapsed.avg": 3794.8
+      }
+    },
+    {
+      "sequence_index": 117,
+      "profiler_launch_id": "117",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.25,
+        "sm__cycles_elapsed.avg": 3806.4
+      }
+    },
+    {
+      "sequence_index": 118,
+      "profiler_launch_id": "118",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.38,
+        "sm__cycles_elapsed.avg": 3786.0
+      }
+    },
+    {
+      "sequence_index": 119,
+      "profiler_launch_id": "119",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.25,
+        "sm__cycles_elapsed.avg": 3798.6
+      }
+    },
+    {
+      "sequence_index": 120,
+      "profiler_launch_id": "120",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.45,
+        "sm__cycles_elapsed.avg": 3794.0
+      }
+    },
+    {
+      "sequence_index": 121,
+      "profiler_launch_id": "121",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.27,
+        "sm__cycles_elapsed.avg": 3803.0
+      }
+    },
+    {
+      "sequence_index": 122,
+      "profiler_launch_id": "122",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.35,
+        "sm__cycles_elapsed.avg": 3791.2
+      }
+    },
+    {
+      "sequence_index": 123,
+      "profiler_launch_id": "123",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.2,
+        "sm__cycles_elapsed.avg": 3794.2
+      }
+    },
+    {
+      "sequence_index": 124,
+      "profiler_launch_id": "124",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.48,
+        "sm__cycles_elapsed.avg": 3798.0
+      }
+    },
+    {
+      "sequence_index": 125,
+      "profiler_launch_id": "125",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.4,
+        "sm__cycles_elapsed.avg": 3807.8
+      }
+    },
+    {
+      "sequence_index": 126,
+      "profiler_launch_id": "126",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.35,
+        "sm__cycles_elapsed.avg": 3792.6
+      }
+    },
+    {
+      "sequence_index": 127,
+      "profiler_launch_id": "127",
+      "kernel": "kernel_compute_cost(int, int, long, Point *, int, int, float *, float *, int *, bool *)",
+      "metrics": {
+        "sm__cycles_active.avg": 58.15,
+        "sm__cycles_elapsed.avg": 3801.6
+      }
+    }
+  ],
+  "compute_launch_sequence_names_match": true,
+  "profiler_runs_are_separate": true,
+  "physical_copy_events_file": "trace_comparison.json",
+  "full_source_scenario_equivalence_established": false,
+  "copy_footprints_verified": false,
+  "dependency_edges_verified": false,
+  "per_transfer_node_timing_assigned": false,
+  "scope": "Per-kernel observations associated by checked sequence and names. Not timings of logical transfer nodes, full numerical validation, or simulator performance."
+}

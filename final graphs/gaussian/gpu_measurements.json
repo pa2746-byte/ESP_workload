@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "workload": "gaussian",
+  "archive_sha256": "f2868bb138a397b92ff1e5f20e7ad3ac05cc2f15f20eac8c530dbb869f3a2f6c",
+  "archive_name": "20261130T205921037099Z.zip",
+  "analyzer_graph_sha256": "5f3c27ba8445a0bacf48277ffc662d1660f25aaade751be77abb03771dbe6760",
+  "analyzer_metadata_sha256": "e7400b8001b9e8a8e5b5f084570449f47f980eaecb7d43ada1adf9de7a38d079",
+  "capture_manifest_sha256": "77515fe9f22eba771f4427db293d83e545b1879eb59962b6917d8ce9042b3af5",
+  "launch_checks_passed": true,
+  "cuda_runtime_error_count": 0,
+  "systems_observations": [
+    {
+      "sequence_index": 0,
+      "kernel": "Fan1(float *, float *, int, int)",
+      "duration_ns": 4096,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 1,
+      "kernel": "Fan2(float *, float *, float *, int, int, int)",
+      "duration_ns": 4352,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        4,
+        4,
+        1
+      ]
+    },
+    {
+      "sequence_index": 2,
+      "kernel": "Fan1(float *, float *, int, int)",
+      "duration_ns": 3520,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        512,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 3,
+      "kernel": "Fan2(float *, float *, float *, int, int, int)",
+      "duration_ns": 3904,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        4,
+        4,
+        1
+      ]
+    }
+  ],
+  "compute_observations": [
+    {
+      "sequence_index": 0,
+      "profiler_launch_id": "0",
+      "kernel": "Fan1(float *, float *, int, int)",
+      "metrics": {
+        "sm__cycles_active.avg": 38.62,
+        "sm__cycles_elapsed.avg": 3166.6
+      }
+    },
+    {
+      "sequence_index": 1,
+      "profiler_launch_id": "1",
+      "kernel": "Fan2(float *, float *, float *, int, int, int)",
+      "metrics": {
+        "sm__cycles_active.avg": 37.35,
+        "sm__cycles_elapsed.avg": 2953.2
+      }
+    },
+    {
+      "sequence_index": 2,
+      "profiler_launch_id": "2",
+      "kernel": "Fan1(float *, float *, int, int)",
+      "metrics": {
+        "sm__cycles_active.avg": 22.85,
+        "sm__cycles_elapsed.avg": 2368.6
+      }
+    },
+    {
+      "sequence_index": 3,
+      "profiler_launch_id": "3",
+      "kernel": "Fan2(float *, float *, float *, int, int, int)",
+      "metrics": {
+        "sm__cycles_active.avg": 29.3,
+        "sm__cycles_elapsed.avg": 2655.4
+      }
+    }
+  ],
+  "compute_launch_sequence_names_match": true,
+  "profiler_runs_are_separate": true,
+  "physical_copy_events_file": "trace_comparison.json",
+  "full_source_scenario_equivalence_established": false,
+  "copy_footprints_verified": false,
+  "dependency_edges_verified": false,
+  "per_transfer_node_timing_assigned": false,
+  "scope": "Per-kernel observations associated by checked sequence and names. Not timings of logical transfer nodes, full numerical validation, or simulator performance."
+}

@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "backend": "native_source_execution",
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "/Users/priyalagarwal/Desktop/ESP_workload/tools/analyze_native_source.py",
+    "--config",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/hybridsort/native_analysis.json",
+    "--staged-dir",
+    "/private/tmp/esp-final-rodinia-source",
+    "--out-dir",
+    "/Users/priyalagarwal/Desktop/ESP_workload/final run/hybridsort"
+  ],
+  "configuration_sha256": "78cf8b60548b70af4c764b3ab35db07ec33f583e6a902ce032c98a3ca3dbae0f",
+  "started_utc": "2026-11-24T23:48:22.160195+00:00",
+  "returncode": 0,
+  "launches": 28,
+  "nodes": 152,
+  "edges": 378,
+  "graph_file": "source_simulator.json",
+  "metadata_file": "source_metadata.json",
+  "graph_sha256": "db06880fd6285e354a76a4b24cd8daafa53a2eb1e7400dc72c1ff0944962cbe2",
+  "metadata_sha256": "c2858b143c17a3adb5e6e189d84ea40ae9949ad762c6f3c24f95188dfc6e6261",
+  "render_status": "complete",
+  "finished_utc": "2026-11-24T23:49:28.483817+00:00"
+}

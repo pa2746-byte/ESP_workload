@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "backend": "native_source_execution",
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "/Users/priyalagarwal/Desktop/ESP_workload/tools/analyze_native_source.py",
+    "--config",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/streamcluster/native_analysis.json",
+    "--staged-dir",
+    "/private/tmp/esp-final-rodinia-source",
+    "--out-dir",
+    "/Users/priyalagarwal/Desktop/ESP_workload/final run/streamcluster"
+  ],
+  "configuration_sha256": "b3e6f26e2f293dfb607bd2e1f21cd15b0b7060cc949ba812059d44d2889b35a0",
+  "started_utc": "2026-11-24T23:50:34.324209+00:00",
+  "returncode": 0,
+  "launches": 128,
+  "nodes": 1495,
+  "edges": 4256,
+  "graph_file": "source_simulator.json",
+  "metadata_file": "source_metadata.json",
+  "graph_sha256": "209599b77384ac56a709ba64f14b71fc0bb4fa56b0543f0c6357e6dd6f4b6693",
+  "metadata_sha256": "879e3105c486e2307fe87c4a943e36edf0abd7a50e5b162083d2c914c79eef84",
+  "render_status": "complete",
+  "finished_utc": "2026-11-24T23:50:58.945317+00:00"
+}

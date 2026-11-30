@@ -1,0 +1,35 @@
+Detecting cells in frame 0
+Cells detected: 0
+
+Detection runtime
+-----------------
+GICOV computation: 0.00070 seconds
+   GICOV dilation: 0.00027 seconds
+            Total: 0.00135 seconds
+
+Tracking cells across 1 frame
+
+
+Tracking runtime (average per frame):
+------------------------------------
+MGVF computation: -nan seconds
+ Snake evolution: -nan seconds
+           Total: inf seconds
+
+Total application run time: 0.00135 seconds
+Generating '/tmp/nsys-report-c43f.qdstrm'
+
+[1/1] [0%                          ] leukocyte.nsys-rep
+[1/1] [0%                          ] leukocyte.nsys-rep
+[1/1] [9%                          ] leukocyte.nsys-rep
+[1/1] [==19%                       ] leukocyte.nsys-rep
+[1/1] [=======36%                  ] leukocyte.nsys-rep
+[1/1] [============54%             ] leukocyte.nsys-rep
+[1/1] [============55%             ] leukocyte.nsys-rep
+[1/1] [====================83%     ] leukocyte.nsys-rep
+[1/1] [====================84%     ] leukocyte.nsys-rep
+[1/1] [========================100%] leukocyte.nsys-rep
+[1/1] [========================100%] leukocyte.nsys-rep
+Generated:
+    /content/rodinia_all23/20261130T205921037099Z/results/leukocyte.nsys-rep
+

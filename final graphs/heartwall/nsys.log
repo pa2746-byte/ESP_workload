@@ -1,0 +1,18 @@
+WG size of kernel = 256 
+frame progress: 0 
+Generating '/tmp/nsys-report-2634.qdstrm'
+
+[1/1] [0%                          ] heartwall.nsys-rep
+[1/1] [0%                          ] heartwall.nsys-rep
+[1/1] [===========50%              ] heartwall.nsys-rep
+[1/1] [========================100%] heartwall.nsys-rep
+[1/1] [=====32%                    ] heartwall.nsys-rep
+[1/1] [===============66%          ] heartwall.nsys-rep
+[1/1] [==============61%           ] heartwall.nsys-rep
+[1/1] [7%                          ] heartwall.nsys-rep
+[1/1] [========================97% ] heartwall.nsys-rep
+[1/1] [========================100%] heartwall.nsys-rep
+[1/1] [========================100%] heartwall.nsys-rep
+Generated:
+    /content/rodinia_all23/20261130T205921037099Z/results/heartwall.nsys-rep
+

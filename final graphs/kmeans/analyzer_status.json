@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "backend": "configured_ast",
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "/Users/priyalagarwal/Desktop/ESP_workload/export_workload_transfers.py",
+    "--source",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/kmeans/kmeans_cuda.cu",
+    "--analysis-config",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/kmeans/analysis.json",
+    "--out-dir",
+    "/Users/priyalagarwal/Desktop/ESP_workload/final run/kmeans"
+  ],
+  "configuration_sha256": "eecd3431d4f715141b896a2ac7d50f309f46d033da9af3b6880d6f4d98aa4cea",
+  "started_utc": "2026-11-24T23:48:48.529096+00:00",
+  "returncode": 0,
+  "launches": 3,
+  "nodes": 17,
+  "edges": 25,
+  "graph_file": "kmeans_cuda_simulator.json",
+  "metadata_file": "kmeans_cuda_metadata.json",
+  "graph_sha256": "e2b47cf02ff168b2bbeeaa0358fe6e67699ac5698fa3001100d6583674609e44",
+  "metadata_sha256": "d2fa0bc11cafb21c4f211110ddc62546cd08fef5379171f8f1c3ca07021ee185",
+  "render_status": "complete",
+  "finished_utc": "2026-11-24T23:48:51.875032+00:00"
+}

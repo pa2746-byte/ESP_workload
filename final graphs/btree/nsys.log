@@ -1,0 +1,38 @@
+WG size of kernel 1 & 2  = 4 
+Selecting device 0
+Input File: one_key.txt 
+Command File: commands.txt 
+Command Buffer: 
+k1 q
+|Getting input from file one_key.txt...
+Transforming data to a GPU suitable structure...
+Tree transformation took 0.000012
+Waiting for command
+> 
+ ******command: k count=1 
+records_elem=1, records_unit_mem=4, records_mem=4
+knodes_elem=1, knodes_unit_mem=52, knodes_mem=52
+# of blocks = 1, # of threads/block = 4 (ensure that device can handle)
+Time spent in different stages of GPU_CUDA KERNEL:
+ 0.166639998555 s, 99.697868347168 % : GPU: SET DEVICE / DRIVER INIT
+ 0.000151000000 s,  0.090340726078 % : GPU MEM: ALO
+ 0.000096999996 s,  0.058033443987 % : GPU MEM: COPY IN
+ 0.000115000003 s,  0.068802535534 % : GPU: KERNEL
+ 0.000029000001 s,  0.017350204289 % : GPU MEM: COPY OUT
+ 0.000113000002 s,  0.067605972290 % : GPU MEM: FRE
+Total time:
+0.167144998908 s
+> > Generating '/tmp/nsys-report-9e4d.qdstrm'
+
+[1/1] [0%                          ] btree.nsys-rep
+[1/1] [0%                          ] btree.nsys-rep
+[1/1] [===24%                      ] btree.nsys-rep
+[1/1] [===========53%              ] btree.nsys-rep
+[1/1] [===================82%      ] btree.nsys-rep
+[1/1] [====================83%     ] btree.nsys-rep
+[1/1] [====================84%     ] btree.nsys-rep
+[1/1] [========================100%] btree.nsys-rep
+[1/1] [========================100%] btree.nsys-rep
+Generated:
+    /content/rodinia_all23/20261130T205921037099Z/results/btree.nsys-rep
+

@@ -1,0 +1,229 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "id": 0,
+      "vol": 600,
+      "src_comp": "cpu",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 1,
+      "vol": 600,
+      "src_comp": "cpu",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 2,
+      "vol": 4200,
+      "src_comp": "cpu",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 3,
+      "vol": 4200,
+      "src_comp": "cpu",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 4,
+      "vol": 2500,
+      "src_comp": "cpu",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 5,
+      "vol": 42048,
+      "src_comp": "cpu",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 6,
+      "vol": 42048,
+      "src_comp": "cpu",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 7,
+      "vol": 42048,
+      "src_comp": "acc",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 8,
+      "vol": 600,
+      "src_comp": "mem",
+      "dest_comp": "acc"
+    },
+    {
+      "id": 9,
+      "vol": 600,
+      "src_comp": "mem",
+      "dest_comp": "acc"
+    },
+    {
+      "id": 10,
+      "vol": 4200,
+      "src_comp": "mem",
+      "dest_comp": "acc"
+    },
+    {
+      "id": 11,
+      "vol": 4200,
+      "src_comp": "mem",
+      "dest_comp": "acc"
+    },
+    {
+      "id": 12,
+      "vol": 35324,
+      "src_comp": "mem",
+      "dest_comp": "acc"
+    },
+    {
+      "id": 13,
+      "vol": 35324,
+      "src_comp": "mem",
+      "dest_comp": "acc"
+    },
+    {
+      "id": 14,
+      "vol": 2800,
+      "src_comp": "acc",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 15,
+      "vol": 42048,
+      "src_comp": "mem",
+      "dest_comp": "cpu"
+    },
+    {
+      "id": 16,
+      "vol": 2500,
+      "src_comp": "mem",
+      "dest_comp": "acc"
+    },
+    {
+      "id": 17,
+      "vol": 42048,
+      "src_comp": "mem",
+      "dest_comp": "acc"
+    },
+    {
+      "id": 18,
+      "vol": 42048,
+      "src_comp": "acc",
+      "dest_comp": "mem"
+    },
+    {
+      "id": 19,
+      "vol": 42048,
+      "src_comp": "mem",
+      "dest_comp": "cpu"
+    }
+  ],
+  "edges": [
+    {
+      "source": 0,
+      "target": 8
+    },
+    {
+      "source": 1,
+      "target": 9
+    },
+    {
+      "source": 2,
+      "target": 10
+    },
+    {
+      "source": 3,
+      "target": 11
+    },
+    {
+      "source": 4,
+      "target": 16
+    },
+    {
+      "source": 5,
+      "target": 12
+    },
+    {
+      "source": 6,
+      "target": 13
+    },
+    {
+      "source": 7,
+      "target": 14
+    },
+    {
+      "source": 7,
+      "target": 15
+    },
+    {
+      "source": 7,
+      "target": 17
+    },
+    {
+      "source": 8,
+      "target": 14
+    },
+    {
+      "source": 9,
+      "target": 14
+    },
+    {
+      "source": 10,
+      "target": 14
+    },
+    {
+      "source": 11,
+      "target": 14
+    },
+    {
+      "source": 12,
+      "target": 14
+    },
+    {
+      "source": 13,
+      "target": 14
+    },
+    {
+      "source": 14,
+      "target": 15
+    },
+    {
+      "source": 14,
+      "target": 17
+    },
+    {
+      "source": 15,
+      "target": 16
+    },
+    {
+      "source": 15,
+      "target": 17
+    },
+    {
+      "source": 15,
+      "target": 18
+    },
+    {
+      "source": 15,
+      "target": 19
+    },
+    {
+      "source": 16,
+      "target": 18
+    },
+    {
+      "source": 17,
+      "target": 18
+    },
+    {
+      "source": 18,
+      "target": 19
+    }
+  ]
+}

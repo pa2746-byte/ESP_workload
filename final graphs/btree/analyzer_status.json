@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "backend": "configured_ast",
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "/Users/priyalagarwal/Desktop/ESP_workload/export_workload_transfers.py",
+    "--source",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/btree/main.c",
+    "--analysis-config",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/btree/analysis.json",
+    "--out-dir",
+    "/Users/priyalagarwal/Desktop/ESP_workload/final run/btree"
+  ],
+  "configuration_sha256": "9fef5e7236b57f4a1d1bd1552b3d69425a0ff569492549aaf8e9fd4ab65cdc48",
+  "started_utc": "2026-11-24T23:36:19.462573+00:00",
+  "returncode": 0,
+  "launches": 1,
+  "nodes": 12,
+  "edges": 10,
+  "graph_file": "main_simulator.json",
+  "metadata_file": "main_metadata.json",
+  "graph_sha256": "dcc621c0a30d62788299573be573f5152ef5fecf789cf2956160d6b884ecc569",
+  "metadata_sha256": "7b290e98acd4c05a6cef38d8e90103afa66a5316b051fb4cd329b8b99441083c",
+  "render_status": "complete",
+  "finished_utc": "2026-11-24T23:36:20.792683+00:00"
+}
