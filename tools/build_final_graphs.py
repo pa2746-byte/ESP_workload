@@ -37,10 +37,10 @@ def verified_manifest(bundle):
 def build(archive, retry, huffman_reference, destination, render_cache=None):
     destination=destination.resolve()
     if destination.exists():raise ValueError('Use a fresh destination directory')
-    archive_hash=sha(archive.read_bytes());retry_hash=sha(retry.read_bytes())
-    with zipfile.ZipFile(archive) as original, zipfile.ZipFile(retry) as corrected, tempfile.TemporaryDirectory(prefix='esp-final-graphs-') as temp:
+    archive_hash=sha(archive.read_bytes());retry_hash=sha(retry.read_bytes()) if retry else archive_hash
+    with zipfile.ZipFile(archive) as original, zipfile.ZipFile(retry or archive) as corrected, tempfile.TemporaryDirectory(prefix='esp-final-graphs-') as temp:
         manifests=[verified_manifest(original), verified_manifest(corrected)]
-        if len(manifests[0]['workloads']) != 23 or set(manifests[1]['workloads']) != {'kmeans'}:
+        if len(manifests[0]['workloads']) != 23 or (retry is not None and set(manifests[1]['workloads']) != {'kmeans'}):
             raise ValueError('Expected all-23 original capture and K-means-only retry')
         staging=Path(temp)/'final graphs';staging.mkdir()
         summary={}
@@ -55,7 +55,7 @@ def build(archive, retry, huffman_reference, destination, render_cache=None):
             graph_bytes=bundle.read(graph_name);metadata_bytes=bundle.read(metadata_name)
             config_bytes=bundle.read(prefix+'scenario_config.json')
             metadata=json.loads(metadata_bytes)
-            if case=='huffman':
+            if case=='huffman' and huffman_reference:
                 def reference_file(original, packaged):
                     path=huffman_reference/original
                     return path if path.exists() else huffman_reference/packaged
@@ -105,7 +105,7 @@ def build(archive, retry, huffman_reference, destination, render_cache=None):
                 name='results/logs/'+case+'_'+phase+'.log'
                 if name in bundle.namelist():(folder/(phase+'.log')).write_bytes(bundle.read(name))
             evidence=dict(schema_version=1,workload=case,archive_sha256=retry_hash if case=='kmeans' else archive_hash,
-                archive_name=retry.name if case=='kmeans' else archive.name,
+                archive_name=retry.name if case=='kmeans' and retry else archive.name,
                 analyzer_graph_sha256=sha(graph_bytes),analyzer_metadata_sha256=sha(metadata_bytes),
                 capture_manifest_sha256=sha(bundle.read('input_payload/manifest.json')),
                 launch_checks_passed=True,cuda_runtime_error_count=0,
@@ -136,12 +136,15 @@ def build(archive, retry, huffman_reference, destination, render_cache=None):
             if not cached:render(case,str(folder),'graph.json')
             graph=json.loads(graph_bytes)
             summary[case]=dict(nodes=len(graph['nodes']),edges=len(graph['edges']),launches=len(view['launches']),
-                launch_checks_passed=True,cuda_runtime_errors=0,capture='corrected_retry' if case=='kmeans' else 'original',
-                huffman_device_multiprocessor_count=40 if case=='huffman' else None)
+                launch_checks_passed=True,cuda_runtime_errors=0,capture='corrected_retry' if case=='kmeans' and retry else 'original',
+                huffman_device_multiprocessor_count=json.loads(config_bytes).get('device_multiprocessor_count') if case=='huffman' else None)
             print(case,'packaged',flush=True)
         save(staging/'summary.json',dict(workloads=summary,workload_count=23,
-            original_archive_sha256=archive_hash,kmeans_retry_archive_sha256=retry_hash))
-        (staging/'README.md').write_text('''# Final graphs — 23 Rodinia workloads
+            original_archive_sha256=archive_hash,kmeans_retry_archive_sha256=retry_hash if retry else None))
+        provenance=('K-means uses the corrected retry. Huffman uses a new 40-SM source analysis with an unchanged DAG.'
+                    if retry else 'Every analyzer reference and GPU capture was regenerated in this run.')
+        command=(' --retry KMEANS_RETRY.zip --huffman-reference "final graphs/huffman"' if retry else '')
+        (staging/'README.md').write_text(f'''# Final graphs — 23 Rodinia workloads
 
 Each workload folder contains its logical transfer DAG (`graph.json`), analyzer
 metadata/configuration, PNG/SVG/DOT rendering, and measured GPU evidence.
@@ -149,9 +152,8 @@ Open `graphs/graph.svg` to zoom into every node. `combined.json` links the graph
 and its GPU measurement sidecar.
 
 All 23 pass kernel count/name/geometry checks with zero captured CUDA runtime
-errors. K-means uses the corrected retry; Huffman uses a fresh 40-SM CPU source
-analysis with identical transfer graph and matching 80-block histogram launches.
-Other captures retain their original bounded input and host-preparation limits.
+errors. {provenance}
+Bounded input, host-preparation and stream-projection limits remain explicit in metadata.
 
 GPU durations (Systems) and SM-average cycles (Compute) come from separate runs.
 They are recorded per kernel in `gpu_measurements.json`, with checked sequence
@@ -160,10 +162,9 @@ Graphs retain their original simulator schema. Full source/input equivalence,
 internal footprints, dependency-edge necessity, general numerical correctness
 and simulator performance are not established by these launch checks.
 
-Reproduce with `tools/build_final_graphs.py --archive ORIGINAL.zip --retry
-KMEANS_RETRY.zip --huffman-reference "final graphs/huffman" --out NEW_FOLDER`.
+Reproduce with `python3 tools/build_final_graphs.py --archive GPU_CAPTURE.zip{command} --out NEW_FOLDER`.
 The original ZIPs remain the raw evidence; their hashes are in `summary.json`.
-The optional `--render-cache "final run"` reuses existing graph renderings only
+The optional `--render-cache ANALYSIS_FOLDER` reuses existing graph renderings only
 when their input graph hash matches. Without a cache, Graphviz renders the DAGs.
 ''')
         hashes={str(p.relative_to(staging)):sha(p.read_bytes()) for p in sorted(staging.rglob('*')) if p.is_file()}
@@ -175,8 +176,8 @@ when their input graph hash matches. Without a cache, Graphviz renders the DAGs.
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--archive',type=Path,required=True)
-    parser.add_argument('--retry',type=Path,required=True)
-    parser.add_argument('--huffman-reference',type=Path,required=True)
+    parser.add_argument('--retry',type=Path)
+    parser.add_argument('--huffman-reference',type=Path)
     parser.add_argument('--out',type=Path,default=ROOT/'final graphs')
     parser.add_argument('--render-cache',type=Path)
     args=parser.parse_args()

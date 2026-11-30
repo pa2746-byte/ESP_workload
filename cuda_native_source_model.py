@@ -375,7 +375,7 @@ def analyze_native_case(staged,config,build,out,clang='clang++'):
     hashes={relative:hashlib.sha256((workspace/relative).read_bytes()).hexdigest() for relative in evidence}
     metadata=dict(model='Clang-instrumented CPU source execution: kernel external-input/output footprints',
                   backend='native_source_execution',experimental=True,
-                  capture_provenance=dict(case=case,capture=scenario['capture'],archive_sha256=scenario['archive_sha256'],original_arguments=scenario['arguments']),
+                  capture_provenance=dict(case=case,capture=scenario['capture'],archive_sha256=scenario['archive_sha256'],original_arguments=scenario['arguments'],input_derivations=scenario.get('input_derivations',[])),
                   host_environment=dict(system=platform.system(),machine=platform.machine(),release=platform.release()),volume_unit='bytes',configuration=config,nodes=nodes,launches=launches,
                   source_and_input_sha256=hashes,source_corrections=corrections,input_fixtures=fixtures,source_units=units,
                   backend_sha256=backend_hashes,

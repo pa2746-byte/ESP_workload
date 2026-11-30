@@ -180,12 +180,13 @@ def collect(payload, output, nvcc, cases=None):
                 prefix=output/case
                 code,text=run([nsys,'profile','--trace=cuda','--sample=none','--cpuctxsw=none','--force-overwrite=true','-o',prefix,*executable],case+'_nsys',logs,cwd=application('nsys'),stdin=plan.get('stdin',''))
                 s['nsys_returncode']=code
+                s['nsys_required_stdout_passed']=all(marker in text for marker in plan.get('require_stdout',[]))
                 report=prefix.with_suffix('.nsys-rep');db=prefix.with_suffix('.sqlite')
                 if code==0 and report.exists():
                     exported,_=run([nsys,'export','--type=sqlite','--force-overwrite=true','--output',db,report],case+'_export',logs)
                     if exported==0 and db.exists():
                         comparison=inspect_trace(db,plan);save(output/(case+'_trace_comparison.json'),comparison)
-                        s.update(trace_collected=comparison['kernel_count']>0,observed_kernel_count=comparison['kernel_count'],
+                        s.update(trace_collected=comparison['kernel_count']>0 and s['nsys_required_stdout_passed'],observed_kernel_count=comparison['kernel_count'],
                                  kernel_count_matches=comparison['kernel_count_matches'],launch_names_and_geometry_match=comparison['launch_names_and_geometry_match'],
                                  cuda_runtime_error_count=len(comparison['cuda_runtime_errors']),
                                  validation_status=validation_status(comparison))
@@ -194,12 +195,13 @@ def collect(payload, output, nvcc, cases=None):
                 csv_path=output/(case+'_ncu.csv')
                 code,text=run([ncu,'--metrics',','.join(METRICS),'--clock-control','none','--cache-control','none','--replay-mode','kernel','--csv','--page','details','--print-metric-name','name','--print-units','base','--log-file',csv_path,'--export',output/(case+'_cycles'),'--force-overwrite',*executable],case+'_ncu',logs,cwd=application('ncu'),stdin=plan.get('stdin',''),timeout=1800)
                 s['ncu_returncode']=code
+                s['ncu_required_stdout_passed']=all(marker in text for marker in plan.get('require_stdout',[]))
                 raw=text+(csv_path.read_text(errors='replace') if csv_path.exists() else '')
                 denied='ERR_NVGPUCTRPERM' in raw
                 rows=parse_cycles(csv_path,case) if csv_path.exists() else []
                 elapsed=[r for r in rows if r['metric']==METRICS[0]];active=[r for r in rows if r['metric']==METRICS[1]]
                 observed=s.get('observed_kernel_count')
-                s['cycles_measured']=code==0 and not denied and bool(elapsed) and len(elapsed)==len(active) and len({r['launch_id'] for r in elapsed})==len(elapsed) and len({r['launch_id'] for r in active})==len(active) and {r['launch_id'] for r in elapsed}=={r['launch_id'] for r in active}
+                s['cycles_measured']=code==0 and s['ncu_required_stdout_passed'] and not denied and bool(elapsed) and len(elapsed)==len(active) and len({r['launch_id'] for r in elapsed})==len(elapsed) and len({r['launch_id'] for r in active})==len(active) and {r['launch_id'] for r in elapsed}=={r['launch_id'] for r in active}
                 s['cycle_launch_count']=len(elapsed)
                 s['cycle_count_matches_systems']=observed is not None and len(elapsed)==observed
                 s['cycle_count_matches_analyzer']=len(elapsed)==len(plan['launches'])
