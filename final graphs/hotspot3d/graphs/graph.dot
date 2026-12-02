@@ -1,0 +1,25 @@
+digraph transfers {
+graph [rankdir=LR, bgcolor="white", pad=0.3, nodesep=0.12, ranksep=0.5, labelloc=t, fontname="Helvetica", fontsize=18, label="HOTSPOT3D | 9 transfers, 11 dependencies\nBounded source scenario | logical bytes | no GPU measurements"];
+node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=10, fontcolor=white, penwidth=0];
+edge [color="#aaaaaa", arrowsize=0.5, penwidth=0.6];
+n0 [label="t_0\ncpu → mem\n49152 B", fillcolor="#52788b"];
+n1 [label="t_1\ncpu → mem\n49152 B", fillcolor="#52788b"];
+n2 [label="t_2\nmem → acc\n49152 B", fillcolor="#8b80df"];
+n3 [label="t_3\nmem → acc\n49152 B", fillcolor="#8b80df"];
+n4 [label="t_4\nacc → mem\n49152 B", fillcolor="#df6940"];
+n5 [label="t_5\nmem → acc\n49152 B", fillcolor="#8b80df"];
+n6 [label="t_6\nmem → acc\n49152 B", fillcolor="#8b80df"];
+n7 [label="t_7\nacc → mem\n49152 B", fillcolor="#df6940"];
+n8 [label="t_8\nmem → cpu\n49152 B", fillcolor="#607466"];
+n0 -> n3;
+n0 -> n7;
+n1 -> n2;
+n1 -> n5;
+n2 -> n4;
+n3 -> n4;
+n3 -> n7;
+n4 -> n6;
+n4 -> n8;
+n5 -> n7;
+n6 -> n7;
+}

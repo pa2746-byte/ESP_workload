@@ -1,0 +1,26 @@
+WG size of kernel:initialize = 4, WG size of kernel:compute_step_factor = 4, WG size of kernel:compute_flux = 4, WG size of kernel:time_step = 4
+Name:                     Tesla T4
+Starting...
+0.0001235 seconds per iteration
+Saving solution...
+Saved solution...
+Cleaning up...
+Done...
+Generating '/tmp/nsys-report-f66f.qdstrm'
+
+[1/1] [0%                          ] cfd.nsys-rep
+[1/1] [0%                          ] cfd.nsys-rep
+[1/1] [5%                          ] cfd.nsys-rep
+[1/1] [11%                         ] cfd.nsys-rep
+[1/1] [=====29%                    ] cfd.nsys-rep
+[1/1] [=========46%                ] cfd.nsys-rep
+[1/1] [==========47%               ] cfd.nsys-rep
+[1/1] [==========48%               ] cfd.nsys-rep
+[1/1] [===================82%      ] cfd.nsys-rep
+[1/1] [===================81%      ] cfd.nsys-rep
+[1/1] [===================82%      ] cfd.nsys-rep
+[1/1] [========================100%] cfd.nsys-rep
+[1/1] [========================100%] cfd.nsys-rep
+Generated:
+    /content/rodinia_all23/20261130T205921037099Z/results/cfd.nsys-rep
+

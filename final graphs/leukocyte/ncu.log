@@ -1,0 +1,20 @@
+Detecting cells in frame 0
+Cells detected: 0
+
+Detection runtime
+-----------------
+GICOV computation: 0.81555 seconds
+   GICOV dilation: 0.13517 seconds
+            Total: 0.95130 seconds
+
+Tracking cells across 1 frame
+
+
+Tracking runtime (average per frame):
+------------------------------------
+MGVF computation: -nan seconds
+ Snake evolution: -nan seconds
+           Total: inf seconds
+
+Total application run time: 0.95130 seconds
+

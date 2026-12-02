@@ -1,0 +1,10 @@
+{
+  "case": "pathfinder",
+  "layout_engine": "dot",
+  "source_file": "graph.json",
+  "source_sha256": "30007a1b6f5351b4a5405dcf7e2bc8c07a648f62a49da8973b4b4dcece2f65cb",
+  "nodes": 9,
+  "edges": 11,
+  "gpu_measurements_attached": false,
+  "note": "All nodes and dependencies are retained. SVG supports zoom; PNG is an overview. Colors: orange writes, purple reads, blue uploads, green downloads."
+}

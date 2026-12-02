@@ -1,0 +1,22 @@
+Reading File
+Read File
+Copied Everything to GPU memory
+Start traversing the tree
+Kernel Executed 4 times
+Result stored in result.txt
+Generating '/tmp/nsys-report-fb33.qdstrm'
+
+[1/1] [0%                          ] bfs.nsys-rep
+[1/1] [0%                          ] bfs.nsys-rep
+[1/1] [8%                          ] bfs.nsys-rep
+[1/1] [=17%                        ] bfs.nsys-rep
+[1/1] [======34%                   ] bfs.nsys-rep
+[1/1] [===========50%              ] bfs.nsys-rep
+[1/1] [===========51%              ] bfs.nsys-rep
+[1/1] [===================82%      ] bfs.nsys-rep
+[1/1] [====================83%     ] bfs.nsys-rep
+[1/1] [========================100%] bfs.nsys-rep
+[1/1] [========================100%] bfs.nsys-rep
+Generated:
+    /content/rodinia_all23/20261130T205921037099Z/results/bfs.nsys-rep
+

@@ -1,0 +1,10 @@
+{
+  "case": "srad",
+  "layout_engine": "dot",
+  "source_file": "graph.json",
+  "source_sha256": "e92399d559b4f015dbcf69d8b7bf8e00e87e7f976493b24904f41ebb94f41741",
+  "nodes": 66,
+  "edges": 169,
+  "gpu_measurements_attached": false,
+  "note": "All nodes and dependencies are retained. SVG supports zoom; PNG is an overview. Colors: orange writes, purple reads, blue uploads, green downloads."
+}

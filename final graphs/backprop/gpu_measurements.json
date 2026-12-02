@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "workload": "backprop",
+  "archive_sha256": "f2868bb138a397b92ff1e5f20e7ad3ac05cc2f15f20eac8c530dbb869f3a2f6c",
+  "archive_name": "20261130T205921037099Z.zip",
+  "analyzer_graph_sha256": "25951f5c391bffbbe2322dad7d65dac22ef5c0ac8b346c4c59e00ece9ad9bcca",
+  "analyzer_metadata_sha256": "a84b2ea96e4a9df10dc6119c121b62c15335b9abfbfe631a6f84797c4ccec2ed",
+  "capture_manifest_sha256": "77515fe9f22eba771f4427db293d83e545b1879eb59962b6917d8ce9042b3af5",
+  "launch_checks_passed": true,
+  "cuda_runtime_error_count": 0,
+  "systems_observations": [
+    {
+      "sequence_index": 0,
+      "kernel": "bpnn_layerforward_CUDA(float *, float *, float *, float *, int, int)",
+      "duration_ns": 5792,
+      "grid": [
+        1,
+        2,
+        1
+      ],
+      "block": [
+        16,
+        16,
+        1
+      ]
+    },
+    {
+      "sequence_index": 1,
+      "kernel": "bpnn_adjust_weights_cuda(float *, int, float *, int, float *, float *)",
+      "duration_ns": 9664,
+      "grid": [
+        1,
+        2,
+        1
+      ],
+      "block": [
+        16,
+        16,
+        1
+      ]
+    }
+  ],
+  "compute_observations": [
+    {
+      "sequence_index": 0,
+      "profiler_launch_id": "0",
+      "kernel": "bpnn_layerforward_CUDA(float *, float *, float *, float *, int, int)",
+      "metrics": {
+        "sm__cycles_active.avg": 115.78,
+        "sm__cycles_elapsed.avg": 3975.4
+      }
+    },
+    {
+      "sequence_index": 1,
+      "profiler_launch_id": "1",
+      "kernel": "bpnn_adjust_weights_cuda(float *, int, float *, int, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 192.97,
+        "sm__cycles_elapsed.avg": 5683.2
+      }
+    }
+  ],
+  "compute_launch_sequence_names_match": true,
+  "profiler_runs_are_separate": true,
+  "physical_copy_events_file": "trace_comparison.json",
+  "full_source_scenario_equivalence_established": false,
+  "copy_footprints_verified": false,
+  "dependency_edges_verified": false,
+  "per_transfer_node_timing_assigned": false,
+  "scope": "Per-kernel observations associated by checked sequence and names. Not timings of logical transfer nodes, full numerical validation, or simulator performance."
+}

@@ -1,0 +1,959 @@
+{
+  "schema_version": 1,
+  "workload": "myocyte",
+  "archive_sha256": "f2868bb138a397b92ff1e5f20e7ad3ac05cc2f15f20eac8c530dbb869f3a2f6c",
+  "archive_name": "20261130T205921037099Z.zip",
+  "analyzer_graph_sha256": "ab12d9e2fe82947a7e6b063eb7374d232f1e9a1b596ac57198d2153e90e3e731",
+  "analyzer_metadata_sha256": "85459afe978f05f7d4a7d7bb25708a5ac732c33e09e75267be0b78979605e80b",
+  "capture_manifest_sha256": "77515fe9f22eba771f4427db293d83e545b1879eb59962b6917d8ce9042b3af5",
+  "launch_checks_passed": true,
+  "cuda_runtime_error_count": 0,
+  "systems_observations": [
+    {
+      "sequence_index": 0,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 110429,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 1,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 109437,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 2,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 109597,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 3,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 109438,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 4,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 113949,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 5,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 112253,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 6,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 113853,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 7,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 110269,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 8,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 112541,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 9,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 114557,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 10,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 112733,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 11,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 110621,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 12,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 112765,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 13,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 110045,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 14,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 109629,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 15,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 109437,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 16,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 109597,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 17,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 109437,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 18,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 109629,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 19,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 111965,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 20,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 109533,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 21,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 109437,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 22,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 123549,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 23,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 123453,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 24,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 123453,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 25,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 123324,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 26,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 110237,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 27,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 109437,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 28,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 109597,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 29,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 109405,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 30,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 109597,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 31,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 109437,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 32,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 109629,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 33,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 109437,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 34,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 109565,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 35,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 109437,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 36,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 109597,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 37,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 110045,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 38,
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "duration_ns": 109565,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        32,
+        1,
+        1
+      ]
+    }
+  ],
+  "compute_observations": [
+    {
+      "sequence_index": 0,
+      "profiler_launch_id": "0",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3975.0,
+        "sm__cycles_elapsed.avg": 110714.2
+      }
+    },
+    {
+      "sequence_index": 1,
+      "profiler_launch_id": "1",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3900.9,
+        "sm__cycles_elapsed.avg": 108920.2
+      }
+    },
+    {
+      "sequence_index": 2,
+      "profiler_launch_id": "2",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3903.55,
+        "sm__cycles_elapsed.avg": 109262.6
+      }
+    },
+    {
+      "sequence_index": 3,
+      "profiler_launch_id": "3",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3895.82,
+        "sm__cycles_elapsed.avg": 108887.4
+      }
+    },
+    {
+      "sequence_index": 4,
+      "profiler_launch_id": "4",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 4012.8,
+        "sm__cycles_elapsed.avg": 113633.2
+      }
+    },
+    {
+      "sequence_index": 5,
+      "profiler_launch_id": "5",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3970.57,
+        "sm__cycles_elapsed.avg": 111931.2
+      }
+    },
+    {
+      "sequence_index": 6,
+      "profiler_launch_id": "6",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 4016.55,
+        "sm__cycles_elapsed.avg": 113832.8
+      }
+    },
+    {
+      "sequence_index": 7,
+      "profiler_launch_id": "7",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3919.35,
+        "sm__cycles_elapsed.avg": 109939.4
+      }
+    },
+    {
+      "sequence_index": 8,
+      "profiler_launch_id": "8",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3988.07,
+        "sm__cycles_elapsed.avg": 112634.0
+      }
+    },
+    {
+      "sequence_index": 9,
+      "profiler_launch_id": "9",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 4028.72,
+        "sm__cycles_elapsed.avg": 114263.4
+      }
+    },
+    {
+      "sequence_index": 10,
+      "profiler_launch_id": "10",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3988.75,
+        "sm__cycles_elapsed.avg": 112668.8
+      }
+    },
+    {
+      "sequence_index": 11,
+      "profiler_launch_id": "11",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3929.6,
+        "sm__cycles_elapsed.avg": 110397.0
+      }
+    },
+    {
+      "sequence_index": 12,
+      "profiler_launch_id": "12",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3988.68,
+        "sm__cycles_elapsed.avg": 112636.0
+      }
+    },
+    {
+      "sequence_index": 13,
+      "profiler_launch_id": "13",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3913.82,
+        "sm__cycles_elapsed.avg": 109667.0
+      }
+    },
+    {
+      "sequence_index": 14,
+      "profiler_launch_id": "14",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3904.78,
+        "sm__cycles_elapsed.avg": 109303.6
+      }
+    },
+    {
+      "sequence_index": 15,
+      "profiler_launch_id": "15",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3895.82,
+        "sm__cycles_elapsed.avg": 108935.2
+      }
+    },
+    {
+      "sequence_index": 16,
+      "profiler_launch_id": "16",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3904.7,
+        "sm__cycles_elapsed.avg": 109348.2
+      }
+    },
+    {
+      "sequence_index": 17,
+      "profiler_launch_id": "17",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3895.12,
+        "sm__cycles_elapsed.avg": 108916.6
+      }
+    },
+    {
+      "sequence_index": 18,
+      "profiler_launch_id": "18",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3904.75,
+        "sm__cycles_elapsed.avg": 109346.4
+      }
+    },
+    {
+      "sequence_index": 19,
+      "profiler_launch_id": "19",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3959.05,
+        "sm__cycles_elapsed.avg": 111459.6
+      }
+    },
+    {
+      "sequence_index": 20,
+      "profiler_launch_id": "20",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3907.1,
+        "sm__cycles_elapsed.avg": 109397.8
+      }
+    },
+    {
+      "sequence_index": 21,
+      "profiler_launch_id": "21",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3895.32,
+        "sm__cycles_elapsed.avg": 108937.4
+      }
+    },
+    {
+      "sequence_index": 22,
+      "profiler_launch_id": "22",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 4255.32,
+        "sm__cycles_elapsed.avg": 123282.4
+      }
+    },
+    {
+      "sequence_index": 23,
+      "profiler_launch_id": "23",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 4252.23,
+        "sm__cycles_elapsed.avg": 123204.4
+      }
+    },
+    {
+      "sequence_index": 24,
+      "profiler_launch_id": "24",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 4256.6,
+        "sm__cycles_elapsed.avg": 123350.4
+      }
+    },
+    {
+      "sequence_index": 25,
+      "profiler_launch_id": "25",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 4248.38,
+        "sm__cycles_elapsed.avg": 122997.4
+      }
+    },
+    {
+      "sequence_index": 26,
+      "profiler_launch_id": "26",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3922.32,
+        "sm__cycles_elapsed.avg": 109992.0
+      }
+    },
+    {
+      "sequence_index": 27,
+      "profiler_launch_id": "27",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3895.62,
+        "sm__cycles_elapsed.avg": 108930.8
+      }
+    },
+    {
+      "sequence_index": 28,
+      "profiler_launch_id": "28",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3904.32,
+        "sm__cycles_elapsed.avg": 109270.2
+      }
+    },
+    {
+      "sequence_index": 29,
+      "profiler_launch_id": "29",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3895.75,
+        "sm__cycles_elapsed.avg": 108946.4
+      }
+    },
+    {
+      "sequence_index": 30,
+      "profiler_launch_id": "30",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3904.85,
+        "sm__cycles_elapsed.avg": 109309.8
+      }
+    },
+    {
+      "sequence_index": 31,
+      "profiler_launch_id": "31",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3895.43,
+        "sm__cycles_elapsed.avg": 108909.4
+      }
+    },
+    {
+      "sequence_index": 32,
+      "profiler_launch_id": "32",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3904.3,
+        "sm__cycles_elapsed.avg": 109277.8
+      }
+    },
+    {
+      "sequence_index": 33,
+      "profiler_launch_id": "33",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3895.65,
+        "sm__cycles_elapsed.avg": 108942.4
+      }
+    },
+    {
+      "sequence_index": 34,
+      "profiler_launch_id": "34",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3904.9,
+        "sm__cycles_elapsed.avg": 109302.0
+      }
+    },
+    {
+      "sequence_index": 35,
+      "profiler_launch_id": "35",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3895.25,
+        "sm__cycles_elapsed.avg": 108896.2
+      }
+    },
+    {
+      "sequence_index": 36,
+      "profiler_launch_id": "36",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3904.8,
+        "sm__cycles_elapsed.avg": 109322.2
+      }
+    },
+    {
+      "sequence_index": 37,
+      "profiler_launch_id": "37",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3911.25,
+        "sm__cycles_elapsed.avg": 109532.8
+      }
+    },
+    {
+      "sequence_index": 38,
+      "profiler_launch_id": "38",
+      "kernel": "kernel(int, float *, float *, float *, float *)",
+      "metrics": {
+        "sm__cycles_active.avg": 3904.35,
+        "sm__cycles_elapsed.avg": 109253.0
+      }
+    }
+  ],
+  "compute_launch_sequence_names_match": true,
+  "profiler_runs_are_separate": true,
+  "physical_copy_events_file": "trace_comparison.json",
+  "full_source_scenario_equivalence_established": false,
+  "copy_footprints_verified": false,
+  "dependency_edges_verified": false,
+  "per_transfer_node_timing_assigned": false,
+  "scope": "Per-kernel observations associated by checked sequence and names. Not timings of logical transfer nodes, full numerical validation, or simulator performance."
+}

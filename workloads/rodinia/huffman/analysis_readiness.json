@@ -1,0 +1,12 @@
+{
+  "entry": "main_test_cu.cu",
+  "parse": "passed",
+  "graph_support": "pending",
+  "native_source_scenario": {
+    "status": "complete",
+    "configuration": "workloads/rodinia/huffman/native_analysis.json",
+    "results": "results/rodinia_huffman_native",
+    "experimental": true,
+    "scope": "Corrected packing; 2048-byte low-entropy fixture; serial stream projection"
+  }
+}

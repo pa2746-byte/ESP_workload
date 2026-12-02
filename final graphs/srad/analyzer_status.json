@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "backend": "configured_ast",
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "/Users/priyalagarwal/Desktop/ESP_workload/export_workload_transfers.py",
+    "--source",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/srad/main.cu",
+    "--analysis-config",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/srad/analysis.json",
+    "--out-dir",
+    "/Users/priyalagarwal/Desktop/ESP_workload/final run/srad"
+  ],
+  "configuration_sha256": "92751c60ee8b41d029ce49803758d6af6850181cb9fcbcc3d4abcbe28b844628",
+  "started_utc": "2026-11-24T23:50:32.569482+00:00",
+  "returncode": 0,
+  "launches": 10,
+  "nodes": 66,
+  "edges": 169,
+  "graph_file": "main_simulator.json",
+  "metadata_file": "main_metadata.json",
+  "graph_sha256": "e92399d559b4f015dbcf69d8b7bf8e00e87e7f976493b24904f41ebb94f41741",
+  "metadata_sha256": "c58b9164a445699a6888fb69ca90d9f581247ed78744fb57ed5d33066bc75403",
+  "render_status": "complete",
+  "finished_utc": "2026-11-24T23:50:36.490881+00:00"
+}

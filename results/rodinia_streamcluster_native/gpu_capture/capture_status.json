@@ -1,0 +1,109 @@
+{
+  "dwt2d": {
+    "trace_collected": true,
+    "cycles_measured": true,
+    "analyzer_comparison": "pending",
+    "built": true,
+    "arguments": [
+      "-d",
+      "64x64",
+      "-c",
+      "3",
+      "-l",
+      "1",
+      "-5",
+      "input.rgb"
+    ],
+    "cwd": "/content/rodinia_remaining/20261123T005703612561Z/staged/cuda/dwt2d",
+    "nsys_returncode": 0,
+    "kernel_count": 4,
+    "ncu_returncode": 0
+  },
+  "heartwall": {
+    "trace_collected": true,
+    "cycles_measured": true,
+    "analyzer_comparison": "pending",
+    "built": true,
+    "arguments": [
+      "../../data/heartwall/test.avi",
+      "2"
+    ],
+    "cwd": "/content/rodinia_remaining/20261123T005703612561Z/staged/cuda/heartwall",
+    "nsys_returncode": 0,
+    "kernel_count": 2,
+    "ncu_returncode": 0
+  },
+  "huffman": {
+    "trace_collected": false,
+    "cycles_measured": false,
+    "analyzer_comparison": "pending",
+    "built": true,
+    "arguments": [],
+    "cwd": "/content/rodinia_remaining/20261123T005703612561Z/staged/cuda/huffman",
+    "nsys_returncode": 255,
+    "kernel_count": 0,
+    "ncu_returncode": 255
+  },
+  "hybridsort": {
+    "trace_collected": false,
+    "cycles_measured": false,
+    "analyzer_comparison": "pending",
+    "error": "hybridsort_build failed; see logs and download the ZIP."
+  },
+  "leukocyte": {
+    "trace_collected": true,
+    "cycles_measured": true,
+    "analyzer_comparison": "pending",
+    "built": true,
+    "arguments": [
+      "../../data/leukocyte/testfile.avi",
+      "2"
+    ],
+    "cwd": "/content/rodinia_remaining/20261123T005703612561Z/staged/cuda/leukocyte",
+    "nsys_returncode": 0,
+    "kernel_count": 4,
+    "ncu_returncode": 0
+  },
+  "mummergpu": {
+    "trace_collected": false,
+    "cycles_measured": false,
+    "analyzer_comparison": "pending",
+    "error": "mummergpu_build failed; see logs and download the ZIP."
+  },
+  "myocyte": {
+    "trace_collected": true,
+    "cycles_measured": true,
+    "analyzer_comparison": "pending",
+    "built": true,
+    "arguments": [
+      "1",
+      "1",
+      "0"
+    ],
+    "cwd": "/content/rodinia_remaining/20261123T005703612561Z/staged/cuda/myocyte",
+    "nsys_returncode": 0,
+    "kernel_count": 39,
+    "ncu_returncode": 0
+  },
+  "streamcluster": {
+    "trace_collected": true,
+    "cycles_measured": true,
+    "analyzer_comparison": "pending",
+    "built": true,
+    "arguments": [
+      "2",
+      "4",
+      "8",
+      "128",
+      "128",
+      "32",
+      "none",
+      "output.txt",
+      "1"
+    ],
+    "cwd": "/content/rodinia_remaining/20261123T005703612561Z/staged/cuda/streamcluster",
+    "nsys_returncode": 0,
+    "kernel_count": 144,
+    "ncu_returncode": 0
+  }
+}

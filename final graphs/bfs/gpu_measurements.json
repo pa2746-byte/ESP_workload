@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "workload": "bfs",
+  "archive_sha256": "f2868bb138a397b92ff1e5f20e7ad3ac05cc2f15f20eac8c530dbb869f3a2f6c",
+  "archive_name": "20261130T205921037099Z.zip",
+  "analyzer_graph_sha256": "9049456c99cdbbebd4e1eb94533d0d01768bb4d52d6fa755ebd88f1fae480319",
+  "analyzer_metadata_sha256": "95b367002339fcf2495f5886e7934fa9a0d2f92e1255fe1038f3c39223f02766",
+  "capture_manifest_sha256": "77515fe9f22eba771f4427db293d83e545b1879eb59962b6917d8ce9042b3af5",
+  "launch_checks_passed": true,
+  "cuda_runtime_error_count": 0,
+  "systems_observations": [
+    {
+      "sequence_index": 0,
+      "kernel": "Kernel(Node *, int *, bool *, bool *, bool *, int *, int)",
+      "duration_ns": 3424,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 1,
+      "kernel": "Kernel2(bool *, bool *, bool *, bool *, int)",
+      "duration_ns": 2688,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 2,
+      "kernel": "Kernel(Node *, int *, bool *, bool *, bool *, int *, int)",
+      "duration_ns": 3008,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 3,
+      "kernel": "Kernel2(bool *, bool *, bool *, bool *, int)",
+      "duration_ns": 2336,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 4,
+      "kernel": "Kernel(Node *, int *, bool *, bool *, bool *, int *, int)",
+      "duration_ns": 3008,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 5,
+      "kernel": "Kernel2(bool *, bool *, bool *, bool *, int)",
+      "duration_ns": 2336,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 6,
+      "kernel": "Kernel(Node *, int *, bool *, bool *, bool *, int *, int)",
+      "duration_ns": 2464,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 7,
+      "kernel": "Kernel2(bool *, bool *, bool *, bool *, int)",
+      "duration_ns": 2304,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        4,
+        1,
+        1
+      ]
+    }
+  ],
+  "compute_observations": [
+    {
+      "sequence_index": 0,
+      "profiler_launch_id": "0",
+      "kernel": "Kernel(Node *, int *, bool *, bool *, bool *, int *, int)",
+      "metrics": {
+        "sm__cycles_active.avg": 64.53,
+        "sm__cycles_elapsed.avg": 4245.8
+      }
+    },
+    {
+      "sequence_index": 1,
+      "profiler_launch_id": "1",
+      "kernel": "Kernel2(bool *, bool *, bool *, bool *, int)",
+      "metrics": {
+        "sm__cycles_active.avg": 28.02,
+        "sm__cycles_elapsed.avg": 2617.8
+      }
+    },
+    {
+      "sequence_index": 2,
+      "profiler_launch_id": "2",
+      "kernel": "Kernel(Node *, int *, bool *, bool *, bool *, int *, int)",
+      "metrics": {
+        "sm__cycles_active.avg": 49.33,
+        "sm__cycles_elapsed.avg": 3445.8
+      }
+    },
+    {
+      "sequence_index": 3,
+      "profiler_launch_id": "3",
+      "kernel": "Kernel2(bool *, bool *, bool *, bool *, int)",
+      "metrics": {
+        "sm__cycles_active.avg": 21.68,
+        "sm__cycles_elapsed.avg": 2331.4
+      }
+    },
+    {
+      "sequence_index": 4,
+      "profiler_launch_id": "4",
+      "kernel": "Kernel(Node *, int *, bool *, bool *, bool *, int *, int)",
+      "metrics": {
+        "sm__cycles_active.avg": 48.2,
+        "sm__cycles_elapsed.avg": 3413.8
+      }
+    },
+    {
+      "sequence_index": 5,
+      "profiler_launch_id": "5",
+      "kernel": "Kernel2(bool *, bool *, bool *, bool *, int)",
+      "metrics": {
+        "sm__cycles_active.avg": 21.6,
+        "sm__cycles_elapsed.avg": 2356.8
+      }
+    },
+    {
+      "sequence_index": 6,
+      "profiler_launch_id": "6",
+      "kernel": "Kernel(Node *, int *, bool *, bool *, bool *, int *, int)",
+      "metrics": {
+        "sm__cycles_active.avg": 27.1,
+        "sm__cycles_elapsed.avg": 2558.6
+      }
+    },
+    {
+      "sequence_index": 7,
+      "profiler_launch_id": "7",
+      "kernel": "Kernel2(bool *, bool *, bool *, bool *, int)",
+      "metrics": {
+        "sm__cycles_active.avg": 20.18,
+        "sm__cycles_elapsed.avg": 2279.2
+      }
+    }
+  ],
+  "compute_launch_sequence_names_match": true,
+  "profiler_runs_are_separate": true,
+  "physical_copy_events_file": "trace_comparison.json",
+  "full_source_scenario_equivalence_established": false,
+  "copy_footprints_verified": false,
+  "dependency_edges_verified": false,
+  "per_transfer_node_timing_assigned": false,
+  "scope": "Per-kernel observations associated by checked sequence and names. Not timings of logical transfer nodes, full numerical validation, or simulator performance."
+}

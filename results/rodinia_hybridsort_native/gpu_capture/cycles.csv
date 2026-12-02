@@ -1,0 +1,229 @@
+workload,launch_id,kernel,metric,unit,value
+huffman,0,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,2332.22
+huffman,0,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,5123.6
+huffman,1,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1929.72
+huffman,1,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4552.4
+huffman,2,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1965.58
+huffman,2,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4593.6
+huffman,3,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1927.33
+huffman,3,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4568.8
+huffman,4,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1700.78
+huffman,4,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4331.6
+huffman,5,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1694.15
+huffman,5,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4308.0
+huffman,6,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1704.3
+huffman,6,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4332.8
+huffman,7,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1699.75
+huffman,7,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4325.4
+huffman,8,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1705.72
+huffman,8,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4339.8
+huffman,9,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1688.88
+huffman,9,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4333.0
+huffman,10,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1700.7
+huffman,10,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4361.6
+huffman,11,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1695.22
+huffman,11,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4318.6
+huffman,12,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1699.0
+huffman,12,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4303.6
+huffman,13,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1692.78
+huffman,13,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4309.4
+huffman,14,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1699.95
+huffman,14,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4329.2
+huffman,15,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1699.17
+huffman,15,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4351.2
+huffman,16,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1703.42
+huffman,16,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4314.0
+huffman,17,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1693.28
+huffman,17,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4327.0
+huffman,18,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1698.42
+huffman,18,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4347.8
+huffman,19,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1692.53
+huffman,19,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4325.8
+huffman,20,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1698.22
+huffman,20,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4331.0
+huffman,21,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1686.33
+huffman,21,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4320.4
+huffman,22,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1697.6
+huffman,22,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4328.4
+huffman,23,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1695.88
+huffman,23,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4331.2
+huffman,24,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1703.47
+huffman,24,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4353.0
+huffman,25,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1695.83
+huffman,25,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4320.4
+huffman,26,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1705.8
+huffman,26,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4355.6
+huffman,27,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1698.7
+huffman,27,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4347.6
+huffman,28,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1700.25
+huffman,28,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4312.8
+huffman,29,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1685.6
+huffman,29,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4324.8
+huffman,30,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1701.53
+huffman,30,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4349.4
+huffman,31,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_active.avg,cycle,1693.5
+huffman,31,"histo_kernel(unsigned char *, long, unsigned int *)",sm__cycles_elapsed.avg,cycle,4331.2
+huffman,32,"vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",sm__cycles_active.avg,cycle,39955.03
+huffman,32,"vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",sm__cycles_elapsed.avg,cycle,41990.0
+huffman,33,"vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",sm__cycles_active.avg,cycle,39583.03
+huffman,33,"vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",sm__cycles_elapsed.avg,cycle,41675.6
+huffman,34,"vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",sm__cycles_active.avg,cycle,39354.25
+huffman,34,"vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",sm__cycles_elapsed.avg,cycle,41519.0
+huffman,35,"vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",sm__cycles_active.avg,cycle,39282.12
+huffman,35,"vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",sm__cycles_elapsed.avg,cycle,41418.8
+huffman,36,"vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",sm__cycles_active.avg,cycle,39371.62
+huffman,36,"vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",sm__cycles_elapsed.avg,cycle,41435.8
+huffman,37,"vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",sm__cycles_active.avg,cycle,39341.65
+huffman,37,"vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",sm__cycles_elapsed.avg,cycle,41486.0
+huffman,38,"vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",sm__cycles_active.avg,cycle,39352.8
+huffman,38,"vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",sm__cycles_elapsed.avg,cycle,41492.8
+huffman,39,"vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",sm__cycles_active.avg,cycle,39322.35
+huffman,39,"vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",sm__cycles_elapsed.avg,cycle,41601.8
+huffman,40,"vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",sm__cycles_active.avg,cycle,39429.95
+huffman,40,"vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",sm__cycles_elapsed.avg,cycle,43063.2
+huffman,41,"vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",sm__cycles_active.avg,cycle,39448.65
+huffman,41,"vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",sm__cycles_elapsed.avg,cycle,41457.0
+huffman,42,"void prescan<1, 0>(unsigned int *, const unsigned int *, unsigned int *, int, int, int)",sm__cycles_active.avg,cycle,206.12
+huffman,42,"void prescan<1, 0>(unsigned int *, const unsigned int *, unsigned int *, int, int, int)",sm__cycles_elapsed.avg,cycle,5613.4
+huffman,43,"void prescan<0, 0>(unsigned int *, const unsigned int *, unsigned int *, int, int, int)",sm__cycles_active.avg,cycle,32.75
+huffman,43,"void prescan<0, 0>(unsigned int *, const unsigned int *, unsigned int *, int, int, int)",sm__cycles_elapsed.avg,cycle,2784.4
+huffman,44,"uniformAdd(unsigned int *, unsigned int *, int, int, int)",sm__cycles_active.avg,cycle,66.5
+huffman,44,"uniformAdd(unsigned int *, unsigned int *, int, int, int)",sm__cycles_elapsed.avg,cycle,2830.8
+huffman,45,"pack2(unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int)",sm__cycles_active.avg,cycle,10398.85
+huffman,45,"pack2(unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int)",sm__cycles_elapsed.avg,cycle,13894.0
+hybridsort,0,"histogram1024Kernel(unsigned int *, float *, float, float, int)",sm__cycles_active.avg,cycle,585696.07
+hybridsort,0,"histogram1024Kernel(unsigned int *, float *, float, float, int)",sm__cycles_elapsed.avg,cycle,598537.0
+hybridsort,1,"bucketcount(float *, int *, unsigned int *, int)",sm__cycles_active.avg,cycle,971631.97
+hybridsort,1,"bucketcount(float *, int *, unsigned int *, int)",sm__cycles_elapsed.avg,cycle,1186188.8
+hybridsort,2,"bucketprefixoffset(unsigned int *, unsigned int *, int)",sm__cycles_active.avg,cycle,14721.52
+hybridsort,2,"bucketprefixoffset(unsigned int *, unsigned int *, int)",sm__cycles_elapsed.avg,cycle,76842.6
+hybridsort,3,"bucketsort(float *, int *, float *, int, unsigned int *, unsigned int *)",sm__cycles_active.avg,cycle,6612659.8
+hybridsort,3,"bucketsort(float *, int *, float *, int, unsigned int *, unsigned int *)",sm__cycles_elapsed.avg,cycle,7010793.4
+hybridsort,4,"mergeSortFirst(float4 *, int)",sm__cycles_active.avg,cycle,220911.62
+hybridsort,4,"mergeSortFirst(float4 *, int)",sm__cycles_elapsed.avg,cycle,225878.2
+hybridsort,5,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,313000.17
+hybridsort,5,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,321187.8
+hybridsort,6,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,401584.58
+hybridsort,6,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,407108.0
+hybridsort,7,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,1686480.18
+hybridsort,7,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,1708829.2
+hybridsort,8,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,2312807.75
+hybridsort,8,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,2364419.4
+hybridsort,9,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,2549659.75
+hybridsort,9,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,2672444.4
+hybridsort,10,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,2398686.35
+hybridsort,10,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,2510310.0
+hybridsort,11,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,787840.05
+hybridsort,11,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,994126.4
+hybridsort,12,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,526037.55
+hybridsort,12,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,880022.2
+hybridsort,13,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,353639.35
+hybridsort,13,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,956681.2
+hybridsort,14,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,305907.33
+hybridsort,14,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,1240584.0
+hybridsort,15,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,265728.97
+hybridsort,15,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,1344171.8
+hybridsort,16,"mergepack(float *, float *)",sm__cycles_active.avg,cycle,242825.12
+hybridsort,16,"mergepack(float *, float *)",sm__cycles_elapsed.avg,cycle,247248.2
+hybridsort,17,"histogram1024Kernel(unsigned int *, float *, float, float, int)",sm__cycles_active.avg,cycle,619638.3
+hybridsort,17,"histogram1024Kernel(unsigned int *, float *, float, float, int)",sm__cycles_elapsed.avg,cycle,631644.6
+hybridsort,18,"bucketcount(float *, int *, unsigned int *, int)",sm__cycles_active.avg,cycle,953797.05
+hybridsort,18,"bucketcount(float *, int *, unsigned int *, int)",sm__cycles_elapsed.avg,cycle,1191689.2
+hybridsort,19,"bucketprefixoffset(unsigned int *, unsigned int *, int)",sm__cycles_active.avg,cycle,15148.1
+hybridsort,19,"bucketprefixoffset(unsigned int *, unsigned int *, int)",sm__cycles_elapsed.avg,cycle,79359.4
+hybridsort,20,"bucketsort(float *, int *, float *, int, unsigned int *, unsigned int *)",sm__cycles_active.avg,cycle,6962142.47
+hybridsort,20,"bucketsort(float *, int *, float *, int, unsigned int *, unsigned int *)",sm__cycles_elapsed.avg,cycle,7279754.0
+hybridsort,21,"mergeSortFirst(float4 *, int)",sm__cycles_active.avg,cycle,222355.2
+hybridsort,21,"mergeSortFirst(float4 *, int)",sm__cycles_elapsed.avg,cycle,226865.2
+hybridsort,22,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,314498.33
+hybridsort,22,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,324588.0
+hybridsort,23,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,400914.42
+hybridsort,23,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,407955.2
+hybridsort,24,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,1713206.38
+hybridsort,24,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,1732357.6
+hybridsort,25,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,2353347.3
+hybridsort,25,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,2386694.0
+hybridsort,26,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,2575658.95
+hybridsort,26,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,2698596.6
+hybridsort,27,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,2424193.67
+hybridsort,27,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,2543886.4
+hybridsort,28,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,814540.72
+hybridsort,28,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,1023074.4
+hybridsort,29,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,532067.28
+hybridsort,29,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,899017.0
+hybridsort,30,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,355247.88
+hybridsort,30,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,961121.4
+hybridsort,31,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,308756.83
+hybridsort,31,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,1252146.2
+hybridsort,32,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,266912.62
+hybridsort,32,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,1352663.2
+hybridsort,33,"mergepack(float *, float *)",sm__cycles_active.avg,cycle,242194.4
+hybridsort,33,"mergepack(float *, float *)",sm__cycles_elapsed.avg,cycle,246728.0
+hybridsort,34,"histogram1024Kernel(unsigned int *, float *, float, float, int)",sm__cycles_active.avg,cycle,620997.7
+hybridsort,34,"histogram1024Kernel(unsigned int *, float *, float, float, int)",sm__cycles_elapsed.avg,cycle,633748.6
+hybridsort,35,"bucketcount(float *, int *, unsigned int *, int)",sm__cycles_active.avg,cycle,961793.75
+hybridsort,35,"bucketcount(float *, int *, unsigned int *, int)",sm__cycles_elapsed.avg,cycle,1195021.2
+hybridsort,36,"bucketprefixoffset(unsigned int *, unsigned int *, int)",sm__cycles_active.avg,cycle,15202.77
+hybridsort,36,"bucketprefixoffset(unsigned int *, unsigned int *, int)",sm__cycles_elapsed.avg,cycle,80219.0
+hybridsort,37,"bucketsort(float *, int *, float *, int, unsigned int *, unsigned int *)",sm__cycles_active.avg,cycle,6760894.08
+hybridsort,37,"bucketsort(float *, int *, float *, int, unsigned int *, unsigned int *)",sm__cycles_elapsed.avg,cycle,7049131.2
+hybridsort,38,"mergeSortFirst(float4 *, int)",sm__cycles_active.avg,cycle,222619.95
+hybridsort,38,"mergeSortFirst(float4 *, int)",sm__cycles_elapsed.avg,cycle,227919.2
+hybridsort,39,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,314038.3
+hybridsort,39,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,323995.6
+hybridsort,40,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,412558.17
+hybridsort,40,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,417878.0
+hybridsort,41,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,1718976.68
+hybridsort,41,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,1734751.0
+hybridsort,42,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,2336551.3
+hybridsort,42,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,2370202.0
+hybridsort,43,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,2587637.67
+hybridsort,43,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,2713530.4
+hybridsort,44,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,2418457.55
+hybridsort,44,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,2536994.4
+hybridsort,45,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,792971.38
+hybridsort,45,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,1004160.2
+hybridsort,46,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,529082.55
+hybridsort,46,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,887390.0
+hybridsort,47,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,354512.42
+hybridsort,47,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,966014.8
+hybridsort,48,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,307415.95
+hybridsort,48,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,1241368.2
+hybridsort,49,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,266706.38
+hybridsort,49,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,1346056.4
+hybridsort,50,"mergepack(float *, float *)",sm__cycles_active.avg,cycle,241004.75
+hybridsort,50,"mergepack(float *, float *)",sm__cycles_elapsed.avg,cycle,245418.0
+hybridsort,51,"histogram1024Kernel(unsigned int *, float *, float, float, int)",sm__cycles_active.avg,cycle,621011.32
+hybridsort,51,"histogram1024Kernel(unsigned int *, float *, float, float, int)",sm__cycles_elapsed.avg,cycle,633379.6
+hybridsort,52,"bucketcount(float *, int *, unsigned int *, int)",sm__cycles_active.avg,cycle,953981.22
+hybridsort,52,"bucketcount(float *, int *, unsigned int *, int)",sm__cycles_elapsed.avg,cycle,1188150.0
+hybridsort,53,"bucketprefixoffset(unsigned int *, unsigned int *, int)",sm__cycles_active.avg,cycle,15553.35
+hybridsort,53,"bucketprefixoffset(unsigned int *, unsigned int *, int)",sm__cycles_elapsed.avg,cycle,83036.4
+hybridsort,54,"bucketsort(float *, int *, float *, int, unsigned int *, unsigned int *)",sm__cycles_active.avg,cycle,7066947.45
+hybridsort,54,"bucketsort(float *, int *, float *, int, unsigned int *, unsigned int *)",sm__cycles_elapsed.avg,cycle,7341936.2
+hybridsort,55,"mergeSortFirst(float4 *, int)",sm__cycles_active.avg,cycle,224398.55
+hybridsort,55,"mergeSortFirst(float4 *, int)",sm__cycles_elapsed.avg,cycle,228691.4
+hybridsort,56,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,317395.92
+hybridsort,56,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,325525.0
+hybridsort,57,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,418969.15
+hybridsort,57,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,424988.2
+hybridsort,58,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,1718165.98
+hybridsort,58,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,1742587.2
+hybridsort,59,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,2328318.48
+hybridsort,59,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,2380869.0
+hybridsort,60,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,2594277.35
+hybridsort,60,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,2705426.0
+hybridsort,61,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,2474861.25
+hybridsort,61,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,2585600.0
+hybridsort,62,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,821372.53
+hybridsort,62,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,1024506.6
+hybridsort,63,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,534262.72
+hybridsort,63,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,904390.8
+hybridsort,64,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,359063.08
+hybridsort,64,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,975433.2
+hybridsort,65,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,306941.47
+hybridsort,65,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,1246891.6
+hybridsort,66,"mergeSortPass(float4 *, int, int)",sm__cycles_active.avg,cycle,266820.92
+hybridsort,66,"mergeSortPass(float4 *, int, int)",sm__cycles_elapsed.avg,cycle,1354022.0
+hybridsort,67,"mergepack(float *, float *)",sm__cycles_active.avg,cycle,242491.92
+hybridsort,67,"mergepack(float *, float *)",sm__cycles_elapsed.avg,cycle,247170.4

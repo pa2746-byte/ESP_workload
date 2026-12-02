@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "backend": "native_source_execution",
+  "experimental": true,
+  "launches": 1,
+  "nodes": 26,
+  "edges": 63,
+  "gpu_measurements_attached": false
+}

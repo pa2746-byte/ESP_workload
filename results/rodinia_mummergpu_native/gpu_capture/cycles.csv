@@ -1,0 +1,5 @@
+workload,launch_id,kernel,metric,unit,value
+mummergpu,0,"mummergpuKernel(void *, char *, char *, const int *, const int *, int, int)",sm__cycles_active.avg,cycle,165.62
+mummergpu,0,"mummergpuKernel(void *, char *, char *, const int *, const int *, int, int)",sm__cycles_elapsed.avg,cycle,8269.6
+mummergpu,1,"printKernel(MatchInfo *, int, Alignment *, char *, const int *, const int *, int, int, int, int, int)",sm__cycles_active.avg,cycle,310.88
+mummergpu,1,"printKernel(MatchInfo *, int, Alignment *, char *, const int *, const int *, int, int, int, int, int)",sm__cycles_elapsed.avg,cycle,13890.6

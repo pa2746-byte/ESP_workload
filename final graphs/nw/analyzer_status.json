@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "backend": "configured_ast",
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "/Users/priyalagarwal/Desktop/ESP_workload/export_workload_transfers.py",
+    "--source",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/nw/needle.cu",
+    "--analysis-config",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/nw/analysis.json",
+    "--out-dir",
+    "/Users/priyalagarwal/Desktop/ESP_workload/final run/nw"
+  ],
+  "configuration_sha256": "ae94465adaae748b1a9a874c1411a6b32feb3844bf1eb7d97c7e6d3b1caf85e1",
+  "started_utc": "2026-11-24T23:50:27.099731+00:00",
+  "returncode": 0,
+  "launches": 3,
+  "nodes": 12,
+  "edges": 21,
+  "graph_file": "needle_simulator.json",
+  "metadata_file": "needle_metadata.json",
+  "graph_sha256": "f67598b15d9c7e881d276c992e6ba1d4666eb65654f43ba65c96d67aff190bf3",
+  "metadata_sha256": "2f23390cd4d6c91ca8836f7ea96a988f3c883b92df5890e802b2d0d5beacb8ff",
+  "render_status": "complete",
+  "finished_utc": "2026-11-24T23:50:29.230598+00:00"
+}

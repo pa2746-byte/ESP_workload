@@ -1,0 +1,28 @@
+
+I/O completed
+
+Number of objects: 1
+Number of features: 1
+iterated 2 times
+
+================= Centroid Coordinates =================
+0: 2.00
+
+Number of Iteration: 1
+Generating '/tmp/nsys-report-67a7.qdstrm'
+
+[1/1] [0%                          ] kmeans.nsys-rep
+[1/1] [0%                          ] kmeans.nsys-rep
+[1/1] [9%                          ] kmeans.nsys-rep
+[1/1] [==18%                       ] kmeans.nsys-rep
+[1/1] [=========45%                ] kmeans.nsys-rep
+[1/1] [==============62%           ] kmeans.nsys-rep
+[1/1] [===================80%      ] kmeans.nsys-rep
+[1/1] [===================82%      ] kmeans.nsys-rep
+[1/1] [====================83%     ] kmeans.nsys-rep
+[1/1] [====================84%     ] kmeans.nsys-rep
+[1/1] [========================100%] kmeans.nsys-rep
+[1/1] [========================100%] kmeans.nsys-rep
+Generated:
+    /content/kmeans_fixed_20261130T221643171815Z/results/kmeans.nsys-rep
+

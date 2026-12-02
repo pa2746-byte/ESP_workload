@@ -1,0 +1,25 @@
+WG size of kernel 1 & 2  = 4 
+Selecting device 0
+Input File: one_key.txt 
+Command File: commands.txt 
+Command Buffer: 
+k1 q
+YGetting input from file one_key.txt...
+Transforming data to a GPU suitable structure...
+Tree transformation took 0.000012
+Waiting for command
+> 
+ ******command: k count=1 
+records_elem=1, records_unit_mem=4, records_mem=4
+knodes_elem=1, knodes_unit_mem=52, knodes_mem=52
+# of blocks = 1, # of threads/block = 4 (ensure that device can handle)
+Time spent in different stages of GPU_CUDA KERNEL:
+ 0.168228000402 s, 99.708984375000 % : GPU: SET DEVICE / DRIVER INIT
+ 0.000182000003 s,  0.107871674001 % : GPU MEM: ALO
+ 0.000051999999 s,  0.030820475891 % : GPU MEM: COPY IN
+ 0.000116000003 s,  0.068753369153 % : GPU: KERNEL
+ 0.000021000000 s,  0.012446730398 % : GPU MEM: COPY OUT
+ 0.000119999997 s,  0.071124181151 % : GPU MEM: FRE
+Total time:
+0.168718993664 s
+> > 

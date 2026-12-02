@@ -1,0 +1,12 @@
+==WARNING== Note: Running with uncontrolled GPU caches. Profiling results may be inconsistent.
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 14338 (/content/kmeans_fixed_20261130T221643171815Z/results/build/kmeans/capture_app)
+==PROF== Disconnected from process 14338
+==PROF== Report: /content/kmeans_fixed_20261130T221643171815Z/results/kmeans_cycles.ncu-rep
+"ID","Process ID","Process Name","Host Name","Kernel Name","Context","Stream","Block Size","Grid Size","Device","CC","Section Name","Metric Name","Metric Unit","Metric Value"
+"0","14338","capture_app","127.0.0.1","invert_mapping(float *, float *, int, int)","1","7","(256, 1, 1)","(1, 1, 1)","0","7.5","Command line profiler metrics","sm__cycles_active.avg","cycle","38.50"
+"0","14338","capture_app","127.0.0.1","invert_mapping(float *, float *, int, int)","1","7","(256, 1, 1)","(1, 1, 1)","0","7.5","Command line profiler metrics","sm__cycles_elapsed.avg","cycle","3,140.80"
+"1","14338","capture_app","127.0.0.1","kmeansPoint(float *, int, int, int, int *, float *, float *, int *)","1","7","(256, 1, 1)","(1, 1, 1)","0","7.5","Command line profiler metrics","sm__cycles_active.avg","cycle","45.62"
+"1","14338","capture_app","127.0.0.1","kmeansPoint(float *, int, int, int, int *, float *, float *, int *)","1","7","(256, 1, 1)","(1, 1, 1)","0","7.5","Command line profiler metrics","sm__cycles_elapsed.avg","cycle","3,307.20"
+"2","14338","capture_app","127.0.0.1","kmeansPoint(float *, int, int, int, int *, float *, float *, int *)","1","7","(256, 1, 1)","(1, 1, 1)","0","7.5","Command line profiler metrics","sm__cycles_active.avg","cycle","30.88"
+"2","14338","capture_app","127.0.0.1","kmeansPoint(float *, int, int, int, int *, float *, float *, int *)","1","7","(256, 1, 1)","(1, 1, 1)","0","7.5","Command line profiler metrics","sm__cycles_elapsed.avg","cycle","2,720.80"

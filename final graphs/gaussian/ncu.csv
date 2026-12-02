@@ -1,0 +1,14 @@
+==WARNING== Note: Running with uncontrolled GPU caches. Profiling results may be inconsistent.
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 5423 (/content/rodinia_all23/20261130T205921037099Z/results/build/gaussian/capture_app)
+==PROF== Disconnected from process 5423
+==PROF== Report: /content/rodinia_all23/20261130T205921037099Z/results/gaussian_cycles.ncu-rep
+"ID","Process ID","Process Name","Host Name","Kernel Name","Context","Stream","Block Size","Grid Size","Device","CC","Section Name","Metric Name","Metric Unit","Metric Value"
+"0","5423","capture_app","127.0.0.1","Fan1(float *, float *, int, int)","1","7","(512, 1, 1)","(1, 1, 1)","0","7.5","Command line profiler metrics","sm__cycles_active.avg","cycle","38.62"
+"0","5423","capture_app","127.0.0.1","Fan1(float *, float *, int, int)","1","7","(512, 1, 1)","(1, 1, 1)","0","7.5","Command line profiler metrics","sm__cycles_elapsed.avg","cycle","3,166.60"
+"1","5423","capture_app","127.0.0.1","Fan2(float *, float *, float *, int, int, int)","1","7","(4, 4, 1)","(1, 1, 1)","0","7.5","Command line profiler metrics","sm__cycles_active.avg","cycle","37.35"
+"1","5423","capture_app","127.0.0.1","Fan2(float *, float *, float *, int, int, int)","1","7","(4, 4, 1)","(1, 1, 1)","0","7.5","Command line profiler metrics","sm__cycles_elapsed.avg","cycle","2,953.20"
+"2","5423","capture_app","127.0.0.1","Fan1(float *, float *, int, int)","1","7","(512, 1, 1)","(1, 1, 1)","0","7.5","Command line profiler metrics","sm__cycles_active.avg","cycle","22.85"
+"2","5423","capture_app","127.0.0.1","Fan1(float *, float *, int, int)","1","7","(512, 1, 1)","(1, 1, 1)","0","7.5","Command line profiler metrics","sm__cycles_elapsed.avg","cycle","2,368.60"
+"3","5423","capture_app","127.0.0.1","Fan2(float *, float *, float *, int, int, int)","1","7","(4, 4, 1)","(1, 1, 1)","0","7.5","Command line profiler metrics","sm__cycles_active.avg","cycle","29.30"
+"3","5423","capture_app","127.0.0.1","Fan2(float *, float *, float *, int, int, int)","1","7","(4, 4, 1)","(1, 1, 1)","0","7.5","Command line profiler metrics","sm__cycles_elapsed.avg","cycle","2,655.40"

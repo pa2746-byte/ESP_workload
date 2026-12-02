@@ -1,0 +1,10 @@
+{
+  "case": "leukocyte",
+  "layout_engine": "dot",
+  "source_file": "graph.json",
+  "source_sha256": "bd6c295758883060e7af1847930aae3188e1c57a218b48578938246c0f9b5fe1",
+  "nodes": 20,
+  "edges": 25,
+  "gpu_measurements_attached": false,
+  "note": "All nodes and dependencies are retained. SVG supports zoom; PNG is an overview. Colors: orange writes, purple reads, blue uploads, green downloads."
+}

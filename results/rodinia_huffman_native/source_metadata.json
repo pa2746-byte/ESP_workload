@@ -1,0 +1,6284 @@
+{
+  "model": "Clang-instrumented CPU source execution: kernel external-input/output footprints",
+  "backend": "native_source_execution",
+  "experimental": true,
+  "capture_provenance": {
+    "case": "huffman",
+    "capture": "20261123T012815164507Z",
+    "archive_sha256": "817936f0a4dacb5e587f8c24a07875bf4ac2e3d56eefb0d704b66b4f818d24cf",
+    "original_arguments": [
+      "../../data/huffman/test1024_H2.206587175259.in"
+    ]
+  },
+  "host_environment": {
+    "system": "Darwin",
+    "machine": "arm64",
+    "release": "24.6.0"
+  },
+  "volume_unit": "bytes",
+  "configuration": {
+    "case": "huffman",
+    "arguments": [
+      "../../data/huffman/uniform.in"
+    ],
+    "translation_units": [
+      "main_test_cu.cu",
+      "cpuencode.cpp",
+      "stats_logger.cpp"
+    ],
+    "shared_memory": "checked_blocks",
+    "source_fixes": "workloads/rodinia/huffman/native_source_fixes.json",
+    "input_fixtures": [
+      {
+        "kind": "byte_pattern",
+        "path": "data/huffman/uniform.in",
+        "pattern_hex": "00ff",
+        "repeats": 1024
+      }
+    ],
+    "require_stdout": [
+      "PASS! vectors are matching!"
+    ],
+    "timeout_seconds": 300,
+    "serial_stream_projection": true
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "buffer": "device_2",
+      "stage": "memset",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 0,
+      "stream": "default",
+      "ordered_after_operations": []
+    },
+    {
+      "id": 1,
+      "buffer": "device_0",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 1,
+      "stream": "default",
+      "ordered_after_operations": [
+        0
+      ]
+    },
+    {
+      "id": 2,
+      "buffer": "device_1",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 2,
+      "stream": "default",
+      "ordered_after_operations": [
+        1
+      ]
+    },
+    {
+      "id": 3,
+      "buffer": "device_0",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 3,
+      "stream": "default",
+      "ordered_after_operations": [
+        2
+      ]
+    },
+    {
+      "id": 4,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 3,
+      "stream": "default",
+      "ordered_after_operations": [
+        2
+      ]
+    },
+    {
+      "id": 5,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 3,
+      "stream": "default",
+      "ordered_after_operations": [
+        2
+      ]
+    },
+    {
+      "id": 6,
+      "buffer": "device_1",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 4,
+      "stream": "default",
+      "ordered_after_operations": [
+        3
+      ]
+    },
+    {
+      "id": 7,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 4,
+      "stream": "default",
+      "ordered_after_operations": [
+        3
+      ]
+    },
+    {
+      "id": 8,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 4,
+      "stream": "default",
+      "ordered_after_operations": [
+        3
+      ]
+    },
+    {
+      "id": 9,
+      "buffer": "device_0",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 5,
+      "stream": "default",
+      "ordered_after_operations": [
+        4
+      ]
+    },
+    {
+      "id": 10,
+      "buffer": "device_1",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 6,
+      "stream": "default",
+      "ordered_after_operations": [
+        5
+      ]
+    },
+    {
+      "id": 11,
+      "buffer": "device_0",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 7,
+      "stream": "default",
+      "ordered_after_operations": [
+        6
+      ]
+    },
+    {
+      "id": 12,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 7,
+      "stream": "default",
+      "ordered_after_operations": [
+        6
+      ]
+    },
+    {
+      "id": 13,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 7,
+      "stream": "default",
+      "ordered_after_operations": [
+        6
+      ]
+    },
+    {
+      "id": 14,
+      "buffer": "device_1",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 8,
+      "stream": "default",
+      "ordered_after_operations": [
+        7
+      ]
+    },
+    {
+      "id": 15,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 8,
+      "stream": "default",
+      "ordered_after_operations": [
+        7
+      ]
+    },
+    {
+      "id": 16,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 8,
+      "stream": "default",
+      "ordered_after_operations": [
+        7
+      ]
+    },
+    {
+      "id": 17,
+      "buffer": "device_0",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 9,
+      "stream": "default",
+      "ordered_after_operations": [
+        8
+      ]
+    },
+    {
+      "id": 18,
+      "buffer": "device_1",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 10,
+      "stream": "default",
+      "ordered_after_operations": [
+        9
+      ]
+    },
+    {
+      "id": 19,
+      "buffer": "device_0",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 11,
+      "stream": "default",
+      "ordered_after_operations": [
+        10
+      ]
+    },
+    {
+      "id": 20,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 11,
+      "stream": "default",
+      "ordered_after_operations": [
+        10
+      ]
+    },
+    {
+      "id": 21,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 11,
+      "stream": "default",
+      "ordered_after_operations": [
+        10
+      ]
+    },
+    {
+      "id": 22,
+      "buffer": "device_1",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 12,
+      "stream": "default",
+      "ordered_after_operations": [
+        11
+      ]
+    },
+    {
+      "id": 23,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 12,
+      "stream": "default",
+      "ordered_after_operations": [
+        11
+      ]
+    },
+    {
+      "id": 24,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 12,
+      "stream": "default",
+      "ordered_after_operations": [
+        11
+      ]
+    },
+    {
+      "id": 25,
+      "buffer": "device_0",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 13,
+      "stream": "default",
+      "ordered_after_operations": [
+        12
+      ]
+    },
+    {
+      "id": 26,
+      "buffer": "device_1",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 14,
+      "stream": "default",
+      "ordered_after_operations": [
+        13
+      ]
+    },
+    {
+      "id": 27,
+      "buffer": "device_0",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 15,
+      "stream": "default",
+      "ordered_after_operations": [
+        14
+      ]
+    },
+    {
+      "id": 28,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 15,
+      "stream": "default",
+      "ordered_after_operations": [
+        14
+      ]
+    },
+    {
+      "id": 29,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 15,
+      "stream": "default",
+      "ordered_after_operations": [
+        14
+      ]
+    },
+    {
+      "id": 30,
+      "buffer": "device_1",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 16,
+      "stream": "default",
+      "ordered_after_operations": [
+        15
+      ]
+    },
+    {
+      "id": 31,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 16,
+      "stream": "default",
+      "ordered_after_operations": [
+        15
+      ]
+    },
+    {
+      "id": 32,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 16,
+      "stream": "default",
+      "ordered_after_operations": [
+        15
+      ]
+    },
+    {
+      "id": 33,
+      "buffer": "device_0",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 17,
+      "stream": "default",
+      "ordered_after_operations": [
+        16
+      ]
+    },
+    {
+      "id": 34,
+      "buffer": "device_1",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 18,
+      "stream": "default",
+      "ordered_after_operations": [
+        17
+      ]
+    },
+    {
+      "id": 35,
+      "buffer": "device_0",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 19,
+      "stream": "default",
+      "ordered_after_operations": [
+        18
+      ]
+    },
+    {
+      "id": 36,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 19,
+      "stream": "default",
+      "ordered_after_operations": [
+        18
+      ]
+    },
+    {
+      "id": 37,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 19,
+      "stream": "default",
+      "ordered_after_operations": [
+        18
+      ]
+    },
+    {
+      "id": 38,
+      "buffer": "device_1",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 20,
+      "stream": "default",
+      "ordered_after_operations": [
+        19
+      ]
+    },
+    {
+      "id": 39,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 20,
+      "stream": "default",
+      "ordered_after_operations": [
+        19
+      ]
+    },
+    {
+      "id": 40,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 20,
+      "stream": "default",
+      "ordered_after_operations": [
+        19
+      ]
+    },
+    {
+      "id": 41,
+      "buffer": "device_0",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 21,
+      "stream": "default",
+      "ordered_after_operations": [
+        20
+      ]
+    },
+    {
+      "id": 42,
+      "buffer": "device_1",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 22,
+      "stream": "default",
+      "ordered_after_operations": [
+        21
+      ]
+    },
+    {
+      "id": 43,
+      "buffer": "device_0",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 23,
+      "stream": "default",
+      "ordered_after_operations": [
+        22
+      ]
+    },
+    {
+      "id": 44,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 23,
+      "stream": "default",
+      "ordered_after_operations": [
+        22
+      ]
+    },
+    {
+      "id": 45,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 23,
+      "stream": "default",
+      "ordered_after_operations": [
+        22
+      ]
+    },
+    {
+      "id": 46,
+      "buffer": "device_1",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 24,
+      "stream": "default",
+      "ordered_after_operations": [
+        23
+      ]
+    },
+    {
+      "id": 47,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 24,
+      "stream": "default",
+      "ordered_after_operations": [
+        23
+      ]
+    },
+    {
+      "id": 48,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 24,
+      "stream": "default",
+      "ordered_after_operations": [
+        23
+      ]
+    },
+    {
+      "id": 49,
+      "buffer": "device_0",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 25,
+      "stream": "default",
+      "ordered_after_operations": [
+        24
+      ]
+    },
+    {
+      "id": 50,
+      "buffer": "device_1",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 26,
+      "stream": "default",
+      "ordered_after_operations": [
+        25
+      ]
+    },
+    {
+      "id": 51,
+      "buffer": "device_0",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 27,
+      "stream": "default",
+      "ordered_after_operations": [
+        26
+      ]
+    },
+    {
+      "id": 52,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 27,
+      "stream": "default",
+      "ordered_after_operations": [
+        26
+      ]
+    },
+    {
+      "id": 53,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 27,
+      "stream": "default",
+      "ordered_after_operations": [
+        26
+      ]
+    },
+    {
+      "id": 54,
+      "buffer": "device_1",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 28,
+      "stream": "default",
+      "ordered_after_operations": [
+        27
+      ]
+    },
+    {
+      "id": 55,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 28,
+      "stream": "default",
+      "ordered_after_operations": [
+        27
+      ]
+    },
+    {
+      "id": 56,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 28,
+      "stream": "default",
+      "ordered_after_operations": [
+        27
+      ]
+    },
+    {
+      "id": 57,
+      "buffer": "device_0",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 29,
+      "stream": "default",
+      "ordered_after_operations": [
+        28
+      ]
+    },
+    {
+      "id": 58,
+      "buffer": "device_1",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 30,
+      "stream": "default",
+      "ordered_after_operations": [
+        29
+      ]
+    },
+    {
+      "id": 59,
+      "buffer": "device_0",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 31,
+      "stream": "default",
+      "ordered_after_operations": [
+        30
+      ]
+    },
+    {
+      "id": 60,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 31,
+      "stream": "default",
+      "ordered_after_operations": [
+        30
+      ]
+    },
+    {
+      "id": 61,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 31,
+      "stream": "default",
+      "ordered_after_operations": [
+        30
+      ]
+    },
+    {
+      "id": 62,
+      "buffer": "device_1",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 32,
+      "stream": "default",
+      "ordered_after_operations": [
+        31
+      ]
+    },
+    {
+      "id": 63,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 32,
+      "stream": "default",
+      "ordered_after_operations": [
+        31
+      ]
+    },
+    {
+      "id": 64,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 32,
+      "stream": "default",
+      "ordered_after_operations": [
+        31
+      ]
+    },
+    {
+      "id": 65,
+      "buffer": "device_0",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 33,
+      "stream": "default",
+      "ordered_after_operations": [
+        32
+      ]
+    },
+    {
+      "id": 66,
+      "buffer": "device_1",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 34,
+      "stream": "default",
+      "ordered_after_operations": [
+        33
+      ]
+    },
+    {
+      "id": 67,
+      "buffer": "device_0",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 35,
+      "stream": "default",
+      "ordered_after_operations": [
+        34
+      ]
+    },
+    {
+      "id": 68,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 35,
+      "stream": "default",
+      "ordered_after_operations": [
+        34
+      ]
+    },
+    {
+      "id": 69,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 35,
+      "stream": "default",
+      "ordered_after_operations": [
+        34
+      ]
+    },
+    {
+      "id": 70,
+      "buffer": "device_1",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 36,
+      "stream": "default",
+      "ordered_after_operations": [
+        35
+      ]
+    },
+    {
+      "id": 71,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 36,
+      "stream": "default",
+      "ordered_after_operations": [
+        35
+      ]
+    },
+    {
+      "id": 72,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 36,
+      "stream": "default",
+      "ordered_after_operations": [
+        35
+      ]
+    },
+    {
+      "id": 73,
+      "buffer": "device_0",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 37,
+      "stream": "default",
+      "ordered_after_operations": [
+        36
+      ]
+    },
+    {
+      "id": 74,
+      "buffer": "device_1",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 38,
+      "stream": "default",
+      "ordered_after_operations": [
+        37
+      ]
+    },
+    {
+      "id": 75,
+      "buffer": "device_0",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 39,
+      "stream": "default",
+      "ordered_after_operations": [
+        38
+      ]
+    },
+    {
+      "id": 76,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 39,
+      "stream": "default",
+      "ordered_after_operations": [
+        38
+      ]
+    },
+    {
+      "id": 77,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 39,
+      "stream": "default",
+      "ordered_after_operations": [
+        38
+      ]
+    },
+    {
+      "id": 78,
+      "buffer": "device_1",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 40,
+      "stream": "default",
+      "ordered_after_operations": [
+        39
+      ]
+    },
+    {
+      "id": 79,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 40,
+      "stream": "default",
+      "ordered_after_operations": [
+        39
+      ]
+    },
+    {
+      "id": 80,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 40,
+      "stream": "default",
+      "ordered_after_operations": [
+        39
+      ]
+    },
+    {
+      "id": 81,
+      "buffer": "device_0",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 41,
+      "stream": "default",
+      "ordered_after_operations": [
+        40
+      ]
+    },
+    {
+      "id": 82,
+      "buffer": "device_1",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 42,
+      "stream": "default",
+      "ordered_after_operations": [
+        41
+      ]
+    },
+    {
+      "id": 83,
+      "buffer": "device_0",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 43,
+      "stream": "default",
+      "ordered_after_operations": [
+        42
+      ]
+    },
+    {
+      "id": 84,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 43,
+      "stream": "default",
+      "ordered_after_operations": [
+        42
+      ]
+    },
+    {
+      "id": 85,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 43,
+      "stream": "default",
+      "ordered_after_operations": [
+        42
+      ]
+    },
+    {
+      "id": 86,
+      "buffer": "device_1",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 44,
+      "stream": "default",
+      "ordered_after_operations": [
+        43
+      ]
+    },
+    {
+      "id": 87,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 44,
+      "stream": "default",
+      "ordered_after_operations": [
+        43
+      ]
+    },
+    {
+      "id": 88,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 44,
+      "stream": "default",
+      "ordered_after_operations": [
+        43
+      ]
+    },
+    {
+      "id": 89,
+      "buffer": "device_0",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 45,
+      "stream": "default",
+      "ordered_after_operations": [
+        44
+      ]
+    },
+    {
+      "id": 90,
+      "buffer": "device_1",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 46,
+      "stream": "default",
+      "ordered_after_operations": [
+        45
+      ]
+    },
+    {
+      "id": 91,
+      "buffer": "device_0",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 47,
+      "stream": "default",
+      "ordered_after_operations": [
+        46
+      ]
+    },
+    {
+      "id": 92,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 47,
+      "stream": "default",
+      "ordered_after_operations": [
+        46
+      ]
+    },
+    {
+      "id": 93,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 47,
+      "stream": "default",
+      "ordered_after_operations": [
+        46
+      ]
+    },
+    {
+      "id": 94,
+      "buffer": "device_1",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 48,
+      "stream": "default",
+      "ordered_after_operations": [
+        47
+      ]
+    },
+    {
+      "id": 95,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 48,
+      "stream": "default",
+      "ordered_after_operations": [
+        47
+      ]
+    },
+    {
+      "id": 96,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 48,
+      "stream": "default",
+      "ordered_after_operations": [
+        47
+      ]
+    },
+    {
+      "id": 97,
+      "buffer": "device_0",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 49,
+      "stream": "default",
+      "ordered_after_operations": [
+        48
+      ]
+    },
+    {
+      "id": 98,
+      "buffer": "device_1",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 50,
+      "stream": "default",
+      "ordered_after_operations": [
+        49
+      ]
+    },
+    {
+      "id": 99,
+      "buffer": "device_0",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 51,
+      "stream": "default",
+      "ordered_after_operations": [
+        50
+      ]
+    },
+    {
+      "id": 100,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 51,
+      "stream": "default",
+      "ordered_after_operations": [
+        50
+      ]
+    },
+    {
+      "id": 101,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 51,
+      "stream": "default",
+      "ordered_after_operations": [
+        50
+      ]
+    },
+    {
+      "id": 102,
+      "buffer": "device_1",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 52,
+      "stream": "default",
+      "ordered_after_operations": [
+        51
+      ]
+    },
+    {
+      "id": 103,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 52,
+      "stream": "default",
+      "ordered_after_operations": [
+        51
+      ]
+    },
+    {
+      "id": 104,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 52,
+      "stream": "default",
+      "ordered_after_operations": [
+        51
+      ]
+    },
+    {
+      "id": 105,
+      "buffer": "device_0",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 53,
+      "stream": "default",
+      "ordered_after_operations": [
+        52
+      ]
+    },
+    {
+      "id": 106,
+      "buffer": "device_1",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 54,
+      "stream": "default",
+      "ordered_after_operations": [
+        53
+      ]
+    },
+    {
+      "id": 107,
+      "buffer": "device_0",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 55,
+      "stream": "default",
+      "ordered_after_operations": [
+        54
+      ]
+    },
+    {
+      "id": 108,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 55,
+      "stream": "default",
+      "ordered_after_operations": [
+        54
+      ]
+    },
+    {
+      "id": 109,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 55,
+      "stream": "default",
+      "ordered_after_operations": [
+        54
+      ]
+    },
+    {
+      "id": 110,
+      "buffer": "device_1",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 56,
+      "stream": "default",
+      "ordered_after_operations": [
+        55
+      ]
+    },
+    {
+      "id": 111,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 56,
+      "stream": "default",
+      "ordered_after_operations": [
+        55
+      ]
+    },
+    {
+      "id": 112,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 56,
+      "stream": "default",
+      "ordered_after_operations": [
+        55
+      ]
+    },
+    {
+      "id": 113,
+      "buffer": "device_0",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 57,
+      "stream": "default",
+      "ordered_after_operations": [
+        56
+      ]
+    },
+    {
+      "id": 114,
+      "buffer": "device_1",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 58,
+      "stream": "default",
+      "ordered_after_operations": [
+        57
+      ]
+    },
+    {
+      "id": 115,
+      "buffer": "device_0",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 59,
+      "stream": "default",
+      "ordered_after_operations": [
+        58
+      ]
+    },
+    {
+      "id": 116,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 59,
+      "stream": "default",
+      "ordered_after_operations": [
+        58
+      ]
+    },
+    {
+      "id": 117,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 59,
+      "stream": "default",
+      "ordered_after_operations": [
+        58
+      ]
+    },
+    {
+      "id": 118,
+      "buffer": "device_1",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 60,
+      "stream": "default",
+      "ordered_after_operations": [
+        59
+      ]
+    },
+    {
+      "id": 119,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 60,
+      "stream": "default",
+      "ordered_after_operations": [
+        59
+      ]
+    },
+    {
+      "id": 120,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 60,
+      "stream": "default",
+      "ordered_after_operations": [
+        59
+      ]
+    },
+    {
+      "id": 121,
+      "buffer": "device_0",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 61,
+      "stream": "default",
+      "ordered_after_operations": [
+        60
+      ]
+    },
+    {
+      "id": 122,
+      "buffer": "device_1",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 62,
+      "stream": "default",
+      "ordered_after_operations": [
+        61
+      ]
+    },
+    {
+      "id": 123,
+      "buffer": "device_0",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 63,
+      "stream": "default",
+      "ordered_after_operations": [
+        62
+      ]
+    },
+    {
+      "id": 124,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 63,
+      "stream": "default",
+      "ordered_after_operations": [
+        62
+      ]
+    },
+    {
+      "id": 125,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 63,
+      "stream": "default",
+      "ordered_after_operations": [
+        62
+      ]
+    },
+    {
+      "id": 126,
+      "buffer": "device_1",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "operation_id": 64,
+      "stream": "default",
+      "ordered_after_operations": [
+        63
+      ]
+    },
+    {
+      "id": 127,
+      "buffer": "device_2",
+      "stage": "histo_kernel:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 64,
+      "stream": "default",
+      "ordered_after_operations": [
+        63
+      ]
+    },
+    {
+      "id": 128,
+      "buffer": "device_2",
+      "stage": "histo_kernel:write",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 64,
+      "stream": "default",
+      "ordered_after_operations": [
+        63
+      ]
+    },
+    {
+      "id": 129,
+      "buffer": "device_2",
+      "stage": "download",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 65,
+      "stream": "default",
+      "ordered_after_operations": [
+        64
+      ]
+    },
+    {
+      "id": 130,
+      "buffer": "device_3",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          2048
+        ]
+      ],
+      "operation_id": 66,
+      "stream": "default",
+      "ordered_after_operations": [
+        65
+      ]
+    },
+    {
+      "id": 131,
+      "buffer": "device_6",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 67,
+      "stream": "default",
+      "ordered_after_operations": [
+        66
+      ]
+    },
+    {
+      "id": 132,
+      "buffer": "device_7",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 68,
+      "stream": "default",
+      "ordered_after_operations": [
+        67
+      ]
+    },
+    {
+      "id": 133,
+      "buffer": "device_4",
+      "stage": "upload",
+      "byte_ranges": [
+        [
+          0,
+          2048
+        ]
+      ],
+      "operation_id": 69,
+      "stream": "default",
+      "ordered_after_operations": [
+        68
+      ]
+    },
+    {
+      "id": 134,
+      "buffer": "device_3",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          2048
+        ]
+      ],
+      "operation_id": 70,
+      "stream": "default",
+      "ordered_after_operations": [
+        69
+      ]
+    },
+    {
+      "id": 135,
+      "buffer": "device_6",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 70,
+      "stream": "default",
+      "ordered_after_operations": [
+        69
+      ]
+    },
+    {
+      "id": 136,
+      "buffer": "device_7",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 70,
+      "stream": "default",
+      "ordered_after_operations": [
+        69
+      ]
+    },
+    {
+      "id": 137,
+      "buffer": "device_4",
+      "stage": "vlc_encode_kernel_sm64huff:write",
+      "byte_ranges": [
+        [
+          0,
+          132
+        ],
+        [
+          1024,
+          1156
+        ]
+      ],
+      "operation_id": 70,
+      "stream": "default",
+      "ordered_after_operations": [
+        69
+      ]
+    },
+    {
+      "id": 138,
+      "buffer": "device_11",
+      "stage": "vlc_encode_kernel_sm64huff:write",
+      "byte_ranges": [
+        [
+          0,
+          8
+        ]
+      ],
+      "operation_id": 70,
+      "stream": "default",
+      "ordered_after_operations": [
+        69
+      ]
+    },
+    {
+      "id": 139,
+      "buffer": "device_3",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          2048
+        ]
+      ],
+      "operation_id": 71,
+      "stream": "default",
+      "ordered_after_operations": [
+        70
+      ]
+    },
+    {
+      "id": 140,
+      "buffer": "device_6",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 71,
+      "stream": "default",
+      "ordered_after_operations": [
+        70
+      ]
+    },
+    {
+      "id": 141,
+      "buffer": "device_7",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 71,
+      "stream": "default",
+      "ordered_after_operations": [
+        70
+      ]
+    },
+    {
+      "id": 142,
+      "buffer": "device_4",
+      "stage": "vlc_encode_kernel_sm64huff:write",
+      "byte_ranges": [
+        [
+          0,
+          132
+        ],
+        [
+          1024,
+          1156
+        ]
+      ],
+      "operation_id": 71,
+      "stream": "default",
+      "ordered_after_operations": [
+        70
+      ]
+    },
+    {
+      "id": 143,
+      "buffer": "device_11",
+      "stage": "vlc_encode_kernel_sm64huff:write",
+      "byte_ranges": [
+        [
+          0,
+          8
+        ]
+      ],
+      "operation_id": 71,
+      "stream": "default",
+      "ordered_after_operations": [
+        70
+      ]
+    },
+    {
+      "id": 144,
+      "buffer": "device_3",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          2048
+        ]
+      ],
+      "operation_id": 72,
+      "stream": "default",
+      "ordered_after_operations": [
+        71
+      ]
+    },
+    {
+      "id": 145,
+      "buffer": "device_6",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 72,
+      "stream": "default",
+      "ordered_after_operations": [
+        71
+      ]
+    },
+    {
+      "id": 146,
+      "buffer": "device_7",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 72,
+      "stream": "default",
+      "ordered_after_operations": [
+        71
+      ]
+    },
+    {
+      "id": 147,
+      "buffer": "device_4",
+      "stage": "vlc_encode_kernel_sm64huff:write",
+      "byte_ranges": [
+        [
+          0,
+          132
+        ],
+        [
+          1024,
+          1156
+        ]
+      ],
+      "operation_id": 72,
+      "stream": "default",
+      "ordered_after_operations": [
+        71
+      ]
+    },
+    {
+      "id": 148,
+      "buffer": "device_11",
+      "stage": "vlc_encode_kernel_sm64huff:write",
+      "byte_ranges": [
+        [
+          0,
+          8
+        ]
+      ],
+      "operation_id": 72,
+      "stream": "default",
+      "ordered_after_operations": [
+        71
+      ]
+    },
+    {
+      "id": 149,
+      "buffer": "device_3",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          2048
+        ]
+      ],
+      "operation_id": 73,
+      "stream": "default",
+      "ordered_after_operations": [
+        72
+      ]
+    },
+    {
+      "id": 150,
+      "buffer": "device_6",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 73,
+      "stream": "default",
+      "ordered_after_operations": [
+        72
+      ]
+    },
+    {
+      "id": 151,
+      "buffer": "device_7",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 73,
+      "stream": "default",
+      "ordered_after_operations": [
+        72
+      ]
+    },
+    {
+      "id": 152,
+      "buffer": "device_4",
+      "stage": "vlc_encode_kernel_sm64huff:write",
+      "byte_ranges": [
+        [
+          0,
+          132
+        ],
+        [
+          1024,
+          1156
+        ]
+      ],
+      "operation_id": 73,
+      "stream": "default",
+      "ordered_after_operations": [
+        72
+      ]
+    },
+    {
+      "id": 153,
+      "buffer": "device_11",
+      "stage": "vlc_encode_kernel_sm64huff:write",
+      "byte_ranges": [
+        [
+          0,
+          8
+        ]
+      ],
+      "operation_id": 73,
+      "stream": "default",
+      "ordered_after_operations": [
+        72
+      ]
+    },
+    {
+      "id": 154,
+      "buffer": "device_3",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          2048
+        ]
+      ],
+      "operation_id": 74,
+      "stream": "default",
+      "ordered_after_operations": [
+        73
+      ]
+    },
+    {
+      "id": 155,
+      "buffer": "device_6",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 74,
+      "stream": "default",
+      "ordered_after_operations": [
+        73
+      ]
+    },
+    {
+      "id": 156,
+      "buffer": "device_7",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 74,
+      "stream": "default",
+      "ordered_after_operations": [
+        73
+      ]
+    },
+    {
+      "id": 157,
+      "buffer": "device_4",
+      "stage": "vlc_encode_kernel_sm64huff:write",
+      "byte_ranges": [
+        [
+          0,
+          132
+        ],
+        [
+          1024,
+          1156
+        ]
+      ],
+      "operation_id": 74,
+      "stream": "default",
+      "ordered_after_operations": [
+        73
+      ]
+    },
+    {
+      "id": 158,
+      "buffer": "device_11",
+      "stage": "vlc_encode_kernel_sm64huff:write",
+      "byte_ranges": [
+        [
+          0,
+          8
+        ]
+      ],
+      "operation_id": 74,
+      "stream": "default",
+      "ordered_after_operations": [
+        73
+      ]
+    },
+    {
+      "id": 159,
+      "buffer": "device_3",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          2048
+        ]
+      ],
+      "operation_id": 75,
+      "stream": "default",
+      "ordered_after_operations": [
+        74
+      ]
+    },
+    {
+      "id": 160,
+      "buffer": "device_6",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 75,
+      "stream": "default",
+      "ordered_after_operations": [
+        74
+      ]
+    },
+    {
+      "id": 161,
+      "buffer": "device_7",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 75,
+      "stream": "default",
+      "ordered_after_operations": [
+        74
+      ]
+    },
+    {
+      "id": 162,
+      "buffer": "device_4",
+      "stage": "vlc_encode_kernel_sm64huff:write",
+      "byte_ranges": [
+        [
+          0,
+          132
+        ],
+        [
+          1024,
+          1156
+        ]
+      ],
+      "operation_id": 75,
+      "stream": "default",
+      "ordered_after_operations": [
+        74
+      ]
+    },
+    {
+      "id": 163,
+      "buffer": "device_11",
+      "stage": "vlc_encode_kernel_sm64huff:write",
+      "byte_ranges": [
+        [
+          0,
+          8
+        ]
+      ],
+      "operation_id": 75,
+      "stream": "default",
+      "ordered_after_operations": [
+        74
+      ]
+    },
+    {
+      "id": 164,
+      "buffer": "device_3",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          2048
+        ]
+      ],
+      "operation_id": 76,
+      "stream": "default",
+      "ordered_after_operations": [
+        75
+      ]
+    },
+    {
+      "id": 165,
+      "buffer": "device_6",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 76,
+      "stream": "default",
+      "ordered_after_operations": [
+        75
+      ]
+    },
+    {
+      "id": 166,
+      "buffer": "device_7",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 76,
+      "stream": "default",
+      "ordered_after_operations": [
+        75
+      ]
+    },
+    {
+      "id": 167,
+      "buffer": "device_4",
+      "stage": "vlc_encode_kernel_sm64huff:write",
+      "byte_ranges": [
+        [
+          0,
+          132
+        ],
+        [
+          1024,
+          1156
+        ]
+      ],
+      "operation_id": 76,
+      "stream": "default",
+      "ordered_after_operations": [
+        75
+      ]
+    },
+    {
+      "id": 168,
+      "buffer": "device_11",
+      "stage": "vlc_encode_kernel_sm64huff:write",
+      "byte_ranges": [
+        [
+          0,
+          8
+        ]
+      ],
+      "operation_id": 76,
+      "stream": "default",
+      "ordered_after_operations": [
+        75
+      ]
+    },
+    {
+      "id": 169,
+      "buffer": "device_3",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          2048
+        ]
+      ],
+      "operation_id": 77,
+      "stream": "default",
+      "ordered_after_operations": [
+        76
+      ]
+    },
+    {
+      "id": 170,
+      "buffer": "device_6",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 77,
+      "stream": "default",
+      "ordered_after_operations": [
+        76
+      ]
+    },
+    {
+      "id": 171,
+      "buffer": "device_7",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 77,
+      "stream": "default",
+      "ordered_after_operations": [
+        76
+      ]
+    },
+    {
+      "id": 172,
+      "buffer": "device_4",
+      "stage": "vlc_encode_kernel_sm64huff:write",
+      "byte_ranges": [
+        [
+          0,
+          132
+        ],
+        [
+          1024,
+          1156
+        ]
+      ],
+      "operation_id": 77,
+      "stream": "default",
+      "ordered_after_operations": [
+        76
+      ]
+    },
+    {
+      "id": 173,
+      "buffer": "device_11",
+      "stage": "vlc_encode_kernel_sm64huff:write",
+      "byte_ranges": [
+        [
+          0,
+          8
+        ]
+      ],
+      "operation_id": 77,
+      "stream": "default",
+      "ordered_after_operations": [
+        76
+      ]
+    },
+    {
+      "id": 174,
+      "buffer": "device_3",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          2048
+        ]
+      ],
+      "operation_id": 78,
+      "stream": "default",
+      "ordered_after_operations": [
+        77
+      ]
+    },
+    {
+      "id": 175,
+      "buffer": "device_6",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 78,
+      "stream": "default",
+      "ordered_after_operations": [
+        77
+      ]
+    },
+    {
+      "id": 176,
+      "buffer": "device_7",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 78,
+      "stream": "default",
+      "ordered_after_operations": [
+        77
+      ]
+    },
+    {
+      "id": 177,
+      "buffer": "device_4",
+      "stage": "vlc_encode_kernel_sm64huff:write",
+      "byte_ranges": [
+        [
+          0,
+          132
+        ],
+        [
+          1024,
+          1156
+        ]
+      ],
+      "operation_id": 78,
+      "stream": "default",
+      "ordered_after_operations": [
+        77
+      ]
+    },
+    {
+      "id": 178,
+      "buffer": "device_11",
+      "stage": "vlc_encode_kernel_sm64huff:write",
+      "byte_ranges": [
+        [
+          0,
+          8
+        ]
+      ],
+      "operation_id": 78,
+      "stream": "default",
+      "ordered_after_operations": [
+        77
+      ]
+    },
+    {
+      "id": 179,
+      "buffer": "device_3",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          2048
+        ]
+      ],
+      "operation_id": 79,
+      "stream": "default",
+      "ordered_after_operations": [
+        78
+      ]
+    },
+    {
+      "id": 180,
+      "buffer": "device_6",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 79,
+      "stream": "default",
+      "ordered_after_operations": [
+        78
+      ]
+    },
+    {
+      "id": 181,
+      "buffer": "device_7",
+      "stage": "vlc_encode_kernel_sm64huff:read",
+      "byte_ranges": [
+        [
+          0,
+          1024
+        ]
+      ],
+      "operation_id": 79,
+      "stream": "default",
+      "ordered_after_operations": [
+        78
+      ]
+    },
+    {
+      "id": 182,
+      "buffer": "device_4",
+      "stage": "vlc_encode_kernel_sm64huff:write",
+      "byte_ranges": [
+        [
+          0,
+          132
+        ],
+        [
+          1024,
+          1156
+        ]
+      ],
+      "operation_id": 79,
+      "stream": "default",
+      "ordered_after_operations": [
+        78
+      ]
+    },
+    {
+      "id": 183,
+      "buffer": "device_11",
+      "stage": "vlc_encode_kernel_sm64huff:write",
+      "byte_ranges": [
+        [
+          0,
+          8
+        ]
+      ],
+      "operation_id": 79,
+      "stream": "default",
+      "ordered_after_operations": [
+        78
+      ]
+    },
+    {
+      "id": 184,
+      "buffer": "device_5",
+      "stage": "memset",
+      "byte_ranges": [
+        [
+          0,
+          2048
+        ]
+      ],
+      "operation_id": 80,
+      "stream": "default",
+      "ordered_after_operations": [
+        79
+      ]
+    },
+    {
+      "id": 185,
+      "buffer": "device_11",
+      "stage": "prescan<false, false>:read",
+      "byte_ranges": [
+        [
+          0,
+          8
+        ]
+      ],
+      "operation_id": 81,
+      "stream": "default",
+      "ordered_after_operations": [
+        80
+      ]
+    },
+    {
+      "id": 186,
+      "buffer": "device_12",
+      "stage": "prescan<false, false>:write",
+      "byte_ranges": [
+        [
+          0,
+          8
+        ]
+      ],
+      "operation_id": 81,
+      "stream": "default",
+      "ordered_after_operations": [
+        80
+      ]
+    },
+    {
+      "id": 187,
+      "buffer": "device_4",
+      "stage": "pack2:read",
+      "byte_ranges": [
+        [
+          0,
+          128
+        ],
+        [
+          1024,
+          1152
+        ]
+      ],
+      "operation_id": 82,
+      "stream": "default",
+      "ordered_after_operations": [
+        81
+      ]
+    },
+    {
+      "id": 188,
+      "buffer": "device_5",
+      "stage": "pack2:read",
+      "byte_ranges": [
+        [
+          0,
+          4
+        ],
+        [
+          128,
+          132
+        ]
+      ],
+      "operation_id": 82,
+      "stream": "default",
+      "ordered_after_operations": [
+        81
+      ]
+    },
+    {
+      "id": 189,
+      "buffer": "device_11",
+      "stage": "pack2:read",
+      "byte_ranges": [
+        [
+          0,
+          8
+        ]
+      ],
+      "operation_id": 82,
+      "stream": "default",
+      "ordered_after_operations": [
+        81
+      ]
+    },
+    {
+      "id": 190,
+      "buffer": "device_12",
+      "stage": "pack2:read",
+      "byte_ranges": [
+        [
+          0,
+          8
+        ]
+      ],
+      "operation_id": 82,
+      "stream": "default",
+      "ordered_after_operations": [
+        81
+      ]
+    },
+    {
+      "id": 191,
+      "buffer": "device_5",
+      "stage": "pack2:write",
+      "byte_ranges": [
+        [
+          0,
+          256
+        ]
+      ],
+      "operation_id": 82,
+      "stream": "default",
+      "ordered_after_operations": [
+        81
+      ]
+    },
+    {
+      "id": 192,
+      "buffer": "device_5",
+      "stage": "download",
+      "byte_ranges": [
+        [
+          0,
+          2048
+        ]
+      ],
+      "operation_id": 83,
+      "stream": "default",
+      "ordered_after_operations": [
+        82
+      ]
+    }
+  ],
+  "launches": [
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 0,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 1,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 0,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 1,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 0,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 1,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 0,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 1,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        30,
+        31,
+        32
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 0,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 1,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 0,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        43,
+        44,
+        45
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 1,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        46,
+        47,
+        48
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 0,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 1,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        54,
+        55,
+        56
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 0,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        59,
+        60,
+        61
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 1,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        62,
+        63,
+        64
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 0,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        67,
+        68,
+        69
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 1,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        70,
+        71,
+        72
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 0,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        75,
+        76,
+        77
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 1,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        78,
+        79,
+        80
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 0,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        83,
+        84,
+        85
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 1,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        86,
+        87,
+        88
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 0,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        91,
+        92,
+        93
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 1,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        94,
+        95,
+        96
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 0,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        99,
+        100,
+        101
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 1,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        102,
+        103,
+        104
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 0,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        107,
+        108,
+        109
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 1,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        110,
+        111,
+        112
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 0,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        115,
+        116,
+        117
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 1,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        118,
+        119,
+        120
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 0,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        123,
+        124,
+        125
+      ]
+    },
+    {
+      "kernel": "histo_kernel",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 1,
+          "reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              64
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 2,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              1024
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        126,
+        127,
+        128
+      ]
+    },
+    {
+      "kernel": "vlc_encode_kernel_sm64huff",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 3,
+          "reads": [
+            [
+              0,
+              2048
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              2048
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 4,
+          "reads": [],
+          "external_reads": [],
+          "writes": [
+            [
+              0,
+              132
+            ],
+            [
+              1024,
+              1156
+            ]
+          ]
+        },
+        {
+          "buffer": 6,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 7,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 11,
+          "reads": [],
+          "external_reads": [],
+          "writes": [
+            [
+              0,
+              8
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        134,
+        135,
+        136,
+        137,
+        138
+      ]
+    },
+    {
+      "kernel": "vlc_encode_kernel_sm64huff",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 3,
+          "reads": [
+            [
+              0,
+              2048
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              2048
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 4,
+          "reads": [],
+          "external_reads": [],
+          "writes": [
+            [
+              0,
+              132
+            ],
+            [
+              1024,
+              1156
+            ]
+          ]
+        },
+        {
+          "buffer": 6,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 7,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 11,
+          "reads": [],
+          "external_reads": [],
+          "writes": [
+            [
+              0,
+              8
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        139,
+        140,
+        141,
+        142,
+        143
+      ]
+    },
+    {
+      "kernel": "vlc_encode_kernel_sm64huff",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 3,
+          "reads": [
+            [
+              0,
+              2048
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              2048
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 4,
+          "reads": [],
+          "external_reads": [],
+          "writes": [
+            [
+              0,
+              132
+            ],
+            [
+              1024,
+              1156
+            ]
+          ]
+        },
+        {
+          "buffer": 6,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 7,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 11,
+          "reads": [],
+          "external_reads": [],
+          "writes": [
+            [
+              0,
+              8
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        144,
+        145,
+        146,
+        147,
+        148
+      ]
+    },
+    {
+      "kernel": "vlc_encode_kernel_sm64huff",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 3,
+          "reads": [
+            [
+              0,
+              2048
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              2048
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 4,
+          "reads": [],
+          "external_reads": [],
+          "writes": [
+            [
+              0,
+              132
+            ],
+            [
+              1024,
+              1156
+            ]
+          ]
+        },
+        {
+          "buffer": 6,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 7,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 11,
+          "reads": [],
+          "external_reads": [],
+          "writes": [
+            [
+              0,
+              8
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        149,
+        150,
+        151,
+        152,
+        153
+      ]
+    },
+    {
+      "kernel": "vlc_encode_kernel_sm64huff",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 3,
+          "reads": [
+            [
+              0,
+              2048
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              2048
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 4,
+          "reads": [],
+          "external_reads": [],
+          "writes": [
+            [
+              0,
+              132
+            ],
+            [
+              1024,
+              1156
+            ]
+          ]
+        },
+        {
+          "buffer": 6,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 7,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 11,
+          "reads": [],
+          "external_reads": [],
+          "writes": [
+            [
+              0,
+              8
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        154,
+        155,
+        156,
+        157,
+        158
+      ]
+    },
+    {
+      "kernel": "vlc_encode_kernel_sm64huff",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 3,
+          "reads": [
+            [
+              0,
+              2048
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              2048
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 4,
+          "reads": [],
+          "external_reads": [],
+          "writes": [
+            [
+              0,
+              132
+            ],
+            [
+              1024,
+              1156
+            ]
+          ]
+        },
+        {
+          "buffer": 6,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 7,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 11,
+          "reads": [],
+          "external_reads": [],
+          "writes": [
+            [
+              0,
+              8
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        159,
+        160,
+        161,
+        162,
+        163
+      ]
+    },
+    {
+      "kernel": "vlc_encode_kernel_sm64huff",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 3,
+          "reads": [
+            [
+              0,
+              2048
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              2048
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 4,
+          "reads": [],
+          "external_reads": [],
+          "writes": [
+            [
+              0,
+              132
+            ],
+            [
+              1024,
+              1156
+            ]
+          ]
+        },
+        {
+          "buffer": 6,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 7,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 11,
+          "reads": [],
+          "external_reads": [],
+          "writes": [
+            [
+              0,
+              8
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        164,
+        165,
+        166,
+        167,
+        168
+      ]
+    },
+    {
+      "kernel": "vlc_encode_kernel_sm64huff",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 3,
+          "reads": [
+            [
+              0,
+              2048
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              2048
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 4,
+          "reads": [],
+          "external_reads": [],
+          "writes": [
+            [
+              0,
+              132
+            ],
+            [
+              1024,
+              1156
+            ]
+          ]
+        },
+        {
+          "buffer": 6,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 7,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 11,
+          "reads": [],
+          "external_reads": [],
+          "writes": [
+            [
+              0,
+              8
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        169,
+        170,
+        171,
+        172,
+        173
+      ]
+    },
+    {
+      "kernel": "vlc_encode_kernel_sm64huff",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 3,
+          "reads": [
+            [
+              0,
+              2048
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              2048
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 4,
+          "reads": [],
+          "external_reads": [],
+          "writes": [
+            [
+              0,
+              132
+            ],
+            [
+              1024,
+              1156
+            ]
+          ]
+        },
+        {
+          "buffer": 6,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 7,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 11,
+          "reads": [],
+          "external_reads": [],
+          "writes": [
+            [
+              0,
+              8
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        174,
+        175,
+        176,
+        177,
+        178
+      ]
+    },
+    {
+      "kernel": "vlc_encode_kernel_sm64huff",
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 3,
+          "reads": [
+            [
+              0,
+              2048
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              2048
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 4,
+          "reads": [],
+          "external_reads": [],
+          "writes": [
+            [
+              0,
+              132
+            ],
+            [
+              1024,
+              1156
+            ]
+          ]
+        },
+        {
+          "buffer": 6,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 7,
+          "reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              1024
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 11,
+          "reads": [],
+          "external_reads": [],
+          "writes": [
+            [
+              0,
+              8
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        179,
+        180,
+        181,
+        182,
+        183
+      ]
+    },
+    {
+      "kernel": "prescan<false, false>",
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        1,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 11,
+          "reads": [
+            [
+              0,
+              8
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              8
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 12,
+          "reads": [],
+          "external_reads": [],
+          "writes": [
+            [
+              0,
+              8
+            ]
+          ]
+        }
+      ],
+      "node_ids": [
+        185,
+        186
+      ]
+    },
+    {
+      "kernel": "pack2",
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        16,
+        1,
+        1
+      ],
+      "global_access_footprints": [
+        {
+          "buffer": 4,
+          "reads": [
+            [
+              0,
+              128
+            ],
+            [
+              1024,
+              1152
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              128
+            ],
+            [
+              1024,
+              1152
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 5,
+          "reads": [
+            [
+              0,
+              4
+            ],
+            [
+              128,
+              132
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              4
+            ],
+            [
+              128,
+              132
+            ]
+          ],
+          "writes": [
+            [
+              0,
+              256
+            ]
+          ]
+        },
+        {
+          "buffer": 11,
+          "reads": [
+            [
+              0,
+              8
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              8
+            ]
+          ],
+          "writes": []
+        },
+        {
+          "buffer": 12,
+          "reads": [
+            [
+              0,
+              8
+            ]
+          ],
+          "external_reads": [
+            [
+              0,
+              8
+            ]
+          ],
+          "writes": []
+        }
+      ],
+      "node_ids": [
+        187,
+        188,
+        189,
+        190,
+        191
+      ]
+    }
+  ],
+  "source_and_input_sha256": {
+    "cuda/huffman/print_helpers.h": "d49002af33da5272128982da63d0523b834d393db59889b32a9ecd7677a0b3b3",
+    "cuda/huffman/stats_logger.cpp": "209731b944b5902ed327213153cfbb7c7b82378d2c7663620a2339303b863e70",
+    "cuda/huffman/load_data.h": "acf5faf41adac1537ba1fba6061b0c2ce41a18277103cebb06fe3895cf2a5456",
+    "cuda/huffman/pack_kernels.cu": "6b6321be5e6b5b36ae77702788f18df9c3928a86cb5b75945e727fd796610bf8",
+    "cuda/huffman/hist.cu": "6f6a5c3a6407dee84e2fcf823283d3e4e55feda764a11d989620a7f3885cd035",
+    "cuda/huffman/cuda_helpers.h": "87ac3e56a71029b8ac21ae3fa60fc0d795c7775d51afe1cd8424999d3aada960",
+    "cuda/huffman/parameters.h": "2c8c4b159ea370465bcf1d9b86f206ac2e9993a12415743e4a4a31121655feb3",
+    "cuda/huffman/huffTree.h": "5b512dea275404bd5952b669c1d90c6398a796f11d68924fbf27d7aae50f1eb3",
+    "cuda/huffman/cpuencode.h": "e63c53eed46f2b4535c769b85914acb7b7302e81a24084261acc635101897aaf",
+    "cuda/huffman/vlc_kernel_sm64huff.cu": "c6db401b4d77a142ac1ff0824eeefde7c78a3857b10fa6c9186c50929659e372",
+    "cuda/huffman/stats_logger.h": "2c7e98a01375c928b36c6dc2bf2687c9f53d831a9f3bffe354d24a30e2b39f93",
+    "cuda/huffman/stdafx.h": "236d74b63218eee9cb016cc8141f89d614e776c15c441f3093f3fcdfa457b3bf",
+    "cuda/huffman/cutil.h": "11b255567d0254c2bdb834f9f35a624bbebb4ea264308378f775d612a5d21c20",
+    "cuda/huffman/scanLargeArray_kernel.cu": "953d46f5b1bbbf37333f66085e77271f46150cde4817df156f21412c9a6336ba",
+    "cuda/huffman/main_test_cu.cu": "c620ce44c86487e7ff5f504b75186273c70075e5ec138eaf2e48f9fc18123dc9",
+    "cuda/huffman/testdatagen.h": "a26f5b9bdf9b45dba417bfe709abe0cbe5a11ed69caefb844346d73531b219a4",
+    "cuda/huffman/comparison_helpers.h": "3fd2a86008e269628e9c315fb43bb9c45bdaa05f5e26c28821ce4f537743b14a",
+    "cuda/huffman/scan.cu": "4d2abcdf12a1b10acd382ad1e7f76d5ebe3b54aebd4147677102bf3ee3df2417",
+    "cuda/huffman/cpuencode.cpp": "a9bc1243085e726fa11edd71e7f4462c67bf5b97d7dd4fb598e73a4d774384e9",
+    "cuda/huffman/pabio_kernels_v2.cu": "008f3128475c69fd282015bdf014d9bdda9b06703630ea9a2dc380c591cfe679",
+    "data/huffman/test1024_H2.206587175259.in": "813b542f2dfabf07500689b17553a2eff0bb882dce3c56ba28e03496b6301599",
+    "data/huffman/uniform.in": "6e5ecfcb43acf3830de59e83892f84b4baa0d0f5544073b137e7cae04cbe29ef"
+  },
+  "source_corrections": [
+    {
+      "path": "cuda/huffman/main_test_cu.cu",
+      "before_sha256": "276346d73ae202defb5714505b36e13846045a081b9f559fb2a43dc586cf4a51",
+      "after_sha256": "ee022680d25bd38178ebe070d1ac230f922c02909a1af5e5bef2bcdd807b74bc",
+      "old": "pack2<<< num_scan_elements/16, 16>>>",
+      "new": "pack2<<< (num_scan_elements+15)/16, 16>>>",
+      "reason": "Bound the final packing launch for small inputs and avoid a shift by the source-type width when the destination bit offset is zero."
+    },
+    {
+      "path": "cuda/huffman/main_test_cu.cu",
+      "before_sha256": "ee022680d25bd38178ebe070d1ac230f922c02909a1af5e5bef2bcdd807b74bc",
+      "after_sha256": "c620ce44c86487e7ff5f504b75186273c70075e5ec138eaf2e48f9fc18123dc9",
+      "old": "num_elements/num_scan_elements);",
+      "new": "num_elements/num_scan_elements, num_scan_elements);",
+      "reason": "Bound the final packing launch for small inputs and avoid a shift by the source-type width when the destination bit offset is zero."
+    },
+    {
+      "path": "cuda/huffman/pack_kernels.cu",
+      "before_sha256": "68ab5d7e95981911672299280d3daa44942cb16fa541ab19bb29f6f5a2069b90",
+      "after_sha256": "d07d8ce733af4ecb969c5ccdd4fb17cb6a6f7d1ba0f5c6c56f8192e38abcff03",
+      "old": "unsigned int original_num_block_elements)",
+      "new": "unsigned int original_num_block_elements, unsigned int num_blocks)",
+      "reason": "Bound the final packing launch for small inputs and avoid a shift by the source-type width when the destination bit offset is zero."
+    },
+    {
+      "path": "cuda/huffman/pack_kernels.cu",
+      "before_sha256": "d07d8ce733af4ecb969c5ccdd4fb17cb6a6f7d1ba0f5c6c56f8192e38abcff03",
+      "after_sha256": "ddeb5b0c9984d64f480640810e24c0aba64b97d06bf27c7e03782211f8f086a5",
+      "old": "unsigned int tid = blockDim.x*blockIdx.x + threadIdx.x;",
+      "new": "unsigned int tid = blockDim.x*blockIdx.x + threadIdx.x;\n    if(tid >= num_blocks) return;",
+      "reason": "Bound the final packing launch for small inputs and avoid a shift by the source-type width when the destination bit offset is zero."
+    },
+    {
+      "path": "cuda/huffman/pack_kernels.cu",
+      "before_sha256": "ddeb5b0c9984d64f480640810e24c0aba64b97d06bf27c7e03782211f8f086a5",
+      "after_sha256": "1a2be99a178aabf0c1c8d131154db1087d989e884bb7889dd2a9069506922fe5",
+      "old": "tmp = dw << 32-bit;",
+      "new": "tmp = bit ? (dw << (32-bit)) : 0u;",
+      "reason": "Bound the final packing launch for small inputs and avoid a shift by the source-type width when the destination bit offset is zero."
+    },
+    {
+      "path": "cuda/huffman/pack_kernels.cu",
+      "before_sha256": "1a2be99a178aabf0c1c8d131154db1087d989e884bb7889dd2a9069506922fe5",
+      "after_sha256": "6b6321be5e6b5b36ae77702788f18df9c3928a86cb5b75945e727fd796610bf8",
+      "old": "dw << 32-bit)",
+      "new": "(bit ? (dw << (32-bit)) : 0u))",
+      "reason": "Bound the final packing launch for small inputs and avoid a shift by the source-type width when the destination bit offset is zero."
+    }
+  ],
+  "input_fixtures": [
+    {
+      "path": "data/huffman/uniform.in",
+      "sha256": "6e5ecfcb43acf3830de59e83892f84b4baa0d0f5544073b137e7cae04cbe29ef",
+      "definition": {
+        "kind": "byte_pattern",
+        "path": "data/huffman/uniform.in",
+        "pattern_hex": "00ff",
+        "repeats": 1024
+      }
+    }
+  ],
+  "source_units": {
+    "main_test_cu.cu": {
+      "source_sha256": "c620ce44c86487e7ff5f504b75186273c70075e5ec138eaf2e48f9fc18123dc9",
+      "expanded_sha256": "beca97e4a5750ab83cab72ee5ed328c54af7a2a1f6cba33fbed0a3d9a1e961d7",
+      "device_functions": [
+        "histo_kernel",
+        "put_bits_atomic2",
+        "put_bits_atomic2a",
+        "vlc_encode_kernel_sm64huff",
+        "loadSharedChunkFromMem",
+        "loadSharedChunkFromMem",
+        "loadSharedChunkFromMem",
+        "storeSharedChunkToMem",
+        "storeSharedChunkToMem",
+        "storeSharedChunkToMem",
+        "clearLastElement",
+        "clearLastElement",
+        "clearLastElement",
+        "buildSum",
+        "scanRootToLeaves",
+        "prescanBlock",
+        "prescanBlock",
+        "prescanBlock",
+        "prescan",
+        "prescan",
+        "prescan",
+        "prescan",
+        "prescan",
+        "uniformAdd",
+        "pack2"
+      ]
+    },
+    "cpuencode.cpp": {
+      "source_sha256": "a9bc1243085e726fa11edd71e7f4462c67bf5b97d7dd4fb598e73a4d774384e9",
+      "expanded_sha256": "26c95b1c85d2da3fcd517d383bf83d3d9c18d50de31487b0fd5e855a3e3198bd",
+      "device_functions": []
+    },
+    "stats_logger.cpp": {
+      "source_sha256": "209731b944b5902ed327213153cfbb7c7b82378d2c7663620a2339303b863e70",
+      "expanded_sha256": "5152cc281331daab34486117b91c9e1988fc1358c9be5d762dc3f0015e3b0814",
+      "device_functions": []
+    }
+  },
+  "backend_sha256": {
+    "cuda_native_source_model.py": "fcbc5369f2a65d51ff981955459dbb35df467c243b980c17a85ba82844f47f05",
+    "source_region_graph.py": "e934d23a3c95118eeb6c1b252f1ec6d3dd9677c35d46ea48634c73ed71b4d12f",
+    "source_analysis/native/runtime.hpp": "480bfba5cc902535bdfc59795e1fa946d2f6ac4b8c60fd41d7a3aa1ba54a45cb",
+    "source_analysis/native/parse_compat.hpp": "7d31e6163ae12dbbbfdf7045eedffbee4e70ad1587dba760bff5d99c887d3aeb",
+    "source_analysis/native/block_executor.hpp": "948da564d0156ed54a81742f8eeff36b9a3e9af847e41bc1d29aa6e87a8d6f43",
+    "native_input_fixtures.py": "d403ed6ac8ebe6fd9535cd79203920f4cd18fd240fefac3db37fe257132baeeb"
+  },
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "compile_flags": [
+    "-std=c++17",
+    "-O1",
+    "-ffp-contract=off",
+    "-fsanitize=address,undefined",
+    "-fno-omit-frame-pointer"
+  ],
+  "allocations_live_at_process_exit": {},
+  "gpu_measurements_attached": false,
+  "operation_order_representation": "Immediate predecessor in serial default-stream source execution",
+  "source_events_sha256": "80a8afc6ae762fbd17c928abc606e4b22c099317cedc00c232f9af5c6aa6a1ef",
+  "matches_captured_scenario": false,
+  "source_matches_capture": false,
+  "application_arguments_match_capture": false,
+  "capture_build_equivalence_established": false,
+  "assumptions": [
+    "Original complete host drivers and instrumented kernel bodies execute on the CPU; no GPU run or timing measurement occurs.",
+    "CPU math and source-selected branches are fixture-specific; GPU floating-point, FMA, texture, ABI and numerical equivalence are not established.",
+    "Aggregate copies conservatively cover their native object storage, including padding. Only external kernel input reads and global output writes form transfer nodes. All global read footprints, including reads after same-thread writes, remain in per-launch metadata.",
+    "Uninitialized device reads, unordered inter-thread memory conflicts and concurrent host execution are rejected.",
+    "Shared-memory execution mode: checked_blocks. Checked block execution is experimental; it is not general CUDA scheduling equivalence.",
+    "Non-default streams are projected onto serial CPU execution; concurrent-stream correctness is not established.",
+    "ASan/UBSan check this native execution; this is not proof of general CUDA memory safety or shared-memory correctness.",
+    "Every later operation conservatively depends on prior CPU-visible downloads. Edges are logical region dependencies, not profiler event order.",
+    "GPU enrichment is separate and requires matching source/input/control-flow evidence; corrected-source or smaller scenarios cannot inherit old measurements."
+  ]
+}

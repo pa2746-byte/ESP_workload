@@ -1,0 +1,18 @@
+{
+  "mummergpu": {
+    "trace_collected": true,
+    "cycles_measured": true,
+    "analyzer_comparison": "pending",
+    "built": true,
+    "arguments": [
+      "-l",
+      "1",
+      "data/shortref.fa",
+      "data/shortqry.fa"
+    ],
+    "cwd": "/content/rodinia_remaining/20261123T020343856158Z/staged/cuda/mummergpu",
+    "nsys_returncode": 0,
+    "kernel_count": 2,
+    "ncu_returncode": 0
+  }
+}

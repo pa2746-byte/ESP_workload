@@ -1,0 +1,34 @@
+{
+  "huffman": {
+    "trace_collected": true,
+    "cycles_measured": true,
+    "analyzer_comparison": "pending",
+    "built": true,
+    "arguments": [
+      "../../data/huffman/test1024_H2.206587175259.in"
+    ],
+    "cwd": "/content/rodinia_remaining/20261123T012815164507Z/staged/cuda/huffman",
+    "nsys_returncode": 0,
+    "kernel_count": 46,
+    "ncu_returncode": 0
+  },
+  "hybridsort": {
+    "trace_collected": true,
+    "cycles_measured": true,
+    "analyzer_comparison": "pending",
+    "built": true,
+    "arguments": [
+      "r"
+    ],
+    "cwd": "/content/rodinia_remaining/20261123T012815164507Z/staged/cuda/hybridsort",
+    "nsys_returncode": 0,
+    "kernel_count": 68,
+    "ncu_returncode": 0
+  },
+  "mummergpu": {
+    "trace_collected": false,
+    "cycles_measured": false,
+    "analyzer_comparison": "pending",
+    "error": "mummergpu_build failed; see logs and download the ZIP."
+  }
+}

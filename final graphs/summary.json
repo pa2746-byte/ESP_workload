@@ -1,0 +1,214 @@
+{
+  "workloads": {
+    "backprop": {
+      "nodes": 18,
+      "edges": 28,
+      "launches": 2,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": null
+    },
+    "bfs": {
+      "nodes": 58,
+      "edges": 209,
+      "launches": 8,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": null
+    },
+    "btree": {
+      "nodes": 12,
+      "edges": 10,
+      "launches": 1,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": null
+    },
+    "cfd": {
+      "nodes": 102,
+      "edges": 186,
+      "launches": 17,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": null
+    },
+    "dwt2d": {
+      "nodes": 22,
+      "edges": 23,
+      "launches": 4,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": null
+    },
+    "gaussian": {
+      "nodes": 20,
+      "edges": 39,
+      "launches": 4,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": null
+    },
+    "heartwall": {
+      "nodes": 26,
+      "edges": 63,
+      "launches": 1,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": null
+    },
+    "hotspot2d": {
+      "nodes": 9,
+      "edges": 11,
+      "launches": 2,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": null
+    },
+    "hotspot3d": {
+      "nodes": 9,
+      "edges": 11,
+      "launches": 2,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": null
+    },
+    "huffman": {
+      "nodes": 193,
+      "edges": 406,
+      "launches": 44,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": 40
+    },
+    "hybridsort": {
+      "nodes": 152,
+      "edges": 378,
+      "launches": 28,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": null
+    },
+    "kmeans": {
+      "nodes": 17,
+      "edges": 25,
+      "launches": 3,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "corrected_retry",
+      "huffman_device_multiprocessor_count": null
+    },
+    "lavamd": {
+      "nodes": 10,
+      "edges": 10,
+      "launches": 1,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": null
+    },
+    "leukocyte": {
+      "nodes": 20,
+      "edges": 25,
+      "launches": 2,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": null
+    },
+    "lud": {
+      "nodes": 10,
+      "edges": 19,
+      "launches": 4,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": null
+    },
+    "mummergpu": {
+      "nodes": 85,
+      "edges": 55,
+      "launches": 2,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": null
+    },
+    "myocyte": {
+      "nodes": 312,
+      "edges": 883,
+      "launches": 39,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": null
+    },
+    "nn": {
+      "nodes": 4,
+      "edges": 3,
+      "launches": 1,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": null
+    },
+    "nw": {
+      "nodes": 12,
+      "edges": 21,
+      "launches": 3,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": null
+    },
+    "particlefilter": {
+      "nodes": 14,
+      "edges": 17,
+      "launches": 1,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": null
+    },
+    "pathfinder": {
+      "nodes": 9,
+      "edges": 11,
+      "launches": 2,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": null
+    },
+    "srad": {
+      "nodes": 66,
+      "edges": 169,
+      "launches": 10,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": null
+    },
+    "streamcluster": {
+      "nodes": 1495,
+      "edges": 4256,
+      "launches": 128,
+      "launch_checks_passed": true,
+      "cuda_runtime_errors": 0,
+      "capture": "original",
+      "huffman_device_multiprocessor_count": null
+    }
+  },
+  "workload_count": 23,
+  "original_archive_sha256": "f2868bb138a397b92ff1e5f20e7ad3ac05cc2f15f20eac8c530dbb869f3a2f6c",
+  "kmeans_retry_archive_sha256": "d9b039aedb01da16481d45b71ddb61e9d410a1b588e1df17521952ddaeefadfb"
+}

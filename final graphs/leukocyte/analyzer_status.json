@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "backend": "native_source_execution",
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "/Users/priyalagarwal/Desktop/ESP_workload/tools/analyze_native_source.py",
+    "--config",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/leukocyte/native_analysis.json",
+    "--staged-dir",
+    "/private/tmp/esp-final-rodinia-source",
+    "--out-dir",
+    "/Users/priyalagarwal/Desktop/ESP_workload/final run/leukocyte"
+  ],
+  "configuration_sha256": "b487a4312568e1fa182012926429b84dd95ac42cf3dc8afd9b09bcbbdc44b465",
+  "started_utc": "2026-11-24T23:49:09.330984+00:00",
+  "returncode": 0,
+  "launches": 2,
+  "nodes": 20,
+  "edges": 25,
+  "graph_file": "source_simulator.json",
+  "metadata_file": "source_metadata.json",
+  "graph_sha256": "bd6c295758883060e7af1847930aae3188e1c57a218b48578938246c0f9b5fe1",
+  "metadata_sha256": "41ce9a1a1efc743061c5db4ec90fcaf3878f7cf4571aa66450adfe9dd321b35b",
+  "render_status": "complete",
+  "finished_utc": "2026-11-24T23:50:15.626752+00:00"
+}

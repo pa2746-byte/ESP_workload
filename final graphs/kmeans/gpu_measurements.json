@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "workload": "kmeans",
+  "archive_sha256": "d9b039aedb01da16481d45b71ddb61e9d410a1b588e1df17521952ddaeefadfb",
+  "archive_name": "kmeans_fixed_20261130T221643171815Z.zip",
+  "analyzer_graph_sha256": "e2b47cf02ff168b2bbeeaa0358fe6e67699ac5698fa3001100d6583674609e44",
+  "analyzer_metadata_sha256": "d2fa0bc11cafb21c4f211110ddc62546cd08fef5379171f8f1c3ca07021ee185",
+  "capture_manifest_sha256": "16de94df99702f5d871194f53895141ebbfad5695fed0805680d58188dc40858",
+  "launch_checks_passed": true,
+  "cuda_runtime_error_count": 0,
+  "systems_observations": [
+    {
+      "sequence_index": 0,
+      "kernel": "invert_mapping(float *, float *, int, int)",
+      "duration_ns": 3936,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 1,
+      "kernel": "kmeansPoint(float *, int, int, int, int *, float *, float *, int *)",
+      "duration_ns": 4448,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 2,
+      "kernel": "kmeansPoint(float *, int, int, int, int *, float *, float *, int *)",
+      "duration_ns": 3712,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    }
+  ],
+  "compute_observations": [
+    {
+      "sequence_index": 0,
+      "profiler_launch_id": "0",
+      "kernel": "invert_mapping(float *, float *, int, int)",
+      "metrics": {
+        "sm__cycles_active.avg": 38.5,
+        "sm__cycles_elapsed.avg": 3140.8
+      }
+    },
+    {
+      "sequence_index": 1,
+      "profiler_launch_id": "1",
+      "kernel": "kmeansPoint(float *, int, int, int, int *, float *, float *, int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 45.62,
+        "sm__cycles_elapsed.avg": 3307.2
+      }
+    },
+    {
+      "sequence_index": 2,
+      "profiler_launch_id": "2",
+      "kernel": "kmeansPoint(float *, int, int, int, int *, float *, float *, int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 30.88,
+        "sm__cycles_elapsed.avg": 2720.8
+      }
+    }
+  ],
+  "compute_launch_sequence_names_match": true,
+  "profiler_runs_are_separate": true,
+  "physical_copy_events_file": "trace_comparison.json",
+  "full_source_scenario_equivalence_established": false,
+  "copy_footprints_verified": false,
+  "dependency_edges_verified": false,
+  "per_transfer_node_timing_assigned": false,
+  "scope": "Per-kernel observations associated by checked sequence and names. Not timings of logical transfer nodes, full numerical validation, or simulator performance."
+}

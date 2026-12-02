@@ -1,0 +1,10 @@
+==WARNING== Note: Running with uncontrolled GPU caches. Profiling results may be inconsistent.
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 7010 (/content/rodinia_all23/20261130T205921037099Z/results/build/leukocyte/capture_app)
+==PROF== Disconnected from process 7010
+==PROF== Report: /content/rodinia_all23/20261130T205921037099Z/results/leukocyte_cycles.ncu-rep
+"ID","Process ID","Process Name","Host Name","Kernel Name","Context","Stream","Block Size","Grid Size","Device","CC","Section Name","Metric Name","Metric Unit","Metric Value"
+"0","7010","capture_app","127.0.0.1","GICOV_kernel(int, float *)","1","7","(175, 1, 1)","(4, 1, 1)","0","7.5","Command line profiler metrics","sm__cycles_active.avg","cycle","28,683.97"
+"0","7010","capture_app","127.0.0.1","GICOV_kernel(int, float *)","1","7","(175, 1, 1)","(4, 1, 1)","0","7.5","Command line profiler metrics","sm__cycles_elapsed.avg","cycle","292,235"
+"1","7010","capture_app","127.0.0.1","dilate_kernel(int, int, int, int, float *)","1","7","(176, 1, 1)","(60, 1, 1)","0","7.5","Command line profiler metrics","sm__cycles_active.avg","cycle","55,316"
+"1","7010","capture_app","127.0.0.1","dilate_kernel(int, int, int, int, float *)","1","7","(176, 1, 1)","(60, 1, 1)","0","7.5","Command line profiler metrics","sm__cycles_elapsed.avg","cycle","62,440.20"

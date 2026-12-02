@@ -1,0 +1,2535 @@
+{
+  "schema_version": 1,
+  "workload": "huffman",
+  "attachment_kind": "archived_gpu_reference_evidence",
+  "measured_on_gpu": true,
+  "matched_to_source_scenario": false,
+  "source_graph_enriched": false,
+  "source_launch_mappings": [],
+  "mismatch_reasons": [
+    "Application arguments/input paths differ from this source scenario.",
+    "The source graph uses generated smaller/different input fixtures.",
+    "The source graph includes corrections absent from this GPU capture.",
+    "Source and captured kernel counts differ.",
+    "CPU/GPU ABI, numerical behavior and per-launch footprint equivalence have not been established."
+  ],
+  "provenance": {
+    "capture": "20261123T012815164507Z",
+    "archive_name": "20261123T012815164507Z.zip",
+    "archive_sha256": "817936f0a4dacb5e587f8c24a07875bf4ac2e3d56eefb0d704b66b4f818d24cf",
+    "sqlite_sha256": "6ccf166908fee0428da3f94b8e947503d9a470f86983e4cf30092937233f229b",
+    "original_cycles_csv_sha256": "1e4cf84f13aa19d576eb5c2da30f564c48067c5008a934d67b54a56f1f8e5dfc",
+    "capture_status_sha256": "8380529e3c85ac153b15ab2a8157ab88f23ce075b727344e9bc5e874ba091df8",
+    "source_metadata_sha256": "5e6e9d96d19c672f3f8cd6aa69979fadbc26e5ac7f0ccecede7b37fa890b7fa7",
+    "source_graph_sha256": "340f539a044c8236faf1370bc04813fbf68359fc134bde766572241a6cb2aafe"
+  },
+  "captured_arguments": [
+    "../../data/huffman/test1024_H2.206587175259.in"
+  ],
+  "source_arguments": [
+    "../../data/huffman/uniform.in"
+  ],
+  "captured_kernel_count": 46,
+  "source_kernel_count": 44,
+  "nsight_systems": {
+    "kernel_launches": [
+      {
+        "capture_trace_index": 0,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 630987181,
+        "end_ns": 630993677,
+        "duration_ns": 6496,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 13,
+        "correlation_id": 120
+      },
+      {
+        "capture_trace_index": 1,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631005165,
+        "end_ns": 631011437,
+        "duration_ns": 6272,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 14,
+        "correlation_id": 121
+      },
+      {
+        "capture_trace_index": 2,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631046316,
+        "end_ns": 631052588,
+        "duration_ns": 6272,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 13,
+        "correlation_id": 124
+      },
+      {
+        "capture_trace_index": 3,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631049004,
+        "end_ns": 631055308,
+        "duration_ns": 6304,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 14,
+        "correlation_id": 125
+      },
+      {
+        "capture_trace_index": 4,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631084076,
+        "end_ns": 631089996,
+        "duration_ns": 5920,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 13,
+        "correlation_id": 128
+      },
+      {
+        "capture_trace_index": 5,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631085292,
+        "end_ns": 631090604,
+        "duration_ns": 5312,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 14,
+        "correlation_id": 129
+      },
+      {
+        "capture_trace_index": 6,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631119915,
+        "end_ns": 631125803,
+        "duration_ns": 5888,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 13,
+        "correlation_id": 132
+      },
+      {
+        "capture_trace_index": 7,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631121611,
+        "end_ns": 631126347,
+        "duration_ns": 4736,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 14,
+        "correlation_id": 133
+      },
+      {
+        "capture_trace_index": 8,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631153899,
+        "end_ns": 631159915,
+        "duration_ns": 6016,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 13,
+        "correlation_id": 136
+      },
+      {
+        "capture_trace_index": 9,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631155019,
+        "end_ns": 631160395,
+        "duration_ns": 5376,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 14,
+        "correlation_id": 137
+      },
+      {
+        "capture_trace_index": 10,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631189674,
+        "end_ns": 631197642,
+        "duration_ns": 7968,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 13,
+        "correlation_id": 140
+      },
+      {
+        "capture_trace_index": 11,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631190122,
+        "end_ns": 631198090,
+        "duration_ns": 7968,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 14,
+        "correlation_id": 141
+      },
+      {
+        "capture_trace_index": 12,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631222826,
+        "end_ns": 631230762,
+        "duration_ns": 7936,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 13,
+        "correlation_id": 144
+      },
+      {
+        "capture_trace_index": 13,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631223338,
+        "end_ns": 631231242,
+        "duration_ns": 7904,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 14,
+        "correlation_id": 145
+      },
+      {
+        "capture_trace_index": 14,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631304233,
+        "end_ns": 631310184,
+        "duration_ns": 5951,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 13,
+        "correlation_id": 148
+      },
+      {
+        "capture_trace_index": 15,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631309096,
+        "end_ns": 631315048,
+        "duration_ns": 5952,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 14,
+        "correlation_id": 149
+      },
+      {
+        "capture_trace_index": 16,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631373032,
+        "end_ns": 631379048,
+        "duration_ns": 6016,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 13,
+        "correlation_id": 152
+      },
+      {
+        "capture_trace_index": 17,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631375016,
+        "end_ns": 631379528,
+        "duration_ns": 4512,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 14,
+        "correlation_id": 153
+      },
+      {
+        "capture_trace_index": 18,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631412391,
+        "end_ns": 631418471,
+        "duration_ns": 6080,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 13,
+        "correlation_id": 156
+      },
+      {
+        "capture_trace_index": 19,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631413351,
+        "end_ns": 631419015,
+        "duration_ns": 5664,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 14,
+        "correlation_id": 157
+      },
+      {
+        "capture_trace_index": 20,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631488422,
+        "end_ns": 631494342,
+        "duration_ns": 5920,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 13,
+        "correlation_id": 160
+      },
+      {
+        "capture_trace_index": 21,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631492838,
+        "end_ns": 631498726,
+        "duration_ns": 5888,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 14,
+        "correlation_id": 161
+      },
+      {
+        "capture_trace_index": 22,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631528934,
+        "end_ns": 631534918,
+        "duration_ns": 5984,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 13,
+        "correlation_id": 164
+      },
+      {
+        "capture_trace_index": 23,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631530662,
+        "end_ns": 631535430,
+        "duration_ns": 4768,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 14,
+        "correlation_id": 165
+      },
+      {
+        "capture_trace_index": 24,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631562981,
+        "end_ns": 631568837,
+        "duration_ns": 5856,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 13,
+        "correlation_id": 168
+      },
+      {
+        "capture_trace_index": 25,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631564517,
+        "end_ns": 631569445,
+        "duration_ns": 4928,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 14,
+        "correlation_id": 169
+      },
+      {
+        "capture_trace_index": 26,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631599973,
+        "end_ns": 631607845,
+        "duration_ns": 7872,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 13,
+        "correlation_id": 172
+      },
+      {
+        "capture_trace_index": 27,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631600485,
+        "end_ns": 631608293,
+        "duration_ns": 7808,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 14,
+        "correlation_id": 173
+      },
+      {
+        "capture_trace_index": 28,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631633060,
+        "end_ns": 631639108,
+        "duration_ns": 6048,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 13,
+        "correlation_id": 176
+      },
+      {
+        "capture_trace_index": 29,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631634724,
+        "end_ns": 631639556,
+        "duration_ns": 4832,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 14,
+        "correlation_id": 177
+      },
+      {
+        "capture_trace_index": 30,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631670116,
+        "end_ns": 631677988,
+        "duration_ns": 7872,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 13,
+        "correlation_id": 180
+      },
+      {
+        "capture_trace_index": 31,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "start_ns": 631670628,
+        "end_ns": 631678436,
+        "duration_ns": 7808,
+        "grid": [
+          80,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 14,
+        "correlation_id": 181
+      },
+      {
+        "capture_trace_index": 32,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "start_ns": 638747080,
+        "end_ns": 638801991,
+        "duration_ns": 54911,
+        "grid": [
+          1024,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 208
+      },
+      {
+        "capture_trace_index": 33,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "start_ns": 638803207,
+        "end_ns": 638857415,
+        "duration_ns": 54208,
+        "grid": [
+          1024,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 209
+      },
+      {
+        "capture_trace_index": 34,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "start_ns": 638858503,
+        "end_ns": 638912518,
+        "duration_ns": 54015,
+        "grid": [
+          1024,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 210
+      },
+      {
+        "capture_trace_index": 35,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "start_ns": 638913542,
+        "end_ns": 638967333,
+        "duration_ns": 53791,
+        "grid": [
+          1024,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 211
+      },
+      {
+        "capture_trace_index": 36,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "start_ns": 638968581,
+        "end_ns": 639022468,
+        "duration_ns": 53887,
+        "grid": [
+          1024,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 212
+      },
+      {
+        "capture_trace_index": 37,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "start_ns": 639023620,
+        "end_ns": 639077603,
+        "duration_ns": 53983,
+        "grid": [
+          1024,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 213
+      },
+      {
+        "capture_trace_index": 38,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "start_ns": 639078595,
+        "end_ns": 639132515,
+        "duration_ns": 53920,
+        "grid": [
+          1024,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 214
+      },
+      {
+        "capture_trace_index": 39,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "start_ns": 639133667,
+        "end_ns": 639187490,
+        "duration_ns": 53823,
+        "grid": [
+          1024,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 215
+      },
+      {
+        "capture_trace_index": 40,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "start_ns": 639188674,
+        "end_ns": 639242562,
+        "duration_ns": 53888,
+        "grid": [
+          1024,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 216
+      },
+      {
+        "capture_trace_index": 41,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "start_ns": 639243650,
+        "end_ns": 639297633,
+        "duration_ns": 53983,
+        "grid": [
+          1024,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 217
+      },
+      {
+        "capture_trace_index": 42,
+        "kernel": "void prescan<(bool)1, (bool)0>(unsigned int *, const unsigned int *, unsigned int *, int, int, int)",
+        "start_ns": 639358720,
+        "end_ns": 639366592,
+        "duration_ns": 7872,
+        "grid": [
+          2,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 227
+      },
+      {
+        "capture_trace_index": 43,
+        "kernel": "void prescan<(bool)0, (bool)0>(unsigned int *, const unsigned int *, unsigned int *, int, int, int)",
+        "start_ns": 639375616,
+        "end_ns": 639380000,
+        "duration_ns": 4384,
+        "grid": [
+          1,
+          1,
+          1
+        ],
+        "block": [
+          1,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 230
+      },
+      {
+        "capture_trace_index": 44,
+        "kernel": "uniformAdd(unsigned int *, unsigned int *, int, int, int)",
+        "start_ns": 639389376,
+        "end_ns": 639393631,
+        "duration_ns": 4255,
+        "grid": [
+          2,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 232
+      },
+      {
+        "capture_trace_index": 45,
+        "kernel": "pack2(unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int)",
+        "start_ns": 639415999,
+        "end_ns": 639434175,
+        "duration_ns": 18176,
+        "grid": [
+          64,
+          1,
+          1
+        ],
+        "block": [
+          16,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 234
+      }
+    ],
+    "copies": [
+      {
+        "start": 630712336,
+        "end": 630717872,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 13,
+        "correlationId": 118,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5536,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 630727888,
+        "end": 630732752,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 14,
+        "correlationId": 119,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 4864,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631025037,
+        "end": 631031084,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 13,
+        "correlationId": 122,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 6047,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631039052,
+        "end": 631044268,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 14,
+        "correlationId": 123,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5216,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631064588,
+        "end": 631069644,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 13,
+        "correlationId": 126,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5056,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631076748,
+        "end": 631081996,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 14,
+        "correlationId": 127,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5248,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631099915,
+        "end": 631104587,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 13,
+        "correlationId": 130,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 4672,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631112395,
+        "end": 631117835,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 14,
+        "correlationId": 131,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5440,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631134571,
+        "end": 631139307,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 13,
+        "correlationId": 134,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 4736,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631146635,
+        "end": 631151819,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 14,
+        "correlationId": 135,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5184,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631170634,
+        "end": 631176042,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 13,
+        "correlationId": 138,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5408,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631182090,
+        "end": 631187274,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 14,
+        "correlationId": 139,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5184,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631202378,
+        "end": 631208362,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 13,
+        "correlationId": 142,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5984,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631215594,
+        "end": 631220778,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 14,
+        "correlationId": 143,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5184,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631263753,
+        "end": 631268841,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 13,
+        "correlationId": 146,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5088,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631296585,
+        "end": 631301961,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 14,
+        "correlationId": 147,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5376,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631351048,
+        "end": 631356744,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 13,
+        "correlationId": 150,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5696,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631365512,
+        "end": 631370952,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 14,
+        "correlationId": 151,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5440,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631390152,
+        "end": 631395752,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 13,
+        "correlationId": 154,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5600,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631405128,
+        "end": 631410312,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 14,
+        "correlationId": 155,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5184,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631460359,
+        "end": 631466087,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 13,
+        "correlationId": 158,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5728,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631481286,
+        "end": 631486342,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 14,
+        "correlationId": 159,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5056,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631508966,
+        "end": 631513894,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 13,
+        "correlationId": 162,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 4928,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631521542,
+        "end": 631526854,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 14,
+        "correlationId": 163,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5312,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631543942,
+        "end": 631548870,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 13,
+        "correlationId": 166,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 4928,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631555589,
+        "end": 631560901,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 14,
+        "correlationId": 167,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5312,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631579173,
+        "end": 631584229,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 13,
+        "correlationId": 170,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5056,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631592517,
+        "end": 631597893,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 14,
+        "correlationId": 171,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5376,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631614149,
+        "end": 631619525,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 13,
+        "correlationId": 174,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5376,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631625732,
+        "end": 631630980,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 14,
+        "correlationId": 175,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5248,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631649668,
+        "end": 631654660,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 13,
+        "correlationId": 178,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 4992,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631662500,
+        "end": 631668068,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 14,
+        "correlationId": 179,
+        "globalPid": 281618338021376,
+        "bytes": 32768,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 5568,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 631714755,
+        "end": 631716867,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 184,
+        "globalPid": 281618338021376,
+        "bytes": 1024,
+        "copyKind": 2,
+        "deprecatedSrcId": null,
+        "srcKind": 2,
+        "dstKind": 0,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 2112,
+        "direction": "Device-to-Host"
+      },
+      {
+        "start": 632582616,
+        "end": 632672951,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 201,
+        "globalPid": 281618338021376,
+        "bytes": 1048576,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 90335,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 632684119,
+        "end": 632685527,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 202,
+        "globalPid": 281618338021376,
+        "bytes": 1024,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 1408,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 632693239,
+        "end": 632694647,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 203,
+        "globalPid": 281618338021376,
+        "bytes": 1024,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 1408,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 633084370,
+        "end": 633172080,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 204,
+        "globalPid": 281618338021376,
+        "bytes": 1048576,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 87710,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 639451007,
+        "end": 639532445,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 238,
+        "globalPid": 281618338021376,
+        "bytes": 1048576,
+        "copyKind": 2,
+        "deprecatedSrcId": null,
+        "srcKind": 2,
+        "dstKind": 0,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 81438,
+        "direction": "Device-to-Host"
+      }
+    ]
+  },
+  "nsight_compute": {
+    "metrics": [
+      {
+        "capture_launch_id": 0,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 2332.22
+      },
+      {
+        "capture_launch_id": 0,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 5123.6
+      },
+      {
+        "capture_launch_id": 1,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1929.72
+      },
+      {
+        "capture_launch_id": 1,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4552.4
+      },
+      {
+        "capture_launch_id": 2,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1965.58
+      },
+      {
+        "capture_launch_id": 2,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4593.6
+      },
+      {
+        "capture_launch_id": 3,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1927.33
+      },
+      {
+        "capture_launch_id": 3,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4568.8
+      },
+      {
+        "capture_launch_id": 4,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1700.78
+      },
+      {
+        "capture_launch_id": 4,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4331.6
+      },
+      {
+        "capture_launch_id": 5,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1694.15
+      },
+      {
+        "capture_launch_id": 5,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4308.0
+      },
+      {
+        "capture_launch_id": 6,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1704.3
+      },
+      {
+        "capture_launch_id": 6,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4332.8
+      },
+      {
+        "capture_launch_id": 7,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1699.75
+      },
+      {
+        "capture_launch_id": 7,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4325.4
+      },
+      {
+        "capture_launch_id": 8,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1705.72
+      },
+      {
+        "capture_launch_id": 8,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4339.8
+      },
+      {
+        "capture_launch_id": 9,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1688.88
+      },
+      {
+        "capture_launch_id": 9,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4333.0
+      },
+      {
+        "capture_launch_id": 10,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1700.7
+      },
+      {
+        "capture_launch_id": 10,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4361.6
+      },
+      {
+        "capture_launch_id": 11,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1695.22
+      },
+      {
+        "capture_launch_id": 11,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4318.6
+      },
+      {
+        "capture_launch_id": 12,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1699.0
+      },
+      {
+        "capture_launch_id": 12,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4303.6
+      },
+      {
+        "capture_launch_id": 13,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1692.78
+      },
+      {
+        "capture_launch_id": 13,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4309.4
+      },
+      {
+        "capture_launch_id": 14,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1699.95
+      },
+      {
+        "capture_launch_id": 14,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4329.2
+      },
+      {
+        "capture_launch_id": 15,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1699.17
+      },
+      {
+        "capture_launch_id": 15,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4351.2
+      },
+      {
+        "capture_launch_id": 16,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1703.42
+      },
+      {
+        "capture_launch_id": 16,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4314.0
+      },
+      {
+        "capture_launch_id": 17,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1693.28
+      },
+      {
+        "capture_launch_id": 17,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4327.0
+      },
+      {
+        "capture_launch_id": 18,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1698.42
+      },
+      {
+        "capture_launch_id": 18,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4347.8
+      },
+      {
+        "capture_launch_id": 19,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1692.53
+      },
+      {
+        "capture_launch_id": 19,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4325.8
+      },
+      {
+        "capture_launch_id": 20,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1698.22
+      },
+      {
+        "capture_launch_id": 20,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4331.0
+      },
+      {
+        "capture_launch_id": 21,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1686.33
+      },
+      {
+        "capture_launch_id": 21,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4320.4
+      },
+      {
+        "capture_launch_id": 22,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1697.6
+      },
+      {
+        "capture_launch_id": 22,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4328.4
+      },
+      {
+        "capture_launch_id": 23,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1695.88
+      },
+      {
+        "capture_launch_id": 23,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4331.2
+      },
+      {
+        "capture_launch_id": 24,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1703.47
+      },
+      {
+        "capture_launch_id": 24,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4353.0
+      },
+      {
+        "capture_launch_id": 25,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1695.83
+      },
+      {
+        "capture_launch_id": 25,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4320.4
+      },
+      {
+        "capture_launch_id": 26,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1705.8
+      },
+      {
+        "capture_launch_id": 26,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4355.6
+      },
+      {
+        "capture_launch_id": 27,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1698.7
+      },
+      {
+        "capture_launch_id": 27,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4347.6
+      },
+      {
+        "capture_launch_id": 28,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1700.25
+      },
+      {
+        "capture_launch_id": 28,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4312.8
+      },
+      {
+        "capture_launch_id": 29,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1685.6
+      },
+      {
+        "capture_launch_id": 29,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4324.8
+      },
+      {
+        "capture_launch_id": 30,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1701.53
+      },
+      {
+        "capture_launch_id": 30,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4349.4
+      },
+      {
+        "capture_launch_id": 31,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1693.5
+      },
+      {
+        "capture_launch_id": 31,
+        "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 4331.2
+      },
+      {
+        "capture_launch_id": 32,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 39955.03
+      },
+      {
+        "capture_launch_id": 32,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 41990.0
+      },
+      {
+        "capture_launch_id": 33,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 39583.03
+      },
+      {
+        "capture_launch_id": 33,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 41675.6
+      },
+      {
+        "capture_launch_id": 34,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 39354.25
+      },
+      {
+        "capture_launch_id": 34,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 41519.0
+      },
+      {
+        "capture_launch_id": 35,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 39282.12
+      },
+      {
+        "capture_launch_id": 35,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 41418.8
+      },
+      {
+        "capture_launch_id": 36,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 39371.62
+      },
+      {
+        "capture_launch_id": 36,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 41435.8
+      },
+      {
+        "capture_launch_id": 37,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 39341.65
+      },
+      {
+        "capture_launch_id": 37,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 41486.0
+      },
+      {
+        "capture_launch_id": 38,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 39352.8
+      },
+      {
+        "capture_launch_id": 38,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 41492.8
+      },
+      {
+        "capture_launch_id": 39,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 39322.35
+      },
+      {
+        "capture_launch_id": 39,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 41601.8
+      },
+      {
+        "capture_launch_id": 40,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 39429.95
+      },
+      {
+        "capture_launch_id": 40,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 43063.2
+      },
+      {
+        "capture_launch_id": 41,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 39448.65
+      },
+      {
+        "capture_launch_id": 41,
+        "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 41457.0
+      },
+      {
+        "capture_launch_id": 42,
+        "kernel": "void prescan<1, 0>(unsigned int *, const unsigned int *, unsigned int *, int, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 206.12
+      },
+      {
+        "capture_launch_id": 42,
+        "kernel": "void prescan<1, 0>(unsigned int *, const unsigned int *, unsigned int *, int, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 5613.4
+      },
+      {
+        "capture_launch_id": 43,
+        "kernel": "void prescan<0, 0>(unsigned int *, const unsigned int *, unsigned int *, int, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 32.75
+      },
+      {
+        "capture_launch_id": 43,
+        "kernel": "void prescan<0, 0>(unsigned int *, const unsigned int *, unsigned int *, int, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 2784.4
+      },
+      {
+        "capture_launch_id": 44,
+        "kernel": "uniformAdd(unsigned int *, unsigned int *, int, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 66.5
+      },
+      {
+        "capture_launch_id": 44,
+        "kernel": "uniformAdd(unsigned int *, unsigned int *, int, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 2830.8
+      },
+      {
+        "capture_launch_id": 45,
+        "kernel": "pack2(unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 10398.85
+      },
+      {
+        "capture_launch_id": 45,
+        "kernel": "pack2(unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 13894.0
+      }
+    ],
+    "collection": "Separate profiled execution; kernel replay; per-kernel SM averages"
+  },
+  "scope": [
+    "Measurements describe the archived captured scenario, not the current bounded source graph.",
+    "Systems timestamps and Compute cycles come from separate runs; their launch IDs are not cross-run identities.",
+    "Cycles are hardware-measured SM averages, not whole-application cycles. No time-to-cycle conversion.",
+    "No timings/cycles are assigned to logical transfer nodes; source graph structure is unchanged."
+  ]
+}

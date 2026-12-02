@@ -1,0 +1,8 @@
+==WARNING== Note: Running with uncontrolled GPU caches. Profiling results may be inconsistent.
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 4748 (/content/rodinia_all23/20261130T205921037099Z/results/build/btree/capture_app)
+==PROF== Disconnected from process 4748
+==PROF== Report: /content/rodinia_all23/20261130T205921037099Z/results/btree_cycles.ncu-rep
+"ID","Process ID","Process Name","Host Name","Kernel Name","Context","Stream","Block Size","Grid Size","Device","CC","Section Name","Metric Name","Metric Unit","Metric Value"
+"0","4748","capture_app","127.0.0.1","findK","1","7","(4, 1, 1)","(1, 1, 1)","0","7.5","Command line profiler metrics","sm__cycles_active.avg","cycle","49.65"
+"0","4748","capture_app","127.0.0.1","findK","1","7","(4, 1, 1)","(1, 1, 1)","0","7.5","Command line profiler metrics","sm__cycles_elapsed.avg","cycle","3,655.20"

@@ -1,0 +1,1079 @@
+{
+  "schema_version": 1,
+  "workload": "huffman",
+  "archive_sha256": "f2868bb138a397b92ff1e5f20e7ad3ac05cc2f15f20eac8c530dbb869f3a2f6c",
+  "archive_name": "20261130T205921037099Z.zip",
+  "analyzer_graph_sha256": "340f539a044c8236faf1370bc04813fbf68359fc134bde766572241a6cb2aafe",
+  "analyzer_metadata_sha256": "870483aa327235699d9b7e1dcb84bafd83d3b4ac38c68f1c5182deafba147c61",
+  "capture_manifest_sha256": "77515fe9f22eba771f4427db293d83e545b1879eb59962b6917d8ce9042b3af5",
+  "launch_checks_passed": true,
+  "cuda_runtime_error_count": 0,
+  "systems_observations": [
+    {
+      "sequence_index": 0,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4480,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 1,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4320,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 2,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4544,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 3,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4480,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 4,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4000,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 5,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4096,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 6,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 3968,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 7,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4000,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 8,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4032,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 9,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4128,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 10,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 3968,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 11,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4863,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 12,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4000,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 13,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4096,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 14,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4000,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 15,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4192,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 16,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4000,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 17,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4128,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 18,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 3936,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 19,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4160,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 20,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4063,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 21,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 6752,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 22,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 3968,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 23,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4160,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 24,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4000,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 25,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 6080,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 26,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 3968,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 27,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4160,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 28,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 3968,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 29,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4128,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 30,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 4000,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 31,
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "duration_ns": 3999,
+      "grid": [
+        80,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 32,
+      "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+      "duration_ns": 6496,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 33,
+      "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+      "duration_ns": 6271,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 34,
+      "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+      "duration_ns": 6016,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 35,
+      "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+      "duration_ns": 6016,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 36,
+      "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+      "duration_ns": 6048,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 37,
+      "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+      "duration_ns": 6016,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 38,
+      "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+      "duration_ns": 6015,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 39,
+      "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+      "duration_ns": 6048,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 40,
+      "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+      "duration_ns": 6016,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 41,
+      "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+      "duration_ns": 6048,
+      "grid": [
+        2,
+        1,
+        1
+      ],
+      "block": [
+        256,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 42,
+      "kernel": "void prescan<(bool)0, (bool)0>(unsigned int *, const unsigned int *, unsigned int *, int, int, int)",
+      "duration_ns": 3488,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence_index": 43,
+      "kernel": "pack2(unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int, unsigned int)",
+      "duration_ns": 5408,
+      "grid": [
+        1,
+        1,
+        1
+      ],
+      "block": [
+        16,
+        1,
+        1
+      ]
+    }
+  ],
+  "compute_observations": [
+    {
+      "sequence_index": 0,
+      "profiler_launch_id": "0",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 1001.58,
+        "sm__cycles_elapsed.avg": 4411.0
+      }
+    },
+    {
+      "sequence_index": 1,
+      "profiler_launch_id": "1",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 963.75,
+        "sm__cycles_elapsed.avg": 3830.8
+      }
+    },
+    {
+      "sequence_index": 2,
+      "profiler_launch_id": "2",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 1016.3,
+        "sm__cycles_elapsed.avg": 3881.4
+      }
+    },
+    {
+      "sequence_index": 3,
+      "profiler_launch_id": "3",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 983.55,
+        "sm__cycles_elapsed.avg": 3842.4
+      }
+    },
+    {
+      "sequence_index": 4,
+      "profiler_launch_id": "4",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 765.23,
+        "sm__cycles_elapsed.avg": 3609.2
+      }
+    },
+    {
+      "sequence_index": 5,
+      "profiler_launch_id": "5",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 755.27,
+        "sm__cycles_elapsed.avg": 3596.0
+      }
+    },
+    {
+      "sequence_index": 6,
+      "profiler_launch_id": "6",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 756.08,
+        "sm__cycles_elapsed.avg": 3606.0
+      }
+    },
+    {
+      "sequence_index": 7,
+      "profiler_launch_id": "7",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 750.25,
+        "sm__cycles_elapsed.avg": 3593.8
+      }
+    },
+    {
+      "sequence_index": 8,
+      "profiler_launch_id": "8",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 764.55,
+        "sm__cycles_elapsed.avg": 3610.8
+      }
+    },
+    {
+      "sequence_index": 9,
+      "profiler_launch_id": "9",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 755.8,
+        "sm__cycles_elapsed.avg": 3596.4
+      }
+    },
+    {
+      "sequence_index": 10,
+      "profiler_launch_id": "10",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 754.62,
+        "sm__cycles_elapsed.avg": 3603.6
+      }
+    },
+    {
+      "sequence_index": 11,
+      "profiler_launch_id": "11",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 750.15,
+        "sm__cycles_elapsed.avg": 3589.4
+      }
+    },
+    {
+      "sequence_index": 12,
+      "profiler_launch_id": "12",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 757.45,
+        "sm__cycles_elapsed.avg": 3598.8
+      }
+    },
+    {
+      "sequence_index": 13,
+      "profiler_launch_id": "13",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 756.0,
+        "sm__cycles_elapsed.avg": 3603.0
+      }
+    },
+    {
+      "sequence_index": 14,
+      "profiler_launch_id": "14",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 755.85,
+        "sm__cycles_elapsed.avg": 3598.2
+      }
+    },
+    {
+      "sequence_index": 15,
+      "profiler_launch_id": "15",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 749.52,
+        "sm__cycles_elapsed.avg": 3597.6
+      }
+    },
+    {
+      "sequence_index": 16,
+      "profiler_launch_id": "16",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 762.8,
+        "sm__cycles_elapsed.avg": 3617.2
+      }
+    },
+    {
+      "sequence_index": 17,
+      "profiler_launch_id": "17",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 759.65,
+        "sm__cycles_elapsed.avg": 3613.8
+      }
+    },
+    {
+      "sequence_index": 18,
+      "profiler_launch_id": "18",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 756.27,
+        "sm__cycles_elapsed.avg": 3617.0
+      }
+    },
+    {
+      "sequence_index": 19,
+      "profiler_launch_id": "19",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 748.98,
+        "sm__cycles_elapsed.avg": 3606.8
+      }
+    },
+    {
+      "sequence_index": 20,
+      "profiler_launch_id": "20",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 758.15,
+        "sm__cycles_elapsed.avg": 3619.4
+      }
+    },
+    {
+      "sequence_index": 21,
+      "profiler_launch_id": "21",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 755.98,
+        "sm__cycles_elapsed.avg": 3612.2
+      }
+    },
+    {
+      "sequence_index": 22,
+      "profiler_launch_id": "22",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 756.12,
+        "sm__cycles_elapsed.avg": 3616.6
+      }
+    },
+    {
+      "sequence_index": 23,
+      "profiler_launch_id": "23",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 748.92,
+        "sm__cycles_elapsed.avg": 3610.2
+      }
+    },
+    {
+      "sequence_index": 24,
+      "profiler_launch_id": "24",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 762.48,
+        "sm__cycles_elapsed.avg": 3615.6
+      }
+    },
+    {
+      "sequence_index": 25,
+      "profiler_launch_id": "25",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 757.48,
+        "sm__cycles_elapsed.avg": 3614.2
+      }
+    },
+    {
+      "sequence_index": 26,
+      "profiler_launch_id": "26",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 756.55,
+        "sm__cycles_elapsed.avg": 3617.2
+      }
+    },
+    {
+      "sequence_index": 27,
+      "profiler_launch_id": "27",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 749.85,
+        "sm__cycles_elapsed.avg": 3606.6
+      }
+    },
+    {
+      "sequence_index": 28,
+      "profiler_launch_id": "28",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 763.42,
+        "sm__cycles_elapsed.avg": 3618.0
+      }
+    },
+    {
+      "sequence_index": 29,
+      "profiler_launch_id": "29",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 756.7,
+        "sm__cycles_elapsed.avg": 3616.6
+      }
+    },
+    {
+      "sequence_index": 30,
+      "profiler_launch_id": "30",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 756.58,
+        "sm__cycles_elapsed.avg": 3614.4
+      }
+    },
+    {
+      "sequence_index": 31,
+      "profiler_launch_id": "31",
+      "kernel": "histo_kernel(unsigned char *, long, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 749.75,
+        "sm__cycles_elapsed.avg": 3606.6
+      }
+    },
+    {
+      "sequence_index": 32,
+      "profiler_launch_id": "32",
+      "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 230.15,
+        "sm__cycles_elapsed.avg": 6079.6
+      }
+    },
+    {
+      "sequence_index": 33,
+      "profiler_launch_id": "33",
+      "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 221.97,
+        "sm__cycles_elapsed.avg": 5894.0
+      }
+    },
+    {
+      "sequence_index": 34,
+      "profiler_launch_id": "34",
+      "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 208.55,
+        "sm__cycles_elapsed.avg": 5650.6
+      }
+    },
+    {
+      "sequence_index": 35,
+      "profiler_launch_id": "35",
+      "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 208.28,
+        "sm__cycles_elapsed.avg": 5632.4
+      }
+    },
+    {
+      "sequence_index": 36,
+      "profiler_launch_id": "36",
+      "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 208.55,
+        "sm__cycles_elapsed.avg": 5652.4
+      }
+    },
+    {
+      "sequence_index": 37,
+      "profiler_launch_id": "37",
+      "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 208.38,
+        "sm__cycles_elapsed.avg": 5627.2
+      }
+    },
+    {
+      "sequence_index": 38,
+      "profiler_launch_id": "38",
+      "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 208.55,
+        "sm__cycles_elapsed.avg": 5656.6
+      }
+    },
+    {
+      "sequence_index": 39,
+      "profiler_launch_id": "39",
+      "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 208.35,
+        "sm__cycles_elapsed.avg": 5636.0
+      }
+    },
+    {
+      "sequence_index": 40,
+      "profiler_launch_id": "40",
+      "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 208.57,
+        "sm__cycles_elapsed.avg": 5664.4
+      }
+    },
+    {
+      "sequence_index": 41,
+      "profiler_launch_id": "41",
+      "kernel": "vlc_encode_kernel_sm64huff(unsigned int *, const unsigned int *, const unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int *)",
+      "metrics": {
+        "sm__cycles_active.avg": 208.38,
+        "sm__cycles_elapsed.avg": 5642.8
+      }
+    },
+    {
+      "sequence_index": 42,
+      "profiler_launch_id": "42",
+      "kernel": "void prescan<0, 0>(unsigned int *, const unsigned int *, unsigned int *, int, int, int)",
+      "metrics": {
+        "sm__cycles_active.avg": 32.67,
+        "sm__cycles_elapsed.avg": 2778.2
+      }
+    },
+    {
+      "sequence_index": 43,
+      "profiler_launch_id": "43",
+      "kernel": "pack2(unsigned int *, unsigned int *, unsigned int *, unsigned int *, unsigned int, unsigned int)",
+      "metrics": {
+        "sm__cycles_active.avg": 85.22,
+        "sm__cycles_elapsed.avg": 4884.8
+      }
+    }
+  ],
+  "compute_launch_sequence_names_match": true,
+  "profiler_runs_are_separate": true,
+  "physical_copy_events_file": "trace_comparison.json",
+  "full_source_scenario_equivalence_established": false,
+  "copy_footprints_verified": false,
+  "dependency_edges_verified": false,
+  "per_transfer_node_timing_assigned": false,
+  "scope": "Per-kernel observations associated by checked sequence and names. Not timings of logical transfer nodes, full numerical validation, or simulator performance."
+}

@@ -1,0 +1,12 @@
+digraph transfers {
+graph [rankdir=LR, bgcolor="white", pad=0.3, nodesep=0.12, ranksep=0.5, labelloc=t, fontname="Helvetica", fontsize=18, label="NN | 4 transfers, 3 dependencies\nBounded source scenario | logical bytes | no GPU measurements"];
+node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=10, fontcolor=white, penwidth=0];
+edge [color="#aaaaaa", arrowsize=0.5, penwidth=0.6];
+n0 [label="t_0\ncpu → mem\n4104 B", fillcolor="#52788b"];
+n1 [label="t_1\nmem → acc\n4104 B", fillcolor="#8b80df"];
+n2 [label="t_2\nacc → mem\n2052 B", fillcolor="#df6940"];
+n3 [label="t_3\nmem → cpu\n2052 B", fillcolor="#607466"];
+n0 -> n1;
+n1 -> n2;
+n2 -> n3;
+}

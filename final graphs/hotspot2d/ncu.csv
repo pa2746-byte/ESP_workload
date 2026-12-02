@@ -1,0 +1,10 @@
+==WARNING== Note: Running with uncontrolled GPU caches. Profiling results may be inconsistent.
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 5737 (/content/rodinia_all23/20261130T205921037099Z/results/build/hotspot2d/capture_app)
+==PROF== Disconnected from process 5737
+==PROF== Report: /content/rodinia_all23/20261130T205921037099Z/results/hotspot2d_cycles.ncu-rep
+"ID","Process ID","Process Name","Host Name","Kernel Name","Context","Stream","Block Size","Grid Size","Device","CC","Section Name","Metric Name","Metric Unit","Metric Value"
+"0","5737","capture_app","127.0.0.1","calculate_temp(int, float *, float *, float *, int, int, int, int, float, float, float, float, float, float)","1","7","(16, 16, 1)","(2, 2, 1)","0","7.5","Command line profiler metrics","sm__cycles_active.avg","cycle","460.98"
+"0","5737","capture_app","127.0.0.1","calculate_temp(int, float *, float *, float *, int, int, int, int, float, float, float, float, float, float)","1","7","(16, 16, 1)","(2, 2, 1)","0","7.5","Command line profiler metrics","sm__cycles_elapsed.avg","cycle","7,150.20"
+"1","5737","capture_app","127.0.0.1","calculate_temp(int, float *, float *, float *, int, int, int, int, float, float, float, float, float, float)","1","7","(16, 16, 1)","(2, 2, 1)","0","7.5","Command line profiler metrics","sm__cycles_active.avg","cycle","418.02"
+"1","5737","capture_app","127.0.0.1","calculate_temp(int, float *, float *, float *, int, int, int, int, float, float, float, float, float, float)","1","7","(16, 16, 1)","(2, 2, 1)","0","7.5","Command line profiler metrics","sm__cycles_elapsed.avg","cycle","6,529.20"

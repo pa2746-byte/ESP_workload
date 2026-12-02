@@ -1,0 +1,25 @@
+Random number generator seed: 7
+Input layer size : 32
+Starting training kernel
+Performing GPU computation
+Training done
+Generating '/tmp/nsys-report-e4a1.qdstrm'
+
+[1/1] [0%                          ] backprop.nsys-rep
+[1/1] [0%                          ] backprop.nsys-rep
+[1/1] [===========50%              ] backprop.nsys-rep
+[1/1] [=17%                        ] backprop.nsys-rep
+[1/1] [======34%                   ] backprop.nsys-rep
+[1/1] [===============67%          ] backprop.nsys-rep
+[1/1] [========================100%] backprop.nsys-rep
+[1/1] [=======================93%  ] backprop.nsys-rep
+[1/1] [============56%             ] backprop.nsys-rep
+[1/1] [============57%             ] backprop.nsys-rep
+[1/1] [=============59%            ] backprop.nsys-rep
+[1/1] [====================83%     ] backprop.nsys-rep
+[1/1] [====================84%     ] backprop.nsys-rep
+[1/1] [========================100%] backprop.nsys-rep
+[1/1] [========================100%] backprop.nsys-rep
+Generated:
+    /content/rodinia_all23/20261130T205921037099Z/results/backprop.nsys-rep
+

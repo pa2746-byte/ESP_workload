@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "workload": "hotspot2d",
+  "archive_sha256": "f2868bb138a397b92ff1e5f20e7ad3ac05cc2f15f20eac8c530dbb869f3a2f6c",
+  "archive_name": "20261130T205921037099Z.zip",
+  "analyzer_graph_sha256": "ec145b4fcfceafca65b0f1f01d2643cb147fe61fe4a3b2ff9772f17d5f14eacb",
+  "analyzer_metadata_sha256": "4da5c6806b1e8c92a22b003ef95cf81e64bba061ba30c4d452c66cd7a4247ffb",
+  "capture_manifest_sha256": "77515fe9f22eba771f4427db293d83e545b1879eb59962b6917d8ce9042b3af5",
+  "launch_checks_passed": true,
+  "cuda_runtime_error_count": 0,
+  "systems_observations": [
+    {
+      "sequence_index": 0,
+      "kernel": "calculate_temp(int, float *, float *, float *, int, int, int, int, float, float, float, float, float, float)",
+      "duration_ns": 7840,
+      "grid": [
+        2,
+        2,
+        1
+      ],
+      "block": [
+        16,
+        16,
+        1
+      ]
+    },
+    {
+      "sequence_index": 1,
+      "kernel": "calculate_temp(int, float *, float *, float *, int, int, int, int, float, float, float, float, float, float)",
+      "duration_ns": 7680,
+      "grid": [
+        2,
+        2,
+        1
+      ],
+      "block": [
+        16,
+        16,
+        1
+      ]
+    }
+  ],
+  "compute_observations": [
+    {
+      "sequence_index": 0,
+      "profiler_launch_id": "0",
+      "kernel": "calculate_temp(int, float *, float *, float *, int, int, int, int, float, float, float, float, float, float)",
+      "metrics": {
+        "sm__cycles_active.avg": 460.98,
+        "sm__cycles_elapsed.avg": 7150.2
+      }
+    },
+    {
+      "sequence_index": 1,
+      "profiler_launch_id": "1",
+      "kernel": "calculate_temp(int, float *, float *, float *, int, int, int, int, float, float, float, float, float, float)",
+      "metrics": {
+        "sm__cycles_active.avg": 418.02,
+        "sm__cycles_elapsed.avg": 6529.2
+      }
+    }
+  ],
+  "compute_launch_sequence_names_match": true,
+  "profiler_runs_are_separate": true,
+  "physical_copy_events_file": "trace_comparison.json",
+  "full_source_scenario_equivalence_established": false,
+  "copy_footprints_verified": false,
+  "dependency_edges_verified": false,
+  "per_transfer_node_timing_assigned": false,
+  "scope": "Per-kernel observations associated by checked sequence and names. Not timings of logical transfer nodes, full numerical validation, or simulator performance."
+}

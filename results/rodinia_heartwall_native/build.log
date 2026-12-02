@@ -1,0 +1,7 @@
+/private/var/folders/dz/0s98r3011lg9xmv0q4rg2grr0000gn/T/esp-native-source-23qb68r7/source_workspace/cuda/heartwall/main.cu:86:34: warning: data argument not used by format string [-Wformat-extra-args]
+   86 |      fprintf(fid, "\n--endo--\n",j);
+      |                   ~~~~~~~~~~~~~~ ^
+/private/var/folders/dz/0s98r3011lg9xmv0q4rg2grr0000gn/T/esp-native-source-23qb68r7/source_workspace/cuda/heartwall/main.cu:95:33: warning: data argument not used by format string [-Wformat-extra-args]
+   95 |      fprintf(fid, "\n--epi--\n",j);
+      |                   ~~~~~~~~~~~~~ ^
+2 warnings generated.

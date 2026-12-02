@@ -1,0 +1,3259 @@
+{
+  "schema_version": 1,
+  "workload": "hybridsort",
+  "attachment_kind": "archived_gpu_reference_evidence",
+  "measured_on_gpu": true,
+  "matched_to_source_scenario": false,
+  "source_graph_enriched": false,
+  "source_launch_mappings": [],
+  "mismatch_reasons": [
+    "Application arguments/input paths differ from this source scenario.",
+    "The source graph uses generated smaller/different input fixtures.",
+    "Source-scenario compile definitions are not established equivalent to the captured build.",
+    "Source and captured kernel counts differ.",
+    "CPU/GPU ABI, numerical behavior and per-launch footprint equivalence have not been established."
+  ],
+  "provenance": {
+    "capture": "20261123T012815164507Z",
+    "archive_name": "20261123T012815164507Z.zip",
+    "archive_sha256": "817936f0a4dacb5e587f8c24a07875bf4ac2e3d56eefb0d704b66b4f818d24cf",
+    "sqlite_sha256": "1165994781ac7e5dba829b4349b1deafc6229982c390b34943502a19cfc765e9",
+    "original_cycles_csv_sha256": "1e4cf84f13aa19d576eb5c2da30f564c48067c5008a934d67b54a56f1f8e5dfc",
+    "capture_status_sha256": "8380529e3c85ac153b15ab2a8157ab88f23ce075b727344e9bc5e874ba091df8",
+    "source_metadata_sha256": "44bb8219b4afbdecbf88b52ca62526ce79935266f7a4fe9f1df6bab1ccdb3c39",
+    "source_graph_sha256": "db06880fd6285e354a76a4b24cd8daafa53a2eb1e7400dc72c1ff0944962cbe2"
+  },
+  "captured_arguments": [
+    "r"
+  ],
+  "source_arguments": [
+    "tiny.txt"
+  ],
+  "captured_kernel_count": 68,
+  "source_kernel_count": 28,
+  "nsight_systems": {
+    "kernel_launches": [
+      {
+        "capture_trace_index": 0,
+        "kernel": "histogram1024Kernel(unsigned int *, float *, float, float, int)",
+        "start_ns": 584451929,
+        "end_ns": 585142255,
+        "duration_ns": 690326,
+        "grid": [
+          64,
+          1,
+          1
+        ],
+        "block": [
+          96,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 116
+      },
+      {
+        "capture_trace_index": 1,
+        "kernel": "bucketcount(float *, int *, unsigned int *, int)",
+        "start_ns": 586184578,
+        "end_ns": 587613553,
+        "duration_ns": 1428975,
+        "grid": [
+          1024,
+          1,
+          1
+        ],
+        "block": [
+          32,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 121
+      },
+      {
+        "capture_trace_index": 2,
+        "kernel": "bucketprefixoffset(unsigned int *, unsigned int *, int)",
+        "start_ns": 587619313,
+        "end_ns": 587696719,
+        "duration_ns": 77406,
+        "grid": [
+          8,
+          1,
+          1
+        ],
+        "block": [
+          128,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 122
+      },
+      {
+        "capture_trace_index": 3,
+        "kernel": "bucketsort(float *, int *, float *, int, unsigned int *, unsigned int *)",
+        "start_ns": 587832174,
+        "end_ns": 592464083,
+        "duration_ns": 4631909,
+        "grid": [
+          1024,
+          1,
+          1
+        ],
+        "block": [
+          32,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 126
+      },
+      {
+        "capture_trace_index": 4,
+        "kernel": "mergeSortFirst(float4 *, int)",
+        "start_ns": 592472243,
+        "end_ns": 592612018,
+        "duration_ns": 139775,
+        "grid": [
+          4098,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 129
+      },
+      {
+        "capture_trace_index": 5,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 592697936,
+        "end_ns": 592898222,
+        "duration_ns": 200286,
+        "grid": [
+          2585,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 134
+      },
+      {
+        "capture_trace_index": 6,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 592899374,
+        "end_ns": 593159371,
+        "duration_ns": 259997,
+        "grid": [
+          1295,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 136
+      },
+      {
+        "capture_trace_index": 7,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 593160619,
+        "end_ns": 594284956,
+        "duration_ns": 1124337,
+        "grid": [
+          650,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 138
+      },
+      {
+        "capture_trace_index": 8,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 594286140,
+        "end_ns": 595860585,
+        "duration_ns": 1574445,
+        "grid": [
+          325,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 140
+      },
+      {
+        "capture_trace_index": 9,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 595861897,
+        "end_ns": 597551795,
+        "duration_ns": 1689898,
+        "grid": [
+          163,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 142
+      },
+      {
+        "capture_trace_index": 10,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 597553139,
+        "end_ns": 599149119,
+        "duration_ns": 1595980,
+        "grid": [
+          84,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 144
+      },
+      {
+        "capture_trace_index": 11,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 599150431,
+        "end_ns": 599830038,
+        "duration_ns": 679607,
+        "grid": [
+          45,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 146
+      },
+      {
+        "capture_trace_index": 12,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 599831446,
+        "end_ns": 600444751,
+        "duration_ns": 613305,
+        "grid": [
+          25,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 148
+      },
+      {
+        "capture_trace_index": 13,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 600446095,
+        "end_ns": 601146662,
+        "duration_ns": 700567,
+        "grid": [
+          15,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 150
+      },
+      {
+        "capture_trace_index": 14,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 601147910,
+        "end_ns": 602231288,
+        "duration_ns": 1083378,
+        "grid": [
+          10,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 152
+      },
+      {
+        "capture_trace_index": 15,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 602232696,
+        "end_ns": 603497928,
+        "duration_ns": 1265232,
+        "grid": [
+          8,
+          1,
+          1
+        ],
+        "block": [
+          128,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 154
+      },
+      {
+        "capture_trace_index": 16,
+        "kernel": "mergepack(float *, float *)",
+        "start_ns": 603504904,
+        "end_ns": 603691110,
+        "duration_ns": 186206,
+        "grid": [
+          17,
+          1024,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 155
+      },
+      {
+        "capture_trace_index": 17,
+        "kernel": "histogram1024Kernel(unsigned int *, float *, float, float, int)",
+        "start_ns": 621080331,
+        "end_ns": 621770946,
+        "duration_ns": 690615,
+        "grid": [
+          64,
+          1,
+          1
+        ],
+        "block": [
+          96,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 177
+      },
+      {
+        "capture_trace_index": 18,
+        "kernel": "bucketcount(float *, int *, unsigned int *, int)",
+        "start_ns": 621836353,
+        "end_ns": 623256912,
+        "duration_ns": 1420559,
+        "grid": [
+          1024,
+          1,
+          1
+        ],
+        "block": [
+          32,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 182
+      },
+      {
+        "capture_trace_index": 19,
+        "kernel": "bucketprefixoffset(unsigned int *, unsigned int *, int)",
+        "start_ns": 623258127,
+        "end_ns": 623332878,
+        "duration_ns": 74751,
+        "grid": [
+          8,
+          1,
+          1
+        ],
+        "block": [
+          128,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 183
+      },
+      {
+        "capture_trace_index": 20,
+        "kernel": "bucketsort(float *, int *, float *, int, unsigned int *, unsigned int *)",
+        "start_ns": 623454637,
+        "end_ns": 628527085,
+        "duration_ns": 5072448,
+        "grid": [
+          1024,
+          1,
+          1
+        ],
+        "block": [
+          32,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 187
+      },
+      {
+        "capture_trace_index": 21,
+        "kernel": "mergeSortFirst(float4 *, int)",
+        "start_ns": 628528685,
+        "end_ns": 628670571,
+        "duration_ns": 141886,
+        "grid": [
+          4098,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 190
+      },
+      {
+        "capture_trace_index": 22,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 628730666,
+        "end_ns": 628931752,
+        "duration_ns": 201086,
+        "grid": [
+          2585,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 195
+      },
+      {
+        "capture_trace_index": 23,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 628933192,
+        "end_ns": 629192581,
+        "duration_ns": 259389,
+        "grid": [
+          1295,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 197
+      },
+      {
+        "capture_trace_index": 24,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 629193893,
+        "end_ns": 630334198,
+        "duration_ns": 1140305,
+        "grid": [
+          650,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 199
+      },
+      {
+        "capture_trace_index": 25,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 630335382,
+        "end_ns": 631886787,
+        "duration_ns": 1551405,
+        "grid": [
+          325,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 201
+      },
+      {
+        "capture_trace_index": 26,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 631888259,
+        "end_ns": 633614381,
+        "duration_ns": 1726122,
+        "grid": [
+          163,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 203
+      },
+      {
+        "capture_trace_index": 27,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 633615597,
+        "end_ns": 635248216,
+        "duration_ns": 1632619,
+        "grid": [
+          84,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 205
+      },
+      {
+        "capture_trace_index": 28,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 635249624,
+        "end_ns": 635951343,
+        "duration_ns": 701719,
+        "grid": [
+          45,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 207
+      },
+      {
+        "capture_trace_index": 29,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 635952783,
+        "end_ns": 636565480,
+        "duration_ns": 612697,
+        "grid": [
+          25,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 209
+      },
+      {
+        "capture_trace_index": 30,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 636566792,
+        "end_ns": 637269279,
+        "duration_ns": 702487,
+        "grid": [
+          15,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 211
+      },
+      {
+        "capture_trace_index": 31,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 637270655,
+        "end_ns": 638369681,
+        "duration_ns": 1099026,
+        "grid": [
+          10,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 213
+      },
+      {
+        "capture_trace_index": 32,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 638371121,
+        "end_ns": 639630081,
+        "duration_ns": 1258960,
+        "grid": [
+          8,
+          1,
+          1
+        ],
+        "block": [
+          128,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 215
+      },
+      {
+        "capture_trace_index": 33,
+        "kernel": "mergepack(float *, float *)",
+        "start_ns": 639631521,
+        "end_ns": 639818238,
+        "duration_ns": 186717,
+        "grid": [
+          17,
+          1024,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 216
+      },
+      {
+        "capture_trace_index": 34,
+        "kernel": "histogram1024Kernel(unsigned int *, float *, float, float, int)",
+        "start_ns": 649808737,
+        "end_ns": 650498712,
+        "duration_ns": 689975,
+        "grid": [
+          64,
+          1,
+          1
+        ],
+        "block": [
+          96,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 238
+      },
+      {
+        "capture_trace_index": 35,
+        "kernel": "bucketcount(float *, int *, unsigned int *, int)",
+        "start_ns": 650618262,
+        "end_ns": 652049957,
+        "duration_ns": 1431695,
+        "grid": [
+          1024,
+          1,
+          1
+        ],
+        "block": [
+          32,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 243
+      },
+      {
+        "capture_trace_index": 36,
+        "kernel": "bucketprefixoffset(unsigned int *, unsigned int *, int)",
+        "start_ns": 652051141,
+        "end_ns": 652127523,
+        "duration_ns": 76382,
+        "grid": [
+          8,
+          1,
+          1
+        ],
+        "block": [
+          128,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 244
+      },
+      {
+        "capture_trace_index": 37,
+        "kernel": "bucketsort(float *, int *, float *, int, unsigned int *, unsigned int *)",
+        "start_ns": 652257218,
+        "end_ns": 656927975,
+        "duration_ns": 4670757,
+        "grid": [
+          1024,
+          1,
+          1
+        ],
+        "block": [
+          32,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 248
+      },
+      {
+        "capture_trace_index": 38,
+        "kernel": "mergeSortFirst(float4 *, int)",
+        "start_ns": 656929191,
+        "end_ns": 657071269,
+        "duration_ns": 142078,
+        "grid": [
+          4098,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 251
+      },
+      {
+        "capture_trace_index": 39,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 657122373,
+        "end_ns": 657323746,
+        "duration_ns": 201373,
+        "grid": [
+          2585,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 256
+      },
+      {
+        "capture_trace_index": 40,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 657324994,
+        "end_ns": 657586335,
+        "duration_ns": 261341,
+        "grid": [
+          1295,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 258
+      },
+      {
+        "capture_trace_index": 41,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 657587583,
+        "end_ns": 658689681,
+        "duration_ns": 1102098,
+        "grid": [
+          650,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 260
+      },
+      {
+        "capture_trace_index": 42,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 658691121,
+        "end_ns": 660205630,
+        "duration_ns": 1514509,
+        "grid": [
+          325,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 262
+      },
+      {
+        "capture_trace_index": 43,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 660206878,
+        "end_ns": 661880457,
+        "duration_ns": 1673579,
+        "grid": [
+          163,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 264
+      },
+      {
+        "capture_trace_index": 44,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 661881672,
+        "end_ns": 663472660,
+        "duration_ns": 1590988,
+        "grid": [
+          84,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 266
+      },
+      {
+        "capture_trace_index": 45,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 663474036,
+        "end_ns": 664155692,
+        "duration_ns": 681656,
+        "grid": [
+          45,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 268
+      },
+      {
+        "capture_trace_index": 46,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 664156972,
+        "end_ns": 664760804,
+        "duration_ns": 603832,
+        "grid": [
+          25,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 270
+      },
+      {
+        "capture_trace_index": 47,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 664762212,
+        "end_ns": 665466171,
+        "duration_ns": 703959,
+        "grid": [
+          15,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 272
+      },
+      {
+        "capture_trace_index": 48,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 665467355,
+        "end_ns": 666548846,
+        "duration_ns": 1081491,
+        "grid": [
+          10,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 274
+      },
+      {
+        "capture_trace_index": 49,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 666550094,
+        "end_ns": 667814174,
+        "duration_ns": 1264080,
+        "grid": [
+          8,
+          1,
+          1
+        ],
+        "block": [
+          128,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 276
+      },
+      {
+        "capture_trace_index": 50,
+        "kernel": "mergepack(float *, float *)",
+        "start_ns": 667815422,
+        "end_ns": 668000475,
+        "duration_ns": 185053,
+        "grid": [
+          17,
+          1024,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 277
+      },
+      {
+        "capture_trace_index": 51,
+        "kernel": "histogram1024Kernel(unsigned int *, float *, float, float, int)",
+        "start_ns": 678009661,
+        "end_ns": 678699988,
+        "duration_ns": 690327,
+        "grid": [
+          64,
+          1,
+          1
+        ],
+        "block": [
+          96,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 299
+      },
+      {
+        "capture_trace_index": 52,
+        "kernel": "bucketcount(float *, int *, unsigned int *, int)",
+        "start_ns": 678780467,
+        "end_ns": 680205377,
+        "duration_ns": 1424910,
+        "grid": [
+          1024,
+          1,
+          1
+        ],
+        "block": [
+          32,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 304
+      },
+      {
+        "capture_trace_index": 53,
+        "kernel": "bucketprefixoffset(unsigned int *, unsigned int *, int)",
+        "start_ns": 680206657,
+        "end_ns": 680283776,
+        "duration_ns": 77119,
+        "grid": [
+          8,
+          1,
+          1
+        ],
+        "block": [
+          128,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 305
+      },
+      {
+        "capture_trace_index": 54,
+        "kernel": "bucketsort(float *, int *, float *, int, unsigned int *, unsigned int *)",
+        "start_ns": 680406463,
+        "end_ns": 685479583,
+        "duration_ns": 5073120,
+        "grid": [
+          1024,
+          1,
+          1
+        ],
+        "block": [
+          32,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 309
+      },
+      {
+        "capture_trace_index": 55,
+        "kernel": "mergeSortFirst(float4 *, int)",
+        "start_ns": 685481055,
+        "end_ns": 685623517,
+        "duration_ns": 142462,
+        "grid": [
+          4098,
+          1,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 312
+      },
+      {
+        "capture_trace_index": 56,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 685676572,
+        "end_ns": 685877306,
+        "duration_ns": 200734,
+        "grid": [
+          2585,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 317
+      },
+      {
+        "capture_trace_index": 57,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 685878618,
+        "end_ns": 686141558,
+        "duration_ns": 262940,
+        "grid": [
+          1295,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 319
+      },
+      {
+        "capture_trace_index": 58,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 686142678,
+        "end_ns": 687285576,
+        "duration_ns": 1142898,
+        "grid": [
+          650,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 321
+      },
+      {
+        "capture_trace_index": 59,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 687286792,
+        "end_ns": 688821717,
+        "duration_ns": 1534925,
+        "grid": [
+          325,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 323
+      },
+      {
+        "capture_trace_index": 60,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 688823221,
+        "end_ns": 690558079,
+        "duration_ns": 1734858,
+        "grid": [
+          163,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 325
+      },
+      {
+        "capture_trace_index": 61,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 690559327,
+        "end_ns": 692167563,
+        "duration_ns": 1608236,
+        "grid": [
+          84,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 327
+      },
+      {
+        "capture_trace_index": 62,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 692168779,
+        "end_ns": 692878786,
+        "duration_ns": 710007,
+        "grid": [
+          45,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 329
+      },
+      {
+        "capture_trace_index": 63,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 692880034,
+        "end_ns": 693490234,
+        "duration_ns": 610200,
+        "grid": [
+          25,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 331
+      },
+      {
+        "capture_trace_index": 64,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 693491418,
+        "end_ns": 694195185,
+        "duration_ns": 703767,
+        "grid": [
+          15,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 333
+      },
+      {
+        "capture_trace_index": 65,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 694196593,
+        "end_ns": 695281284,
+        "duration_ns": 1084691,
+        "grid": [
+          10,
+          1,
+          1
+        ],
+        "block": [
+          208,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 335
+      },
+      {
+        "capture_trace_index": 66,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "start_ns": 695282532,
+        "end_ns": 696541972,
+        "duration_ns": 1259440,
+        "grid": [
+          8,
+          1,
+          1
+        ],
+        "block": [
+          128,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 337
+      },
+      {
+        "capture_trace_index": 67,
+        "kernel": "mergepack(float *, float *)",
+        "start_ns": 696543380,
+        "end_ns": 696728177,
+        "duration_ns": 184797,
+        "grid": [
+          17,
+          1024,
+          1
+        ],
+        "block": [
+          256,
+          1,
+          1
+        ],
+        "device_id": 0,
+        "context_id": 1,
+        "stream_id": 7,
+        "correlation_id": 338
+      }
+    ],
+    "copies": [
+      {
+        "start": 580641000,
+        "end": 584166364,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 107,
+        "globalPid": 281622599434240,
+        "bytes": 16777216,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 3525364,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 585149296,
+        "end": 585151504,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 117,
+        "globalPid": 281622599434240,
+        "bytes": 4096,
+        "copyKind": 2,
+        "deprecatedSrcId": null,
+        "srcKind": 2,
+        "dstKind": 0,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 2208,
+        "direction": "Device-to-Host"
+      },
+      {
+        "start": 585180687,
+        "end": 585182383,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 118,
+        "globalPid": 281622599434240,
+        "bytes": 4096,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 1696,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 587704463,
+        "end": 587706703,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 123,
+        "globalPid": 281622599434240,
+        "bytes": 4096,
+        "copyKind": 2,
+        "deprecatedSrcId": null,
+        "srcKind": 2,
+        "dstKind": 0,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 2240,
+        "direction": "Device-to-Host"
+      },
+      {
+        "start": 587738639,
+        "end": 587740303,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 124,
+        "globalPid": 281622599434240,
+        "bytes": 4096,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 1664,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 592625010,
+        "end": 592626673,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 130,
+        "globalPid": 281622599434240,
+        "bytes": 4100,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 1663,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 592643409,
+        "end": 592645041,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 131,
+        "globalPid": 281622599434240,
+        "bytes": 4100,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 1632,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 592653617,
+        "end": 592655249,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 132,
+        "globalPid": 281622599434240,
+        "bytes": 4096,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 1632,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 603710758,
+        "end": 613482282,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 157,
+        "globalPid": 281622599434240,
+        "bytes": 16777216,
+        "copyKind": 2,
+        "deprecatedSrcId": null,
+        "srcKind": 2,
+        "dstKind": 0,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 9771524,
+        "direction": "Device-to-Host"
+      },
+      {
+        "start": 617498424,
+        "end": 620828014,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 168,
+        "globalPid": 281622599434240,
+        "bytes": 16777216,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 3329590,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 621778306,
+        "end": 621780578,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 178,
+        "globalPid": 281622599434240,
+        "bytes": 4096,
+        "copyKind": 2,
+        "deprecatedSrcId": null,
+        "srcKind": 2,
+        "dstKind": 0,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 2272,
+        "direction": "Device-to-Host"
+      },
+      {
+        "start": 621810018,
+        "end": 621811682,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 179,
+        "globalPid": 281622599434240,
+        "bytes": 4096,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 1664,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 623334926,
+        "end": 623337198,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 184,
+        "globalPid": 281622599434240,
+        "bytes": 4096,
+        "copyKind": 2,
+        "deprecatedSrcId": null,
+        "srcKind": 2,
+        "dstKind": 0,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 2272,
+        "direction": "Device-to-Host"
+      },
+      {
+        "start": 623366062,
+        "end": 623367726,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 185,
+        "globalPid": 281622599434240,
+        "bytes": 4096,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 1664,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 628682027,
+        "end": 628684107,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 191,
+        "globalPid": 281622599434240,
+        "bytes": 4100,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 2080,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 628698027,
+        "end": 628699691,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 192,
+        "globalPid": 281622599434240,
+        "bytes": 4100,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 1664,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 628708331,
+        "end": 628710027,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 193,
+        "globalPid": 281622599434240,
+        "bytes": 4096,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 1696,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 639834334,
+        "end": 643094549,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 218,
+        "globalPid": 281622599434240,
+        "bytes": 16777216,
+        "copyKind": 2,
+        "deprecatedSrcId": null,
+        "srcKind": 2,
+        "dstKind": 0,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 3260215,
+        "direction": "Device-to-Host"
+      },
+      {
+        "start": 646185326,
+        "end": 649516516,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 229,
+        "globalPid": 281622599434240,
+        "bytes": 16777216,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 3331190,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 650507000,
+        "end": 650509208,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 239,
+        "globalPid": 281622599434240,
+        "bytes": 4096,
+        "copyKind": 2,
+        "deprecatedSrcId": null,
+        "srcKind": 2,
+        "dstKind": 0,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 2208,
+        "direction": "Device-to-Host"
+      },
+      {
+        "start": 650590551,
+        "end": 650592215,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 240,
+        "globalPid": 281622599434240,
+        "bytes": 4096,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 1664,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 652134755,
+        "end": 652136995,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 245,
+        "globalPid": 281622599434240,
+        "bytes": 4096,
+        "copyKind": 2,
+        "deprecatedSrcId": null,
+        "srcKind": 2,
+        "dstKind": 0,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 2240,
+        "direction": "Device-to-Host"
+      },
+      {
+        "start": 652169571,
+        "end": 652171235,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 246,
+        "globalPid": 281622599434240,
+        "bytes": 4096,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 1664,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 657081253,
+        "end": 657083333,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 252,
+        "globalPid": 281622599434240,
+        "bytes": 4100,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 2080,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 657092709,
+        "end": 657094341,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 253,
+        "globalPid": 281622599434240,
+        "bytes": 4100,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 1632,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 657103077,
+        "end": 657104741,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 254,
+        "globalPid": 281622599434240,
+        "bytes": 4096,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 1664,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 668019131,
+        "end": 671317105,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 279,
+        "globalPid": 281622599434240,
+        "bytes": 16777216,
+        "copyKind": 2,
+        "deprecatedSrcId": null,
+        "srcKind": 2,
+        "dstKind": 0,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 3297974,
+        "direction": "Device-to-Host"
+      },
+      {
+        "start": 674409706,
+        "end": 677756256,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 290,
+        "globalPid": 281622599434240,
+        "bytes": 16777216,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 3346550,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 678706868,
+        "end": 678709140,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 300,
+        "globalPid": 281622599434240,
+        "bytes": 4096,
+        "copyKind": 2,
+        "deprecatedSrcId": null,
+        "srcKind": 2,
+        "dstKind": 0,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 2272,
+        "direction": "Device-to-Host"
+      },
+      {
+        "start": 678751412,
+        "end": 678753044,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 301,
+        "globalPid": 281622599434240,
+        "bytes": 4096,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 1632,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 680286016,
+        "end": 680288256,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 306,
+        "globalPid": 281622599434240,
+        "bytes": 4096,
+        "copyKind": 2,
+        "deprecatedSrcId": null,
+        "srcKind": 2,
+        "dstKind": 0,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 2240,
+        "direction": "Device-to-Host"
+      },
+      {
+        "start": 680316672,
+        "end": 680318336,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 307,
+        "globalPid": 281622599434240,
+        "bytes": 4096,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 1664,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 685633565,
+        "end": 685635997,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 313,
+        "globalPid": 281622599434240,
+        "bytes": 4100,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 2432,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 685645597,
+        "end": 685647261,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 314,
+        "globalPid": 281622599434240,
+        "bytes": 4100,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 1664,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 685655741,
+        "end": 685657373,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 315,
+        "globalPid": 281622599434240,
+        "bytes": 4096,
+        "copyKind": 1,
+        "deprecatedSrcId": null,
+        "srcKind": 0,
+        "dstKind": 2,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 1632,
+        "direction": "Host-to-Device"
+      },
+      {
+        "start": 696746929,
+        "end": 700036679,
+        "deviceId": 0,
+        "contextId": 1,
+        "streamId": 7,
+        "correlationId": 340,
+        "globalPid": 281622599434240,
+        "bytes": 16777216,
+        "copyKind": 2,
+        "deprecatedSrcId": null,
+        "srcKind": 2,
+        "dstKind": 0,
+        "srcDeviceId": null,
+        "srcContextId": null,
+        "dstDeviceId": null,
+        "dstContextId": null,
+        "migrationCause": null,
+        "graphNodeId": null,
+        "virtualAddress": null,
+        "duration_ns": 3289750,
+        "direction": "Device-to-Host"
+      }
+    ]
+  },
+  "nsight_compute": {
+    "metrics": [
+      {
+        "capture_launch_id": 0,
+        "kernel": "histogram1024Kernel(unsigned int *, float *, float, float, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 585696.07
+      },
+      {
+        "capture_launch_id": 0,
+        "kernel": "histogram1024Kernel(unsigned int *, float *, float, float, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 598537.0
+      },
+      {
+        "capture_launch_id": 1,
+        "kernel": "bucketcount(float *, int *, unsigned int *, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 971631.97
+      },
+      {
+        "capture_launch_id": 1,
+        "kernel": "bucketcount(float *, int *, unsigned int *, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 1186188.8
+      },
+      {
+        "capture_launch_id": 2,
+        "kernel": "bucketprefixoffset(unsigned int *, unsigned int *, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 14721.52
+      },
+      {
+        "capture_launch_id": 2,
+        "kernel": "bucketprefixoffset(unsigned int *, unsigned int *, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 76842.6
+      },
+      {
+        "capture_launch_id": 3,
+        "kernel": "bucketsort(float *, int *, float *, int, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 6612659.8
+      },
+      {
+        "capture_launch_id": 3,
+        "kernel": "bucketsort(float *, int *, float *, int, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 7010793.4
+      },
+      {
+        "capture_launch_id": 4,
+        "kernel": "mergeSortFirst(float4 *, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 220911.62
+      },
+      {
+        "capture_launch_id": 4,
+        "kernel": "mergeSortFirst(float4 *, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 225878.2
+      },
+      {
+        "capture_launch_id": 5,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 313000.17
+      },
+      {
+        "capture_launch_id": 5,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 321187.8
+      },
+      {
+        "capture_launch_id": 6,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 401584.58
+      },
+      {
+        "capture_launch_id": 6,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 407108.0
+      },
+      {
+        "capture_launch_id": 7,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1686480.18
+      },
+      {
+        "capture_launch_id": 7,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 1708829.2
+      },
+      {
+        "capture_launch_id": 8,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 2312807.75
+      },
+      {
+        "capture_launch_id": 8,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 2364419.4
+      },
+      {
+        "capture_launch_id": 9,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 2549659.75
+      },
+      {
+        "capture_launch_id": 9,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 2672444.4
+      },
+      {
+        "capture_launch_id": 10,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 2398686.35
+      },
+      {
+        "capture_launch_id": 10,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 2510310.0
+      },
+      {
+        "capture_launch_id": 11,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 787840.05
+      },
+      {
+        "capture_launch_id": 11,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 994126.4
+      },
+      {
+        "capture_launch_id": 12,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 526037.55
+      },
+      {
+        "capture_launch_id": 12,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 880022.2
+      },
+      {
+        "capture_launch_id": 13,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 353639.35
+      },
+      {
+        "capture_launch_id": 13,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 956681.2
+      },
+      {
+        "capture_launch_id": 14,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 305907.33
+      },
+      {
+        "capture_launch_id": 14,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 1240584.0
+      },
+      {
+        "capture_launch_id": 15,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 265728.97
+      },
+      {
+        "capture_launch_id": 15,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 1344171.8
+      },
+      {
+        "capture_launch_id": 16,
+        "kernel": "mergepack(float *, float *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 242825.12
+      },
+      {
+        "capture_launch_id": 16,
+        "kernel": "mergepack(float *, float *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 247248.2
+      },
+      {
+        "capture_launch_id": 17,
+        "kernel": "histogram1024Kernel(unsigned int *, float *, float, float, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 619638.3
+      },
+      {
+        "capture_launch_id": 17,
+        "kernel": "histogram1024Kernel(unsigned int *, float *, float, float, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 631644.6
+      },
+      {
+        "capture_launch_id": 18,
+        "kernel": "bucketcount(float *, int *, unsigned int *, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 953797.05
+      },
+      {
+        "capture_launch_id": 18,
+        "kernel": "bucketcount(float *, int *, unsigned int *, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 1191689.2
+      },
+      {
+        "capture_launch_id": 19,
+        "kernel": "bucketprefixoffset(unsigned int *, unsigned int *, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 15148.1
+      },
+      {
+        "capture_launch_id": 19,
+        "kernel": "bucketprefixoffset(unsigned int *, unsigned int *, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 79359.4
+      },
+      {
+        "capture_launch_id": 20,
+        "kernel": "bucketsort(float *, int *, float *, int, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 6962142.47
+      },
+      {
+        "capture_launch_id": 20,
+        "kernel": "bucketsort(float *, int *, float *, int, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 7279754.0
+      },
+      {
+        "capture_launch_id": 21,
+        "kernel": "mergeSortFirst(float4 *, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 222355.2
+      },
+      {
+        "capture_launch_id": 21,
+        "kernel": "mergeSortFirst(float4 *, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 226865.2
+      },
+      {
+        "capture_launch_id": 22,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 314498.33
+      },
+      {
+        "capture_launch_id": 22,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 324588.0
+      },
+      {
+        "capture_launch_id": 23,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 400914.42
+      },
+      {
+        "capture_launch_id": 23,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 407955.2
+      },
+      {
+        "capture_launch_id": 24,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1713206.38
+      },
+      {
+        "capture_launch_id": 24,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 1732357.6
+      },
+      {
+        "capture_launch_id": 25,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 2353347.3
+      },
+      {
+        "capture_launch_id": 25,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 2386694.0
+      },
+      {
+        "capture_launch_id": 26,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 2575658.95
+      },
+      {
+        "capture_launch_id": 26,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 2698596.6
+      },
+      {
+        "capture_launch_id": 27,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 2424193.67
+      },
+      {
+        "capture_launch_id": 27,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 2543886.4
+      },
+      {
+        "capture_launch_id": 28,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 814540.72
+      },
+      {
+        "capture_launch_id": 28,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 1023074.4
+      },
+      {
+        "capture_launch_id": 29,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 532067.28
+      },
+      {
+        "capture_launch_id": 29,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 899017.0
+      },
+      {
+        "capture_launch_id": 30,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 355247.88
+      },
+      {
+        "capture_launch_id": 30,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 961121.4
+      },
+      {
+        "capture_launch_id": 31,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 308756.83
+      },
+      {
+        "capture_launch_id": 31,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 1252146.2
+      },
+      {
+        "capture_launch_id": 32,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 266912.62
+      },
+      {
+        "capture_launch_id": 32,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 1352663.2
+      },
+      {
+        "capture_launch_id": 33,
+        "kernel": "mergepack(float *, float *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 242194.4
+      },
+      {
+        "capture_launch_id": 33,
+        "kernel": "mergepack(float *, float *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 246728.0
+      },
+      {
+        "capture_launch_id": 34,
+        "kernel": "histogram1024Kernel(unsigned int *, float *, float, float, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 620997.7
+      },
+      {
+        "capture_launch_id": 34,
+        "kernel": "histogram1024Kernel(unsigned int *, float *, float, float, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 633748.6
+      },
+      {
+        "capture_launch_id": 35,
+        "kernel": "bucketcount(float *, int *, unsigned int *, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 961793.75
+      },
+      {
+        "capture_launch_id": 35,
+        "kernel": "bucketcount(float *, int *, unsigned int *, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 1195021.2
+      },
+      {
+        "capture_launch_id": 36,
+        "kernel": "bucketprefixoffset(unsigned int *, unsigned int *, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 15202.77
+      },
+      {
+        "capture_launch_id": 36,
+        "kernel": "bucketprefixoffset(unsigned int *, unsigned int *, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 80219.0
+      },
+      {
+        "capture_launch_id": 37,
+        "kernel": "bucketsort(float *, int *, float *, int, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 6760894.08
+      },
+      {
+        "capture_launch_id": 37,
+        "kernel": "bucketsort(float *, int *, float *, int, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 7049131.2
+      },
+      {
+        "capture_launch_id": 38,
+        "kernel": "mergeSortFirst(float4 *, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 222619.95
+      },
+      {
+        "capture_launch_id": 38,
+        "kernel": "mergeSortFirst(float4 *, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 227919.2
+      },
+      {
+        "capture_launch_id": 39,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 314038.3
+      },
+      {
+        "capture_launch_id": 39,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 323995.6
+      },
+      {
+        "capture_launch_id": 40,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 412558.17
+      },
+      {
+        "capture_launch_id": 40,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 417878.0
+      },
+      {
+        "capture_launch_id": 41,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1718976.68
+      },
+      {
+        "capture_launch_id": 41,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 1734751.0
+      },
+      {
+        "capture_launch_id": 42,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 2336551.3
+      },
+      {
+        "capture_launch_id": 42,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 2370202.0
+      },
+      {
+        "capture_launch_id": 43,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 2587637.67
+      },
+      {
+        "capture_launch_id": 43,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 2713530.4
+      },
+      {
+        "capture_launch_id": 44,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 2418457.55
+      },
+      {
+        "capture_launch_id": 44,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 2536994.4
+      },
+      {
+        "capture_launch_id": 45,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 792971.38
+      },
+      {
+        "capture_launch_id": 45,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 1004160.2
+      },
+      {
+        "capture_launch_id": 46,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 529082.55
+      },
+      {
+        "capture_launch_id": 46,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 887390.0
+      },
+      {
+        "capture_launch_id": 47,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 354512.42
+      },
+      {
+        "capture_launch_id": 47,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 966014.8
+      },
+      {
+        "capture_launch_id": 48,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 307415.95
+      },
+      {
+        "capture_launch_id": 48,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 1241368.2
+      },
+      {
+        "capture_launch_id": 49,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 266706.38
+      },
+      {
+        "capture_launch_id": 49,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 1346056.4
+      },
+      {
+        "capture_launch_id": 50,
+        "kernel": "mergepack(float *, float *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 241004.75
+      },
+      {
+        "capture_launch_id": 50,
+        "kernel": "mergepack(float *, float *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 245418.0
+      },
+      {
+        "capture_launch_id": 51,
+        "kernel": "histogram1024Kernel(unsigned int *, float *, float, float, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 621011.32
+      },
+      {
+        "capture_launch_id": 51,
+        "kernel": "histogram1024Kernel(unsigned int *, float *, float, float, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 633379.6
+      },
+      {
+        "capture_launch_id": 52,
+        "kernel": "bucketcount(float *, int *, unsigned int *, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 953981.22
+      },
+      {
+        "capture_launch_id": 52,
+        "kernel": "bucketcount(float *, int *, unsigned int *, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 1188150.0
+      },
+      {
+        "capture_launch_id": 53,
+        "kernel": "bucketprefixoffset(unsigned int *, unsigned int *, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 15553.35
+      },
+      {
+        "capture_launch_id": 53,
+        "kernel": "bucketprefixoffset(unsigned int *, unsigned int *, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 83036.4
+      },
+      {
+        "capture_launch_id": 54,
+        "kernel": "bucketsort(float *, int *, float *, int, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 7066947.45
+      },
+      {
+        "capture_launch_id": 54,
+        "kernel": "bucketsort(float *, int *, float *, int, unsigned int *, unsigned int *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 7341936.2
+      },
+      {
+        "capture_launch_id": 55,
+        "kernel": "mergeSortFirst(float4 *, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 224398.55
+      },
+      {
+        "capture_launch_id": 55,
+        "kernel": "mergeSortFirst(float4 *, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 228691.4
+      },
+      {
+        "capture_launch_id": 56,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 317395.92
+      },
+      {
+        "capture_launch_id": 56,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 325525.0
+      },
+      {
+        "capture_launch_id": 57,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 418969.15
+      },
+      {
+        "capture_launch_id": 57,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 424988.2
+      },
+      {
+        "capture_launch_id": 58,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 1718165.98
+      },
+      {
+        "capture_launch_id": 58,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 1742587.2
+      },
+      {
+        "capture_launch_id": 59,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 2328318.48
+      },
+      {
+        "capture_launch_id": 59,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 2380869.0
+      },
+      {
+        "capture_launch_id": 60,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 2594277.35
+      },
+      {
+        "capture_launch_id": 60,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 2705426.0
+      },
+      {
+        "capture_launch_id": 61,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 2474861.25
+      },
+      {
+        "capture_launch_id": 61,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 2585600.0
+      },
+      {
+        "capture_launch_id": 62,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 821372.53
+      },
+      {
+        "capture_launch_id": 62,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 1024506.6
+      },
+      {
+        "capture_launch_id": 63,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 534262.72
+      },
+      {
+        "capture_launch_id": 63,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 904390.8
+      },
+      {
+        "capture_launch_id": 64,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 359063.08
+      },
+      {
+        "capture_launch_id": 64,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 975433.2
+      },
+      {
+        "capture_launch_id": 65,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 306941.47
+      },
+      {
+        "capture_launch_id": 65,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 1246891.6
+      },
+      {
+        "capture_launch_id": 66,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 266820.92
+      },
+      {
+        "capture_launch_id": 66,
+        "kernel": "mergeSortPass(float4 *, int, int)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 1354022.0
+      },
+      {
+        "capture_launch_id": 67,
+        "kernel": "mergepack(float *, float *)",
+        "metric": "sm__cycles_active.avg",
+        "unit": "cycle",
+        "value": 242491.92
+      },
+      {
+        "capture_launch_id": 67,
+        "kernel": "mergepack(float *, float *)",
+        "metric": "sm__cycles_elapsed.avg",
+        "unit": "cycle",
+        "value": 247170.4
+      }
+    ],
+    "collection": "Separate profiled execution; kernel replay; per-kernel SM averages"
+  },
+  "scope": [
+    "Measurements describe the archived captured scenario, not the current bounded source graph.",
+    "Systems timestamps and Compute cycles come from separate runs; their launch IDs are not cross-run identities.",
+    "Cycles are hardware-measured SM averages, not whole-application cycles. No time-to-cycle conversion.",
+    "No timings/cycles are assigned to logical transfer nodes; source graph structure is unchanged."
+  ]
+}

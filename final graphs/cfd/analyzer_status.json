@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "backend": "configured_ast",
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "/Users/priyalagarwal/Desktop/ESP_workload/export_workload_transfers.py",
+    "--source",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/cfd/euler3d.cu",
+    "--analysis-config",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/cfd/analysis.json",
+    "--out-dir",
+    "/Users/priyalagarwal/Desktop/ESP_workload/final run/cfd"
+  ],
+  "configuration_sha256": "ec2767fc5ca2e7bffaa1b5df7c5aeac5016a5b7eae4bdbd2581c6a526719e9c5",
+  "started_utc": "2026-11-24T23:36:19.895291+00:00",
+  "returncode": 0,
+  "launches": 17,
+  "nodes": 102,
+  "edges": 186,
+  "graph_file": "euler3d_simulator.json",
+  "metadata_file": "euler3d_metadata.json",
+  "graph_sha256": "5bf0b2afda2da1480292670c6e1162db3937614b065afb86597570de1386a773",
+  "metadata_sha256": "4f3d7e331ed0cf541d7927e30ea31c40d418afe925c6404f874accb9b5cf0f3a",
+  "render_status": "complete",
+  "finished_utc": "2026-11-24T23:36:29.032700+00:00"
+}

@@ -1,0 +1,38 @@
+digraph transfers {
+graph [rankdir=LR, bgcolor="white", pad=0.3, nodesep=0.12, ranksep=0.5, labelloc=t, fontname="Helvetica", fontsize=18, label="NW | 12 transfers, 21 dependencies\nBounded source scenario | logical bytes | no GPU measurements"];
+node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=10, fontcolor=white, penwidth=0];
+edge [color="#aaaaaa", arrowsize=0.5, penwidth=0.6];
+n0 [label="t_0\ncpu → mem\n4356 B", fillcolor="#52788b"];
+n1 [label="t_1\ncpu → mem\n4356 B", fillcolor="#52788b"];
+n2 [label="t_2\nmem → acc\n1024 B", fillcolor="#8b80df"];
+n3 [label="t_3\nmem → acc\n132 B", fillcolor="#8b80df"];
+n4 [label="t_4\nacc → mem\n1024 B", fillcolor="#df6940"];
+n5 [label="t_5\nmem → acc\n2048 B", fillcolor="#8b80df"];
+n6 [label="t_6\nmem → acc\n260 B", fillcolor="#8b80df"];
+n7 [label="t_7\nacc → mem\n2048 B", fillcolor="#df6940"];
+n8 [label="t_8\nmem → acc\n1024 B", fillcolor="#8b80df"];
+n9 [label="t_9\nmem → acc\n132 B", fillcolor="#8b80df"];
+n10 [label="t_10\nacc → mem\n1024 B", fillcolor="#df6940"];
+n11 [label="t_11\nmem → cpu\n4356 B", fillcolor="#607466"];
+n0 -> n2;
+n0 -> n5;
+n0 -> n8;
+n1 -> n3;
+n1 -> n4;
+n1 -> n6;
+n1 -> n7;
+n1 -> n10;
+n1 -> n11;
+n2 -> n4;
+n3 -> n4;
+n4 -> n6;
+n4 -> n9;
+n4 -> n11;
+n5 -> n7;
+n6 -> n7;
+n7 -> n9;
+n7 -> n11;
+n8 -> n10;
+n9 -> n10;
+n10 -> n11;
+}

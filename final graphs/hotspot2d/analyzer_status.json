@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "backend": "configured_ast",
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "/Users/priyalagarwal/Desktop/ESP_workload/export_workload_transfers.py",
+    "--source",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/hotspot2d/hotspot.cu",
+    "--analysis-config",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/hotspot2d/analysis.json",
+    "--out-dir",
+    "/Users/priyalagarwal/Desktop/ESP_workload/final run/hotspot2d"
+  ],
+  "configuration_sha256": "aae734dd0edc6fada98882b6b78e72bced2f8c56c19fe9d827075cda1ed751e9",
+  "started_utc": "2026-11-24T23:36:47.533552+00:00",
+  "returncode": 0,
+  "launches": 2,
+  "nodes": 9,
+  "edges": 11,
+  "graph_file": "hotspot_simulator.json",
+  "metadata_file": "hotspot_metadata.json",
+  "graph_sha256": "ec145b4fcfceafca65b0f1f01d2643cb147fe61fe4a3b2ff9772f17d5f14eacb",
+  "metadata_sha256": "4da5c6806b1e8c92a22b003ef95cf81e64bba061ba30c4d452c66cd7a4247ffb",
+  "render_status": "complete",
+  "finished_utc": "2026-11-24T23:36:50.421157+00:00"
+}

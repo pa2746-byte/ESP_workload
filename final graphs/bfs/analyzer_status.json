@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "backend": "configured_ast",
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "/Users/priyalagarwal/Desktop/ESP_workload/export_workload_transfers.py",
+    "--source",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/bfs/bfs.cu",
+    "--analysis-config",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/bfs/analysis.json",
+    "--out-dir",
+    "/Users/priyalagarwal/Desktop/ESP_workload/final run/bfs"
+  ],
+  "configuration_sha256": "0f0c3441f1aab22748bb27598d4bc8e65e1af8056d2c7764c7fa20d032239042",
+  "started_utc": "2026-11-24T23:36:17.791835+00:00",
+  "returncode": 0,
+  "launches": 8,
+  "nodes": 58,
+  "edges": 209,
+  "graph_file": "bfs_simulator.json",
+  "metadata_file": "bfs_metadata.json",
+  "graph_sha256": "9049456c99cdbbebd4e1eb94533d0d01768bb4d52d6fa755ebd88f1fae480319",
+  "metadata_sha256": "95b367002339fcf2495f5886e7934fa9a0d2f92e1255fe1038f3c39223f02766",
+  "render_status": "complete",
+  "finished_utc": "2026-11-24T23:36:19.461720+00:00"
+}

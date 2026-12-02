@@ -1,0 +1,21 @@
+WG size of kernel = 16 X 16
+Generate input matrix internally, size =32
+Creating matrix internally size=32
+Time consumed(ms): 0.289000
+Generating '/tmp/nsys-report-575a.qdstrm'
+
+[1/1] [0%                          ] lud.nsys-rep
+[1/1] [0%                          ] lud.nsys-rep
+[1/1] [5%                          ] lud.nsys-rep
+[1/1] [11%                         ] lud.nsys-rep
+[1/1] [=======36%                  ] lud.nsys-rep
+[1/1] [==============62%           ] lud.nsys-rep
+[1/1] [==============64%           ] lud.nsys-rep
+[1/1] [===============67%          ] lud.nsys-rep
+[1/1] [====================83%     ] lud.nsys-rep
+[1/1] [====================84%     ] lud.nsys-rep
+[1/1] [========================100%] lud.nsys-rep
+[1/1] [========================100%] lud.nsys-rep
+Generated:
+    /content/rodinia_all23/20261130T205921037099Z/results/lud.nsys-rep
+

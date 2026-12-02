@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "backend": "configured_ast",
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "/Users/priyalagarwal/Desktop/ESP_workload/export_workload_transfers.py",
+    "--source",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/lavamd/main.c",
+    "--analysis-config",
+    "/Users/priyalagarwal/Desktop/ESP_workload/workloads/rodinia/lavamd/analysis.json",
+    "--out-dir",
+    "/Users/priyalagarwal/Desktop/ESP_workload/final run/lavamd"
+  ],
+  "configuration_sha256": "826597e22c2be31b192544d5134e0c650ad4c44415c2611de9c8e4ef8b74e624",
+  "started_utc": "2026-11-24T23:48:51.877560+00:00",
+  "returncode": 0,
+  "launches": 1,
+  "nodes": 10,
+  "edges": 10,
+  "graph_file": "main_simulator.json",
+  "metadata_file": "main_metadata.json",
+  "graph_sha256": "5b05a87a337a0e9ad059796772ee58121945395c46635637d95afd55019c8453",
+  "metadata_sha256": "578da47c46c9a00912716ceea84c78f5c2c67f03d32a2092c655c245774ffd26",
+  "render_status": "complete",
+  "finished_utc": "2026-11-24T23:49:09.329818+00:00"
+}

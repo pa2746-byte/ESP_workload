@@ -1,0 +1,12 @@
+{
+  "entry": "CUDA/find_ellipse_kernel.cu",
+  "parse": "passed",
+  "graph_support": "pending",
+  "native_source_scenario": {
+    "status": "complete",
+    "configuration": "workloads/rodinia/leukocyte/native_analysis.json",
+    "results": "results/rodinia_leukocyte_native",
+    "experimental": true,
+    "scope": "First-frame detection; width-48 crop; zero subsequent tracking frames and zero detected cells"
+  }
+}
